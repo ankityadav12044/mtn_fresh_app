@@ -1,0 +1,10 @@
+{
+  "slug": "fruitmandi",
+  "name": "Fruit Mandi",
+  "package": "com.fruitmandi.app",
+  "domain": "fruitmandi.fresh.mtechnova.in",
+  "apiUrl": "https://fruitmandi.fresh.mtechnova.in/dashboard/api/app/new_api.php",
+  "dashboardUrl": "https://fruitmandi.fresh.mtechnova.in/dashboard/",
+  "phone": "919262709660",
+  "email": "fruitmandi@fresh.mtechnova.in"
+}

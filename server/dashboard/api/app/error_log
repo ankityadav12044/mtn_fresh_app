@@ -1,0 +1,761 @@
+[12-Jan-2025 22:21:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:21:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:5
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(5): mysqli_connect()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 5
+[12-Jan-2025 22:38:34 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:38:34 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:38:34 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:38:45 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:38:45 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:38:45 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:38:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:38:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:38:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:39:04 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:39:04 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:39:04 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:39:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:39:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:39:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:39:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:39:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:39:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:39:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 37
+[12-Jan-2025 22:39:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:39:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:40:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:40:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:40:21 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:40:21 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:41:53 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:41:53 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:43:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:43:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:43:11 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:43:11 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:43:33 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:43:33 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:44:38 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:44:38 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:44:46 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:44:46 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:46:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:46:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:46:33 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:46:33 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:46:35 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:46:35 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:47:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:47:21 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:47:21 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:22 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:47:22 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:23 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:47:23 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:47:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:48:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:48:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:48:28 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:48:28 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:50:45 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:50:45 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:50:56 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:50:56 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:52:16 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:52:16 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:52:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:52:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:53:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:53:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:53:51 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:53:51 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:53:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:53:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:59:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:59:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 22:59:34 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 22:59:34 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:01:59 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:01:59 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:02:03 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:02:03 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:03:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:03:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:07:05 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:07:05 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:10:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:10:10 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:10:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:10:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:13:03 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:13:03 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:14:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:14:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:14:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:14:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:14:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:14:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:14:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:14:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:16:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:16:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:16:39 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:16:39 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:19:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:19:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:20:56 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:20:56 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:22:23 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:22:23 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:23:24 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:23:24 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:23:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:23:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:25:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:25:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:25:06 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:25:06 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:25:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:25:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:25:53 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:25:53 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:25:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:25:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:26:06 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:26:06 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:26:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:26:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:26:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:26:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 58
+[12-Jan-2025 23:28:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:29:00 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:29:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:29:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:29:49 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:36:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[12-Jan-2025 23:41:38 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 100
+[14-Jan-2025 14:01:36 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 239
+[14-Jan-2025 14:01:36 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 253
+[14-Jan-2025 14:29:22 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 147
+[14-Jan-2025 17:26:18 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 167
+[14-Jan-2025 17:26:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 167
+[14-Jan-2025 21:45:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 224
+[14-Jan-2025 21:45:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 238
+[14-Jan-2025 22:07:20 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p_id' in 'order clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:287
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(287): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 287
+[14-Jan-2025 22:07:52 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p_id' in 'order clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:287
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(287): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 287
+[14-Jan-2025 22:08:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p_id' in 'order clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:287
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(287): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 287
+[14-Jan-2025 22:37:17 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:39:47 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:39:53 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:40:23 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:41:31 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:42:07 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:42:10 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:42:24 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:309
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 309
+[14-Jan-2025 22:43:31 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 307
+[14-Jan-2025 22:44:04 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 307
+[14-Jan-2025 22:44:15 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 307
+[14-Jan-2025 22:44:52 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function json_incode() in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:305
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 305
+[14-Jan-2025 22:45:12 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function json_incode() in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:305
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 305
+[14-Jan-2025 22:45:28 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function json_incode() in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:305
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 305
+[14-Jan-2025 22:47:04 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[14-Jan-2025 22:48:11 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:308
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 308
+[14-Jan-2025 22:48:13 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:308
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 308
+[14-Jan-2025 22:48:55 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:308
+Stack trace:
+#0 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 308
+[14-Jan-2025 22:54:52 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 12
+[14-Jan-2025 22:56:35 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[14-Jan-2025 22:56:35 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[14-Jan-2025 22:58:02 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[14-Jan-2025 22:58:02 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[14-Jan-2025 23:05:16 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 306
+[14-Jan-2025 23:06:04 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 306
+[14-Jan-2025 23:07:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:313
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(313): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 313
+[14-Jan-2025 23:08:04 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:313
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(313): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 313
+[14-Jan-2025 23:08:06 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:313
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(313): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 313
+[14-Jan-2025 23:43:50 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(311): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[14-Jan-2025 23:43:51 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(311): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[14-Jan-2025 23:43:51 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(311): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[14-Jan-2025 23:44:01 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(311): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[14-Jan-2025 23:44:49 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:311
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(311): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 311
+[15-Jan-2025 00:00:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:01:35 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:01:54 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:06:32 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:06:36 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:07:02 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:07:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:07:11 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:09:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:315
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(315): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 315
+[15-Jan-2025 00:39:28 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DSEC LIMIT 4' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:310
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(310): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 310
+[15-Jan-2025 00:40:36 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:40:36 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:41:54 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:41:54 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:42:40 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:42:40 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:29 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:29 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:30 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:30 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:34 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:34 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:58 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:43:58 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:01 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:01 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:08 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:08 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:10 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:10 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:11 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:44:11 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, null given in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:314
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(314): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:45:57 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[15-Jan-2025 00:46:30 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 314
+[16-Jan-2025 14:31:13 Asia/Kolkata] PHP Warning:  Undefined array key "subcat_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 425
+[16-Jan-2025 14:31:44 Asia/Kolkata] PHP Warning:  Undefined array key "subcat_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 425
+[16-Jan-2025 15:42:07 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 15:42:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 16:50:31 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 16:50:31 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 16:50:57 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 16:50:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 16:52:20 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 16:52:20 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 16:52:50 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 16:52:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 16:53:01 Asia/Kolkata] PHP Warning:  Undefined variable $1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 148
+[16-Jan-2025 16:53:01 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 154
+[16-Jan-2025 21:56:45 Asia/Kolkata] PHP Warning:  Undefined array key "cat_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 374
+[16-Jan-2025 21:56:45 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '? ORDER BY `p_id` ASC' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:379
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(379): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 379
+[17-Jan-2025 08:04:56 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[17-Jan-2025 08:05:22 Asia/Kolkata] PHP Warning:  Undefined array key "type" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 13
+[17-Jan-2025 19:22:52 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:06 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:09 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:17 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:24 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:28 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:23:31 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:24:46 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:24:47 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:24:50 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:25:24 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:25:35 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:25:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:05 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:09 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:12 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:26:16 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:27:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:27:30 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:27:52 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:28:11 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:28:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:28:18 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:28:22 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:30:21 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:30:25 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:30:29 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:30:33 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:30:36 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:31:16 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:32:27 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:32:48 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:32:51 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:32:52 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:32:58 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:07 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:11 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:14 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:17 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:22 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:52 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:33:55 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:39:57 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:40:00 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:40:17 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[17-Jan-2025 19:40:19 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 168
+[18-Jan-2025 08:46:25 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:570
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(570): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 570
+[18-Jan-2025 08:48:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:570
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(570): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 570
+[18-Jan-2025 08:48:50 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:570
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(570): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 570
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:00 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[18-Jan-2025 03:22:05 UTC] PHP Fatal error:  Can't use function return value in write context in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 572
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:10:43 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:10:48 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:10:51 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:10:54 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:11:01 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:12:16 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:13:01 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:13:11 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "p_id" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 558
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 559
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "image_path" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 560
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "quantity" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 561
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "unit" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 562
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "purchase_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 563
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "selling_price" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 564
+[19-Jan-2025 11:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "mrp" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 565
+[19-Jan-2025 22:05:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'status = 'true'' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:571
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(571): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 571
+[19-Jan-2025 22:06:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'status = 'true'' at line 1 in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:571
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(571): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 571
+[20-Jan-2025 18:07:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'subcategory_id' in 'group statement' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:696
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(696): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 696
+[21-Jan-2025 15:06:52 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 702
+[21-Jan-2025 15:07:13 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 702
+[21-Jan-2025 15:08:00 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 702
+[22-Jan-2025 14:39:09 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 844
+[22-Jan-2025 14:40:32 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 844
+[22-Jan-2025 14:40:32 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 844
+[22-Jan-2025 14:40:55 Asia/Kolkata] PHP Warning:  Undefined array key "total" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 844
+[22-Jan-2025 16:06:44 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 911
+[22-Jan-2025 16:08:49 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 911
+[22-Jan-2025 16:08:52 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 911
+[22-Jan-2025 16:09:04 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 911
+[22-Jan-2025 16:10:11 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[22-Jan-2025 16:10:26 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[22-Jan-2025 16:10:36 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[22-Jan-2025 16:10:53 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[22-Jan-2025 16:11:02 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[22-Jan-2025 16:11:36 UTC] PHP Parse error:  Unmatched '}' in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 912
+[08-Feb-2025 18:59:40 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'proadssc_test.orders' doesn't exist in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:947
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(947): mysqli->prepare()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 947
+[08-Feb-2025 19:00:02 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'proadssc_test.orders' doesn't exist in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php:947
+Stack trace:
+#0 /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php(947): mysqli->prepare()
+#1 {main}
+  thrown in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 947
+[10-Feb-2025 18:17:07 Asia/Kolkata] PHP Warning:  Undefined array key "isGiftProduct" in /home/proadssc/glittertrivenipublicschool.in/test/dashboard/api/app/api.php on line 905
+[13-Feb-2025 20:50:54 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 315
+[13-Feb-2025 20:50:54 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 329
+[20-Feb-2025 19:12:01 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:02 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:04 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:18 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:18 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:19 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:19 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:19 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:19 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[20-Feb-2025 19:12:20 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'NaN' in 'field list' in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:930
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(930): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 930
+[21-Feb-2025 15:16:40 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 168
+[21-Feb-2025 18:54:24 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 18:54:56 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 18:54:56 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 18:55:02 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 18:55:02 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 19:46:18 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 19:46:24 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 19:46:26 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[21-Feb-2025 21:04:57 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 06:51:40 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 06:51:43 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 06:51:54 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 06:51:56 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 08:44:44 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[22-Feb-2025 10:47:26 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 168
+[25-Feb-2025 10:07:28 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[25-Feb-2025 10:07:31 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[25-Feb-2025 10:07:34 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[25-Feb-2025 10:07:47 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[26-Feb-2025 11:07:04 Asia/Kolkata] PHP Warning:  Undefined array key "deliveryCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 906
+[26-Feb-2025 11:07:04 Asia/Kolkata] PHP Warning:  Undefined array key "handlingCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 907
+[26-Feb-2025 11:09:18 Asia/Kolkata] PHP Warning:  Undefined array key "deliveryCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 906
+[26-Feb-2025 11:09:18 Asia/Kolkata] PHP Warning:  Undefined array key "handlingCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 907
+[26-Feb-2025 11:10:11 Asia/Kolkata] PHP Warning:  Undefined array key "deliveryCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 906
+[26-Feb-2025 11:10:11 Asia/Kolkata] PHP Warning:  Undefined array key "handlingCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 907
+[07-Mar-2025 12:22:27 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE p_id ='3'' at line 1 in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:932
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(932): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 932
+[07-Mar-2025 12:22:50 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE p_id ='3'' at line 1 in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:932
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(932): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 932
+[07-Mar-2025 12:23:37 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE p_id ='3'' at line 1 in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:932
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(932): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 932
+[07-Mar-2025 12:28:38 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE p_id ='3'' at line 1 in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php:932
+Stack trace:
+#0 /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php(932): mysqli_query()
+#1 {main}
+  thrown in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 932
+[10-Mar-2025 18:34:03 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[10-Mar-2025 18:34:07 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[11-Mar-2025 11:55:20 Asia/Kolkata] PHP Warning:  Undefined variable $rows in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 168
+[11-Mar-2025 15:28:11 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[11-Mar-2025 15:28:42 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 09:40:08 Asia/Kolkata] PHP Warning:  Undefined array key "delCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 907
+[12-Mar-2025 09:40:08 Asia/Kolkata] PHP Warning:  Undefined array key "handlingCharge" in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 908
+[12-Mar-2025 10:25:26 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:26:36 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:26:39 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:29:41 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:31:05 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:31:16 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 10:31:21 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496
+[12-Mar-2025 15:06:15 Asia/Kolkata] PHP Warning:  Array to string conversion in /home/proadssc/stogrocery.com/backend/dashboard/api/app/api.php on line 496

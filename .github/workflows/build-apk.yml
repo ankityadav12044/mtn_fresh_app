@@ -1,0 +1,75 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      client:
+        description: 'Client slug (mtnfresh / fruitmandi / vegmarket / dev)'
+        required: true
+        default: 'mtnfresh'
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - 'apps/mobile-app/**'
+      - '.github/workflows/build-apk.yml'
+
+jobs:
+  build-android:
+    name: 📱 Build APK
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: apps/mobile-app
+
+    steps:
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v4
+
+      - name: ☕ Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: 🟢 Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: apps/mobile-app/package-lock.json
+
+      - name: 🐘 Setup Gradle Cache
+        uses: gradle/actions/setup-gradle@v3
+
+      - name: 📦 Install Frontend Dependencies
+        run: npm ci || npm install
+
+      - name: 🔧 Switch Client
+        working-directory: .
+        run: node scripts/set-client.js ${{ github.event.inputs.client || 'mtnfresh' }}
+
+      - name: 📲 Fetch google-services.json from Admin DB
+        env:
+          EXPO_PUBLIC_API_URL: ${{ secrets.EXPO_PUBLIC_API_URL }}
+        run: node scripts/fetch-google-services.js
+
+      - name: 🛠️ Prebuild Native Android Project
+        run: npx expo prebuild --platform android --clean
+
+      - name: 🚀 Build Android Release APK
+        env:
+          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m -XX:+HeapDumpOnOutOfMemoryError"
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon --stacktrace --max-workers=2 -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+
+      - name: 📤 Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.inputs.client || 'mtnfresh' }}-release-apk
+          path: apps/mobile-app/android/app/build/outputs/apk/release/**/*.apk
+          retention-days: 14

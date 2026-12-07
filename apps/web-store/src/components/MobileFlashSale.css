@@ -1,0 +1,618 @@
+/* ==========================================================================
+   Flash Sale Component Styles - Fully Responsive & Centered
+   Center-aligned below Hero Banner across Desktop, Tablet & Mobile
+   Features Screenshot-1 Price Showcase & Vertical Waterfall Reel Animation
+   ========================================================================== */
+
+/* Outer Wrapper: Centered in Page with Container Boundaries */
+.mobile-flash-sale-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+  margin: 22px auto 26px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10;
+}
+
+/* Main Flash Sale Banner Card (Centered, Spacious & Responsive) */
+.mobile-flash-sale-card {
+  position: relative;
+  width: 100%;
+  max-width: 680px; /* Perfectly balanced & compact on desktop: eliminates empty middle gap */
+  min-height: 154px;
+  background: linear-gradient(
+    135deg,
+    var(--card-bg-start, #065f46) 0%,
+    var(--card-bg-end, #047857) 100%
+  );
+  border-radius: 22px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1.5px solid rgba(251, 191, 36, 0.4);
+  box-shadow:
+    0 12px 32px -6px rgba(0, 51, 51, 0.42),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  transition:
+    transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 0.25s ease;
+  user-select: none;
+}
+
+@media (hover: hover) {
+  .mobile-flash-sale-card:hover {
+    transform: translateY(-3px);
+    box-shadow:
+      0 18px 40px -8px rgba(0, 51, 51, 0.5),
+      0 0 0 1.5px rgba(251, 191, 36, 0.65),
+      0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+  }
+}
+
+.mobile-flash-sale-card:active {
+  transform: scale(0.988);
+}
+
+/* Ambient Glow Spheres */
+.flash-ambient-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.flash-ambient-glow.glow-1 {
+  right: -30px;
+  top: -35px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(
+    circle,
+    rgba(251, 191, 36, 0.22) 0%,
+    rgba(251, 191, 36, 0) 70%
+  );
+}
+
+.flash-ambient-glow.glow-2 {
+  left: -25px;
+  bottom: -35px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(
+    circle,
+    rgba(45, 212, 191, 0.2) 0%,
+    rgba(45, 212, 191, 0) 70%
+  );
+}
+
+/* ========================================================================
+   Left Section: Header Badge, Screenshot-1 Price Badges, Title, Timer & CTA
+   ======================================================================== */
+.flash-sale-left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* 1. Header Row (Top Deal Badge + Live Countdown) */
+.flash-sale-header-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.flash-sale-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--badge-bg, #ef4444);
+  color: var(--badge-color, #ffffff);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 3.5px 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.badge-sparkle-icon {
+  animation: sparkleGlow 1.8s infinite alternate;
+}
+
+@keyframes sparkleGlow {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+.flash-sale-timer-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fbbf24;
+  letter-spacing: 0.4px;
+}
+
+.flash-sale-timer-wrap svg {
+  color: #fbbf24;
+}
+
+/* 2. Signature Price Showcase (Screenshot 1 Price Badges) */
+.flash-sale-pricing-badges-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+  flex-wrap: nowrap;
+}
+
+/* Strikethrough MRP Pill */
+.flash-sale-mrp-pill {
+  display: inline-flex;
+  align-items: center;
+  background: var(--mrp-bg, #1e293b);
+  color: var(--mrp-color, #e2e8f0);
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.mrp-strikethrough {
+  text-decoration: line-through;
+  opacity: 0.88;
+}
+
+/* Selling Price Box (Screenshot 1 Yellow Highlight) */
+.flash-sale-price-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--price-bg, #fbbf24);
+  color: var(--price-color, #1e293b);
+  padding: 4px 11px;
+  border-radius: 9px;
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.price-currency {
+  font-size: 14.5px;
+  font-weight: 800;
+}
+
+.price-val {
+  font-size: 19px;
+  font-weight: 900;
+}
+
+/* Discount Tag */
+.flash-sale-discount-tag {
+  background: rgba(239, 68, 68, 0.25);
+  border: 1px solid rgba(239, 68, 68, 0.6);
+  color: #fca5a5;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3.5px 7.5px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  line-height: 1;
+}
+
+/* 3. Product Title */
+.flash-sale-title-wrap {
+  margin-bottom: 9px;
+  overflow: hidden;
+  height: 25px;
+}
+
+.flash-sale-prod-name {
+  font-size: 17.5px;
+  font-weight: 800;
+  color: var(--title-color, #ffffff);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: -0.2px;
+  line-height: 1.35;
+}
+
+.flash-sale-prod-name.text-anim {
+  animation: textCrossFade 0.45s ease-out;
+}
+
+@keyframes textCrossFade {
+  0% {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 4. Bottom Row: Unit + Claim Deal */
+.flash-sale-bottom-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flash-sale-unit-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.16);
+  padding: 3px 8px;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.flash-sale-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease;
+}
+
+.flash-sale-cta svg {
+  transition: transform 0.2s ease;
+}
+
+.mobile-flash-sale-card:hover .flash-sale-cta svg {
+  transform: translateX(4px);
+}
+
+/* ========================================================================
+   Right Section: Vertical Portrait Window with Top-to-Bottom Waterfall
+   ======================================================================== */
+.flash-sale-right {
+  flex-shrink: 0;
+  width: 126px; /* Generous vertical portrait window on desktop */
+  height: 140px;
+  position: relative;
+  border-radius: 18px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+  z-index: 2;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Top Right Discount Tag on Image */
+.flash-sale-img-discount-badge {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2.5px 6px;
+  border-radius: 5px;
+  z-index: 5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  letter-spacing: 0.3px;
+}
+
+/* Reel Viewport Stage */
+.reel-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Individual Reel Item Container */
+.reel-item {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+  will-change: transform, opacity;
+}
+
+.reel-item img {
+  max-width: 94%;
+  max-height: 94%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.32));
+}
+
+/* 1. Resting Center Active State */
+.reel-item.reel-active {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+  z-index: 2;
+  animation: gentleFloat 3s ease-in-out infinite alternate;
+}
+
+@keyframes gentleFloat {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    transform: translateY(-3px) scale(1.03);
+  }
+}
+
+/* 2. Top-to-Bottom: Dropping In from TOP */
+.reel-item.reel-enter {
+  animation: reelDropInFromTop 0.52s cubic-bezier(0.34, 1.45, 0.64, 1) forwards;
+  z-index: 3;
+}
+
+@keyframes reelDropInFromTop {
+  0% {
+    transform: translateY(-120%) scale(0.85);
+    opacity: 0;
+  }
+  60% {
+    transform: translateY(4%) scale(1.04);
+    opacity: 1;
+  }
+  85% {
+    transform: translateY(-2%) scale(0.98);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* 3. Top-to-Bottom: Sliding Out to BOTTOM */
+.reel-item.reel-exit {
+  animation: reelDropOutToBottom 0.48s cubic-bezier(0.4, 0, 1, 1) forwards;
+  z-index: 1;
+}
+
+@keyframes reelDropOutToBottom {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  30% {
+    transform: translateY(-3%) scale(1.02);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(125%) scale(0.82);
+    opacity: 0;
+  }
+}
+
+/* ========================================================================
+   Responsive Breakpoints: Tablet & Mobile
+   ======================================================================== */
+
+/* Tablet (769px - 1024px) */
+@media (max-width: 1024px) {
+  .mobile-flash-sale-wrapper {
+    margin: 16px auto 20px auto;
+    padding: 0 16px;
+  }
+
+  .mobile-flash-sale-card {
+    max-width: 620px;
+    min-height: 150px;
+    padding: 15px 20px;
+    border-radius: 20px;
+  }
+
+  .flash-sale-prod-name {
+    font-size: 16px;
+  }
+
+  .flash-sale-right {
+    width: 114px;
+    height: 128px;
+  }
+}
+
+/* Mobile Screens (<= 768px) */
+@media (max-width: 768px) {
+  .mobile-flash-sale-wrapper {
+    width: 100%;
+    margin: 12px 0 16px 0;
+    padding: 0 14px;
+  }
+
+  .mobile-flash-sale-card {
+    max-width: 100%;
+    min-height: 152px;
+    padding: 15px 16px;
+    border-radius: 20px;
+    gap: 14px;
+    box-shadow:
+      0 10px 28px -6px rgba(0, 51, 51, 0.42),
+      0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+  }
+
+  .flash-ambient-glow.glow-1 {
+    right: -25px;
+    top: -30px;
+    width: 160px;
+    height: 160px;
+  }
+
+  .flash-ambient-glow.glow-2 {
+    left: -20px;
+    bottom: -30px;
+    width: 140px;
+    height: 140px;
+  }
+
+  .flash-sale-badge {
+    font-size: 10.5px;
+    padding: 3px 8px;
+    border-radius: 7px;
+  }
+
+  .flash-sale-timer-wrap {
+    font-size: 11.5px;
+  }
+
+  .flash-sale-mrp-pill {
+    font-size: 12.5px;
+    padding: 4px 8px;
+    border-radius: 6px;
+  }
+
+  .flash-sale-price-box {
+    font-size: 17.5px;
+    padding: 4px 10px;
+    border-radius: 8px;
+  }
+
+  .price-currency {
+    font-size: 13.5px;
+  }
+
+  .price-val {
+    font-size: 17.5px;
+  }
+
+  .flash-sale-discount-tag {
+    font-size: 10.5px;
+    padding: 3px 6.5px;
+  }
+
+  .flash-sale-title-wrap {
+    height: 22px;
+    margin-bottom: 8px;
+  }
+
+  .flash-sale-prod-name {
+    font-size: 15px;
+  }
+
+  .flash-sale-unit-tag {
+    font-size: 11px;
+    padding: 2.5px 7px;
+  }
+
+  .flash-sale-cta {
+    font-size: 11.5px;
+  }
+
+  .flash-sale-right {
+    width: 108px;
+    height: 124px;
+    border-radius: 16px;
+  }
+}
+
+/* Small Mobile Screens (<= 480px) */
+@media (max-width: 480px) {
+  .mobile-flash-sale-wrapper {
+    margin: 10px 0 14px 0;
+    padding: 0 12px;
+  }
+
+  .mobile-flash-sale-card {
+    min-height: 144px;
+    padding: 13px 14px;
+    gap: 12px;
+    border-radius: 18px;
+  }
+
+  .flash-sale-header-row {
+    gap: 7px;
+    margin-bottom: 7px;
+  }
+
+  .flash-sale-pricing-badges-row {
+    gap: 6.5px;
+    margin-bottom: 7px;
+  }
+
+  .flash-sale-mrp-pill {
+    font-size: 11.5px;
+    padding: 3px 6.5px;
+  }
+
+  .flash-sale-price-box {
+    font-size: 16px;
+    padding: 3.5px 8px;
+  }
+
+  .price-currency {
+    font-size: 12px;
+  }
+
+  .price-val {
+    font-size: 16px;
+  }
+
+  .flash-sale-discount-tag {
+    font-size: 9.5px;
+    padding: 2.5px 5.5px;
+  }
+
+  .flash-sale-prod-name {
+    font-size: 14px;
+  }
+
+  .flash-sale-right {
+    width: 96px;
+    height: 112px;
+    border-radius: 14px;
+  }
+
+  .flash-sale-img-discount-badge {
+    font-size: 9px;
+    padding: 2px 5px;
+    top: 5px;
+    right: 5px;
+  }
+}

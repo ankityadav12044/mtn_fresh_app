@@ -1,0 +1,1407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.9" />
+    <!-- <link rel="stylesheet" href="../assets/css/form-table.css"> -->
+    <link rel="stylesheet" href="../assets/css/product.css?v=5.3" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox active">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+
+      <div class="main-container k_main_container pb-5">
+        <!-- Page Header -->
+        <div class="prod-page-header">
+          <div class="prod-page-title-wrap">
+            <div class="prod-page-icon">
+              <i class="bi bi-box-seam-fill"></i>
+            </div>
+            <div>
+              <h2 class="prod-page-title">Product Management</h2>
+              <p class="prod-page-subtitle">
+                Manage store products, inventory, pricing, variants & visual
+                assets
+              </p>
+            </div>
+          </div>
+
+          <!-- Add New Product Button (Shifted to Right side of Product Management) -->
+          <button
+            type="button"
+            class="prod-main-add-btn"
+            id="btn-toggle-add-product"
+            onclick="toggleProductForm()"
+            title="Add New Product"
+          >
+            <i class="bi bi-plus-circle-fill" id="btn-toggle-icon"></i>
+            <span id="btn-toggle-text">Add New Product</span>
+          </button>
+        </div>
+
+        <!-- Storefront Product Display Layout Setting Bar -->
+        <div class="storefront-mode-bar" id="storefront-mode-bar">
+          <div class="storefront-mode-header">
+            <div class="storefront-mode-left">
+              <div class="storefront-mode-icon">
+                <i class="bi bi-display"></i>
+              </div>
+              <div class="storefront-mode-info">
+                <h4 class="storefront-mode-title">Web-Store Layout</h4>
+                <p class="storefront-mode-desc">
+                  Choose how products are displayed on the Web-Store homepage
+                </p>
+              </div>
+            </div>
+
+            <!-- Sleek Compact Icon Switch Group -->
+            <div class="storefront-icon-switch-group">
+              <button
+                type="button"
+                class="storefront-icon-btn active"
+                id="btn-mode-category"
+                onclick="handleDisplayModeChange('category_wise')"
+                title="Category-wise Shelves & Sliders"
+              >
+                <i class="bi bi-collection-play-fill"></i>
+                <span>Category Shelves</span>
+              </button>
+
+              <button
+                type="button"
+                class="storefront-icon-btn"
+                id="btn-mode-single"
+                onclick="handleDisplayModeChange('single_title')"
+                title="Single Title with All Products in One Grid"
+              >
+                <i class="bi bi-grid-3x3-gap-fill"></i>
+                <span>Single Title Grid</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="storefront-btn-save"
+              id="btn-save-storefront-mode"
+              onclick="saveStorefrontDisplaySettings()"
+              title="Save Display Layout Settings"
+            >
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Save Layout</span>
+            </button>
+          </div>
+
+          <!-- Single Title Input Row (Appears smoothly when Single Title Grid is selected) -->
+          <div class="storefront-single-title-box" id="storefront-single-title-box" style="display: none;">
+            <div class="storefront-single-input-row">
+              <div class="single-input-icon-badge">
+                <i class="bi bi-fonts"></i>
+              </div>
+              <div class="single-input-content">
+                <label for="storefront_single_title_input">Custom Section Heading (Web-Store):</label>
+                <input
+                  type="text"
+                  id="storefront_single_title_input"
+                  placeholder="e.g. All Fresh Products, Today's Fresh Picks, Our Daily Stock..."
+                  value="All Fresh Products"
+                  maxlength="150"
+                />
+              </div>
+              <div class="single-input-hint-pill">
+                <i class="bi bi-eye-fill"></i>
+                <span>Displays at top of grid</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="form-container prod-form-card"
+          id="prod-form-card"
+          style="display: none"
+        >
+          <form id="product-form" class="form">
+            <div class="prod-card-header">
+              <div class="prod-card-title">
+                <i
+                  class="bi bi-box-arrow-in-down-right"
+                  style="color: var(--prod-brand)"
+                ></i>
+                <span>Add New Product</span>
+              </div>
+              <div>
+                <span class="prod-card-sub"
+                  >Ratio 1:1 Image • Multi-Images • Variants</span
+                >
+              </div>
+            </div>
+
+            <div class="prod-section-label">
+              <i class="bi bi-info-circle-fill"></i>
+              <span>Basic Information</span>
+            </div>
+
+            <div class="flex flex-start gap-24 prod-basic-info-row">
+              <!-- Category and Sub-Category -->
+              <div class="form-group prod-basic-field" style="flex: 1">
+                <label for="category"
+                  >Category <span class="req">*</span></label
+                >
+                <select
+                  id="category"
+                  name="category"
+                  required
+                  onchange="handleCategoryList()"
+                >
+                  <option value="" selected disabled hidden>
+                    Select Category
+                  </option>
+                  <option value="electronics">Electronics</option>
+                  <option value="clothing">Clothing</option>
+                  <option value="furniture">Furniture</option>
+                </select>
+              </div>
+
+              <div class="form-group prod-basic-field" style="flex: 1">
+                <label for="sub-category">Sub-Category</label>
+                <select id="sub-category" name="sub-category">
+                  <option value="">Select Sub-Category</option>
+                  <!-- Populate based on category selection dynamically if needed -->
+                </select>
+              </div>
+
+              <div class="form-group prod-basic-field" style="flex: 1.4">
+                <label for="product-name"
+                  >Product Name <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="product-name"
+                  name="product-name"
+                  placeholder="e.g. Fresh Shimla Apple"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- SPLIT: Pricing & Inventory (Left) + Add Variant (Right) -->
+            <!-- ============================================== -->
+            <div class="prod-pricing-variant-split">
+              <!-- Left Column: Pricing, Inventory & Measurement -->
+              <div class="prod-subcard prod-pricing-subcard">
+                <h3>
+                  <i class="bi bi-tag-fill"></i> Pricing, Inventory &
+                  Measurement
+                </h3>
+
+                <!-- Row 1: MRP, Selling Price, Purchase Price -->
+                <div
+                  class="flex flex-start gap-30 k_form_group_container prod-3col-grid"
+                >
+                  <div class="form-group k_form_group">
+                    <label for="mrp">MRP <span class="req">*</span></label>
+                    <input
+                      type="number"
+                      step="0.01"
+                      id="mrp"
+                      name="mrp"
+                      placeholder="e.g. 100"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group k_form_group">
+                    <label for="selling-price"
+                      >Selling Price <span class="req">*</span></label
+                    >
+                    <input
+                      type="number"
+                      step="0.01"
+                      id="selling-price"
+                      name="selling-price"
+                      placeholder="e.g. 80"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group k_form_group">
+                    <label for="purchase-price"
+                      >Purchase Price <span class="hint">(Cost)</span></label
+                    >
+                    <input
+                      type="number"
+                      step="0.01"
+                      id="purchase-price"
+                      name="purchase-price"
+                      placeholder="e.g. 60"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- Row 2: Quantity, Unit, Stock -->
+                <div
+                  class="flex flex-start gap-30 k_form_group_container prod-3col-grid"
+                  style="margin-top: 10px"
+                >
+                  <div class="form-group k_form_group">
+                    <label for="quantity"
+                      >Quantity Value <span class="req">*</span></label
+                    >
+                    <input
+                      type="number"
+                      step="0.01"
+                      id="quantity"
+                      name="quantity"
+                      placeholder="e.g. 1 or 500"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group k_form_group">
+                    <label for="unit"
+                      >Select Unit <span class="req">*</span></label
+                    >
+                    <select id="unit" name="unit" required>
+                      <option value="">Select Unit</option>
+                      <!-- Grocery & General Food Items -->
+                      <option value="gm">gm</option>
+                      <option value="kg">kg</option>
+                      <option value="ml">ml</option>
+                      <option value="liter">liter</option>
+                      <option value="packet">Packet</option>
+                      <option value="bottle">Bottle</option>
+                      <option value="can">Can</option>
+                      <option value="jar">Jar</option>
+                      <option value="tin">Tin</option>
+                      <option value="sachet">Sachet</option>
+                      <option value="bar">Bar</option>
+                      <option value="box">Box</option>
+                      <option value="tray">Tray</option>
+                      <option value="pieces">Pieces</option>
+                      <option value="bunch">Bunch</option>
+                      <option value="dozen">Dozen</option>
+                      <option value="bundle">Bundle</option>
+                      <option value="pair">Pair</option>
+                      <option value="unit">Unit</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group k_form_group">
+                    <label for="stock"
+                      >Stock Limit <span class="req">*</span></label
+                    >
+                    <input
+                      type="number"
+                      step="0.01"
+                      id="stock"
+                      name="stock"
+                      placeholder="e.g. 50"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Add Variant Card -->
+              <div
+                class="prod-subcard prod-variant-subcard"
+                id="prod-variant-subcard"
+              >
+                <!-- State 1: Centered Empty/Trigger View -->
+                <div id="variant-center-view" class="prod-variant-center-view">
+                  <div class="prod-variant-center-box">
+                    <div class="prod-variant-center-icon">
+                      <i class="bi bi-layers-fill"></i>
+                    </div>
+                    <button
+                      type="button"
+                      id="open-variant-btn"
+                      class="prod-btn-center-add"
+                      onclick="openVariantSection()"
+                    >
+                      <i class="bi bi-plus-circle-fill"></i> Add Variant Option
+                    </button>
+                    <p class="prod-variant-center-sub">
+                      For multiple pack sizes & weights (e.g. 500g, 1kg, 5kg)
+                    </p>
+                  </div>
+                </div>
+
+                <!-- State 2: Active Variant Content (Smooth Transition) -->
+                <div
+                  id="variant-active-content"
+                  class="prod-variant-active-content"
+                  style="display: none"
+                >
+                  <div class="prod-variant-header">
+                    <div class="prod-variant-title-wrap">
+                      <h3>
+                        <i class="bi bi-layers-fill"></i> Product Variants
+                        <span class="prod-badge-optional">Optional</span>
+                      </h3>
+                      <p class="prod-variant-subtitle">
+                        For multiple pack sizes (e.g. 500g, 1kg, 5kg)
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      id="close-variant-btn"
+                      class="prod-variant-close-btn"
+                      onclick="closeVariantSection()"
+                    >
+                      <i class="bi bi-x-lg"></i> Close
+                    </button>
+                  </div>
+
+                  <!-- Added Variants Chips & View Modal Button -->
+                  <div
+                    id="variant-chips-bar"
+                    class="prod-variant-chips-bar"
+                    style="display: none"
+                  >
+                    <div class="vareint-result" id="vareint-result"></div>
+                    <button
+                      type="button"
+                      id="view-variant-modal-btn"
+                      class="prod-variant-view-modal-btn"
+                      onclick="openVariantPreviewModal()"
+                      title="View all variant details"
+                    >
+                      <i class="bi bi-eye-fill"></i> View Details (<span
+                        id="variant-badge-count"
+                        >0</span
+                      >)
+                    </button>
+                  </div>
+
+                  <div class="prod-variant-grid">
+                    <div class="form-group k_form_group">
+                      <label for="vquantity">Quantity</label>
+                      <input
+                        type="number"
+                        step="0.01"
+                        id="vquantity"
+                        name="quantity"
+                        placeholder="e.g. 500"
+                      />
+                    </div>
+
+                    <div class="form-group k_form_group">
+                      <label for="vunit">Select Unit</label>
+                      <select id="vunit" name="vunit">
+                        <option value="">Select Unit</option>
+                        <!-- Grocery & General Food Items -->
+                        <option value="gm">gm</option>
+                        <option value="kg">kg</option>
+                        <option value="ml">ml</option>
+                        <option value="liter">liter</option>
+                        <option value="packet">Packet</option>
+                        <option value="bottle">Bottle</option>
+                        <option value="can">Can</option>
+                        <option value="jar">Jar</option>
+                        <option value="tin">Tin</option>
+                        <option value="sachet">Sachet</option>
+                        <option value="bar">Bar</option>
+                        <option value="box">Box</option>
+                        <option value="tray">Tray</option>
+
+                        <!-- Fruits & Vegetables -->
+                        <option value="pieces">Pieces</option>
+                        <option value="bunch">Bunch</option>
+                        <option value="dozen">Dozen</option>
+                        <option value="bundle">Bundle</option>
+                        <option value="pair">Pair</option>
+
+                        <!-- Clothes -->
+                        <option value="piece">Piece</option>
+                        <option value="set">Set</option>
+                        <option value="pair">Pair</option>
+                        <option value="pack">Pack</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                        <option value="xxl">XXL</option>
+
+                        <!-- Electronics -->
+                        <option value="unit">Unit</option>
+
+                        <option value="half plate">Half Plate</option>
+                        <option value="full plate">Full Plate</option>
+                      </select>
+                    </div>
+
+                    <div class="form-group k_form_group">
+                      <label for="vmrp">MRP</label>
+                      <input
+                        type="number"
+                        step="0.01"
+                        id="vmrp"
+                        name="mrp"
+                        placeholder="MRP"
+                      />
+                    </div>
+
+                    <div class="form-group k_form_group">
+                      <label for="vselling-price">Selling Price</label>
+                      <input
+                        type="number"
+                        step="0.01"
+                        id="vselling-price"
+                        name="selling-price"
+                        placeholder="Selling Price"
+                      />
+                    </div>
+
+                    <div class="form-group k_form_group">
+                      <label for="vpurchase-price">Purchase Price</label>
+                      <input
+                        type="number"
+                        step="0.01"
+                        id="vpurchase-price"
+                        name="purchase-price"
+                        placeholder="Cost"
+                      />
+                    </div>
+
+                    <div class="form-group k_form_group">
+                      <label for="vstock">Stock</label>
+                      <div class="prod-variant-inline-stock-wrap">
+                        <input
+                          type="number"
+                          step="0.01"
+                          id="vstock"
+                          name="stock"
+                          placeholder="Stock"
+                        />
+                        <button
+                          type="button"
+                          id="addmore"
+                          class="prod-btn-inline-add"
+                          title="Add variant to list"
+                        >
+                          <i class="bi bi-plus-lg"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- SPLIT: Product Media (Left) + Highlights & Info (Right) -->
+            <!-- ============================================== -->
+            <!-- Hidden SKU Number input (preserves backend compatibility) -->
+            <input type="hidden" id="sku-number" value="" />
+
+            <div class="prod-media-specs-split">
+              <!-- Left Column: Product Images & Media -->
+              <div class="prod-subcard prod-media-subcard">
+                <div class="prod-media-header">
+                  <h3><i class="bi bi-images"></i> Product Images & Media</h3>
+                  <span class="prod-badge-optional">Ratio 1:1</span>
+                </div>
+
+                <div class="prod-media-horizontal-wrap">
+                  <!-- Primary Image Box (Left) -->
+                  <div class="prod-preview-column">
+                    <div class="prod-preview-box" id="prod-primary-box">
+                      <img
+                        id="preview-img"
+                        src="https://placehold.co/500x500"
+                        alt="Primary Preview"
+                      />
+                      <div
+                        class="prod-primary-overlay"
+                        id="prod-primary-overlay"
+                        style="display: none"
+                      >
+                        <button
+                          type="button"
+                          class="prod-primary-action-btn"
+                          id="btn-change-primary"
+                          title="Change Primary Photo"
+                        >
+                          <i class="bi bi-arrow-repeat"></i> Change
+                        </button>
+                      </div>
+                    </div>
+                    <div class="prod-primary-meta">
+                      <span
+                        class="prod-primary-tag"
+                        id="prod-primary-tag"
+                        style="display: none"
+                      >
+                        <i class="bi bi-star-fill"></i> Primary
+                      </span>
+                      <div id="product-crop-badge" style="display: none"></div>
+                    </div>
+                  </div>
+
+                  <!-- Upload Input & Gallery Thumbnails (Right) -->
+                  <div class="prod-media-upload-col">
+                    <div class="prod-file-input-group">
+                      <label for="product-image">Upload Product Image</label>
+                      <input
+                        type="file"
+                        id="product-image"
+                        accept="image/*"
+                        multiple
+                      />
+                      <span class="prod-file-hint" id="prod-file-status">
+                        Select 1 primary photo (up to 4 gallery photos).
+                      </span>
+                    </div>
+
+                    <!-- Multiple gallery thumbnails strip -->
+                    <div
+                      class="multiple-image-preview flex gap-10"
+                      id="multiple-image-preview"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Highlights & Information (Mirror of Variant Card) -->
+              <div
+                class="prod-subcard prod-specs-subcard"
+                id="prod-specs-subcard"
+              >
+                <!-- State 1: Centered Trigger Button View (Default Hidden State) -->
+                <div id="specs-center-view" class="prod-variant-center-view">
+                  <div class="prod-variant-center-box">
+                    <div class="prod-variant-center-icon">
+                      <i class="bi bi-card-checklist"></i>
+                    </div>
+                    <button
+                      type="button"
+                      id="open-specs-btn"
+                      class="prod-btn-center-add"
+                      onclick="openSpecsSection()"
+                    >
+                      <i class="bi bi-plus-circle-fill"></i> Add Highlights &
+                      Info
+                    </button>
+                    <p class="prod-variant-center-sub" id="specs-center-sub">
+                      For product origin, freshness, storage & shelf life
+                      (Optional)
+                    </p>
+                  </div>
+                </div>
+
+                <!-- State 2: Active Specs Content (Smooth Slide / Fade View) -->
+                <div
+                  id="specs-active-content"
+                  class="prod-variant-active-content"
+                  style="display: none"
+                >
+                  <div class="prod-variant-header">
+                    <div class="prod-variant-title-wrap">
+                      <h3>
+                        <i class="bi bi-card-checklist"></i> Highlights & Info
+                        <span class="prod-badge-optional">Optional</span>
+                      </h3>
+                      <p class="prod-variant-subtitle">
+                        Add key highlights and storage/handling instructions
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      id="close-specs-btn"
+                      class="prod-variant-close-btn"
+                      onclick="closeSpecsSection()"
+                      title="Close and hide section"
+                    >
+                      <i class="bi bi-x-lg"></i> Close
+                    </button>
+                  </div>
+
+                  <!-- Chips / Tabs Bar for Added Items (Compact horizontal wrap) -->
+                  <div
+                    id="specs-chips-bar"
+                    class="prod-specs-chips-bar"
+                    style="display: none"
+                  >
+                    <div
+                      class="prod-specs-chips-list"
+                      id="specs-chips-list"
+                    ></div>
+                  </div>
+
+                  <!-- Compact Inline Inputs Area -->
+                  <div class="prod-specs-inputs-container">
+                    <!-- Product Highlights Block -->
+                    <div class="prod-specs-block">
+                      <div class="prod-specs-sec-title">
+                        <i class="bi bi-stars"></i> Product Highlights
+                        <span class="hint">(e.g. Origin, Freshness)</span>
+                      </div>
+                      <div class="prod-inline-row">
+                        <input
+                          type="text"
+                          id="input-hl-title"
+                          class="prod-inline-input prod-input-title"
+                          placeholder="Title (e.g. Origin)"
+                        />
+                        <input
+                          type="text"
+                          id="input-hl-desc"
+                          class="prod-inline-input prod-input-desc"
+                          placeholder="Description (e.g. Farm fresh from Himachal)"
+                        />
+                        <button
+                          type="button"
+                          class="prod-btn-inline-add"
+                          id="btn-add-hl-chip"
+                          onclick="addHighlightChip()"
+                          title="Add highlight"
+                        >
+                          <i class="bi bi-plus-lg"></i>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="prod-specs-divider"></div>
+
+                    <!-- Product Information Block -->
+                    <div class="prod-specs-block">
+                      <div class="prod-specs-sec-title">
+                        <i class="bi bi-info-circle"></i> Product Information
+                        <span class="hint">(e.g. Storage, Shelf Life)</span>
+                      </div>
+                      <div class="prod-inline-row">
+                        <input
+                          type="text"
+                          id="input-info-title"
+                          class="prod-inline-input prod-input-title"
+                          placeholder="Title (e.g. Storage)"
+                        />
+                        <input
+                          type="text"
+                          id="input-info-desc"
+                          class="prod-inline-input prod-input-desc"
+                          placeholder="Description (e.g. Keep in refrigerator)"
+                        />
+                        <button
+                          type="button"
+                          class="prod-btn-inline-add"
+                          id="btn-add-info-chip"
+                          onclick="addInfoChip()"
+                          title="Add information"
+                        >
+                          <i class="bi bi-plus-lg"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="buttons flex justify-center gap-16 prod-form-bottom-actions"
+            >
+              <button type="button" id="reset-button" class="prod-btn-reset">
+                <i class="bi bi-arrow-counterclockwise"></i> Reset
+              </button>
+              <button
+                type="button"
+                id="preview-button"
+                class="prod-btn-preview"
+                onclick="openProductPreview()"
+                title="Preview product before submitting"
+              >
+                <i class="bi bi-eye-fill"></i> Preview
+              </button>
+              <button type="submit" id="submit-button" class="prod-btn-submit">
+                <i class="bi bi-check2-circle"></i> Submit Product
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="result k_result prod-table-card">
+          <div class="result-header flex space-between items-start k_header">
+            <div>
+              <h3>
+                <i class="bi bi-table"></i> Product Table
+                <span id="totalData">0</span>
+              </h3>
+              <div
+                id="active-category-indicator"
+                style="
+                  display: none;
+                  margin-top: 6px;
+                  align-items: center;
+                  gap: 8px;
+                "
+              >
+                <span
+                  style="
+                    font-size: 12px;
+                    font-weight: 600;
+                    background: #ecfdf5;
+                    color: #047857;
+                    border: 1px solid #a7f3d0;
+                    padding: 3px 10px;
+                    border-radius: 20px;
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 5px;
+                  "
+                >
+                  <i class="bi bi-funnel-fill"></i>
+                  <span id="active-cat-name"></span>
+                  <a
+                    href="javascript:void(0)"
+                    id="clear-cat-filter-link"
+                    style="
+                      color: #ef4444;
+                      text-decoration: none;
+                      font-weight: 800;
+                      margin-left: 6px;
+                      font-size: 14px;
+                      line-height: 1;
+                    "
+                    title="Clear Category Filter"
+                    >&times;</a
+                  >
+                </span>
+              </div>
+            </div>
+
+            <div class="product-filters-wrap">
+              <div
+                class="filter-row flex gap-8 flex-wrap justify-end align-center"
+              >
+                <select
+                  id="filter-pagesize"
+                  class="table-filter-select filter-pagesize"
+                  title="Items per page"
+                >
+                  <option value="10" selected>10</option>
+                  <option value="25">25</option>
+                  <option value="50">50</option>
+                  <option value="100">100</option>
+                </select>
+
+                <select id="filter-category" class="table-filter-select">
+                  <option value="">Select Category</option>
+                </select>
+
+                <select id="filter-subcategory" class="table-filter-select">
+                  <option value="">Select Subcategory</option>
+                </select>
+
+                <select id="filter-stock" class="table-filter-select">
+                  <option value="">Select Stock</option>
+                  <option value="low-to-high">Low to High</option>
+                  <option value="high-to-low">High to Low</option>
+                  <option value="out-of-stock">Out of Stock</option>
+                </select>
+
+                <div class="search-container">
+                  <select id="filter-creator" class="search-creator-select">
+                    <option value="">All Creators</option>
+                    <option value="admin">Admin</option>
+                  </select>
+                  <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search by Name"
+                  />
+                  <button id="search-button">Search</button>
+                </div>
+
+                <button
+                  type="button"
+                  id="clear-filters-btn"
+                  class="clear-filters-btn"
+                  title="Reset All Filters"
+                >
+                  <i class="bi bi-arrow-clockwise"></i> Clear
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="prod-table-responsive">
+            <table class="table k_table" id="result">
+              <tbody></tbody>
+            </table>
+          </div>
+
+          <div id="pagination"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Variant Details Quick Preview Modal -->
+    <div
+      id="variant-preview-modal"
+      class="prod-modal-overlay"
+      style="display: none"
+    >
+      <div class="prod-modal-card">
+        <div class="prod-modal-header">
+          <div class="prod-modal-title">
+            <i class="bi bi-layers-fill"></i>
+            <span
+              >Product Variants Details (<span id="modal-variant-total">0</span
+              >)</span
+            >
+          </div>
+          <button
+            type="button"
+            class="prod-modal-close-btn"
+            onclick="closeVariantPreviewModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div class="prod-modal-body">
+          <div class="prod-modal-table-wrap">
+            <table class="prod-modal-table">
+              <thead>
+                <tr>
+                  <th style="width: 45px">#</th>
+                  <th>Pack Size</th>
+                  <th>Selling Price</th>
+                  <th>MRP</th>
+                  <th>Cost (Purchase)</th>
+                  <th>Stock Limit</th>
+                  <th style="width: 70px; text-align: center">Action</th>
+                </tr>
+              </thead>
+              <tbody id="variant-preview-table-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="prod-modal-footer">
+          <span class="prod-modal-hint"
+            ><i class="bi bi-info-circle"></i> Showing all variants configured
+            for this product.</span
+          >
+          <button
+            type="button"
+            class="prod-modal-btn-done"
+            onclick="closeVariantPreviewModal()"
+          >
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Verification Preview Modal -->
+    <div
+      id="product-preview-modal"
+      class="prod-modal-overlay"
+      style="display: none"
+    >
+      <div class="prod-modal-card prod-preview-modal-card">
+        <div class="prod-modal-header">
+          <div class="prod-modal-title">
+            <i class="bi bi-eye-fill"></i>
+            <span>Product Details Preview</span>
+            <span class="prod-preview-badge">Verification Mode</span>
+          </div>
+          <button
+            type="button"
+            class="prod-modal-close-btn"
+            onclick="closeProductPreview()"
+            title="Close Preview"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div
+          class="prod-modal-body prod-preview-modal-body"
+          id="product-preview-modal-body"
+        >
+          <!-- Populated dynamically via openProductPreview() -->
+        </div>
+        <div class="prod-modal-footer prod-preview-modal-footer">
+          <span class="prod-modal-hint">
+            <i class="bi bi-info-circle"></i> Verify all details before saving
+            product to database.
+          </span>
+          <div class="flex items-center gap-10">
+            <button
+              type="button"
+              class="prod-btn-preview-close"
+              onclick="closeProductPreview()"
+            >
+              Close
+            </button>
+            <button
+              type="button"
+              class="prod-btn-preview-confirm"
+              onclick="confirmAndSubmitProduct()"
+            >
+              <i class="bi bi-check2-circle"></i> Confirm & Submit
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- module -->
+
+    <div class="model">
+      <div class="model-result"></div>
+    </div>
+
+    <div class="v-model">
+      <div class="edit-modal-header">
+        <div class="flex align-center gap-10">
+          <div class="edit-modal-icon">
+            <i class="bi bi-diagram-3-fill"></i>
+          </div>
+          <div>
+            <h3 class="edit-modal-title">Product Variants</h3>
+            <p class="edit-modal-subtitle" id="vmodal-product-subtitle">
+              Manage sizes, packaging and price variants
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="edit-modal-close"
+          onclick="closeVarientModal()"
+          title="Close"
+        >
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <!-- Current Variants Section -->
+      <div class="v-model-content">
+        <div class="gallery-section-title">
+          <span>Current Variants</span>
+        </div>
+        <div class="v-model-result">
+          <!-- Dynamically populated -->
+        </div>
+
+        <!-- Add More Variant Section -->
+        <div class="addMoreVarient-card">
+          <h4>
+            <i
+              class="bi bi-plus-circle-fill"
+              style="color: var(--prod-brand)"
+            ></i>
+            Add New Variant
+          </h4>
+          <div class="variant-inputs-grid prod-3col-grid">
+            <div class="form-group">
+              <label for="addvquantity">Quantity Value</label>
+              <input
+                type="number"
+                step="0.01"
+                id="addvquantity"
+                placeholder="e.g. 500, 1"
+              />
+            </div>
+            <div class="form-group">
+              <label for="addvunit">Select Unit</label>
+              <select id="addvunit">
+                <option value="">Select Unit</option>
+                <option value="gm">gm</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="liter">liter</option>
+                <option value="packet">Packet</option>
+                <option value="bottle">Bottle</option>
+                <option value="can">Can</option>
+                <option value="jar">Jar</option>
+                <option value="tin">Tin</option>
+                <option value="sachet">Sachet</option>
+                <option value="bar">Bar</option>
+                <option value="box">Box</option>
+                <option value="tray">Tray</option>
+                <option value="pieces">Pieces</option>
+                <option value="bunch">Bunch</option>
+                <option value="dozen">Dozen</option>
+                <option value="bundle">Bundle</option>
+                <option value="pair">Pair</option>
+                <option value="piece">Piece</option>
+                <option value="set">Set</option>
+                <option value="pack">Pack</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+                <option value="xxl">XXL</option>
+                <option value="unit">Unit</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="addvmrp">MRP</label>
+              <input type="number" step="0.01" id="addvmrp" placeholder="MRP" />
+            </div>
+          </div>
+
+          <div
+            class="variant-inputs-grid prod-3col-grid"
+            style="margin-top: 10px"
+          >
+            <div class="form-group">
+              <label for="addvselling-price">Selling Price</label>
+              <input
+                type="number"
+                step="0.01"
+                id="addvselling-price"
+                placeholder="Selling Price"
+              />
+            </div>
+            <div class="form-group">
+              <label for="addvpurchase-price">Purchase Price (Cost)</label>
+              <input
+                type="number"
+                step="0.01"
+                id="addvpurchase-price"
+                placeholder="Cost"
+              />
+            </div>
+            <div class="form-group">
+              <label for="addvstock">Stock Limit</label>
+              <input
+                type="number"
+                step="0.01"
+                id="addvstock"
+                placeholder="Stock"
+              />
+            </div>
+          </div>
+
+          <div class="flex justify-end gap-10" style="margin-top: 14px">
+            <button
+              type="button"
+              class="prod-btn-save"
+              onclick="addMoreVarient()"
+            >
+              <i class="bi bi-plus-lg"></i> Add Variant
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="img-model">
+      <div class="edit-modal-header">
+        <div class="flex align-center gap-10">
+          <div class="edit-modal-icon">
+            <i class="bi bi-images"></i>
+          </div>
+          <div>
+            <h3 class="edit-modal-title">Product Image Gallery</h3>
+            <p class="edit-modal-subtitle">
+              View, delete, or upload additional product photos
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="edit-modal-close"
+          onclick="closeImgModal()"
+          title="Close"
+        >
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <input type="hidden" id="product-id" />
+
+      <div class="gallery-modal-body">
+        <div class="gallery-section-title">
+          <span id="gallery-current-count-text">Current Gallery Images</span>
+        </div>
+        <div class="img-model-result" id="img-gallery-grid">
+          <!-- Dynamically populated -->
+        </div>
+
+        <!-- Enhanced Add to Gallery Section -->
+        <div class="gallery-upload-card">
+          <div class="gallery-upload-header">
+            <h4>
+              <i
+                class="bi bi-cloud-arrow-up-fill"
+                style="color: var(--prod-brand)"
+              ></i>
+              Add to Gallery
+            </h4>
+            <span class="gallery-upload-badge"
+              >Supports Multiple &bull; Square 1:1</span
+            >
+          </div>
+
+          <!-- Dropzone Box -->
+          <div
+            class="gallery-dropzone"
+            id="gallery-dropzone-box"
+            onclick="$('#add-product-images').click()"
+          >
+            <input
+              type="file"
+              id="add-product-images"
+              name="product-images[]"
+              accept="image/*"
+              multiple
+              style="display: none"
+            />
+            <div class="gallery-dropzone-icon">
+              <i class="bi bi-plus-circle-fill"></i>
+            </div>
+            <div class="gallery-dropzone-text">
+              <span class="main-text"
+                >Click to choose photos or drag &amp; drop</span
+              >
+              <span class="sub-text"
+                >PNG, JPG, WEBP &bull; Auto-optimized for instant store
+                loading</span
+              >
+            </div>
+            <button
+              type="button"
+              class="gallery-browse-btn"
+              onclick="
+                event.stopPropagation();
+                $('#add-product-images').click();
+              "
+            >
+              <i class="bi bi-folder2-open"></i> Browse Photos
+            </button>
+          </div>
+
+          <!-- Staged Previews Area -->
+          <div
+            class="gallery-staged-wrap"
+            id="gallery-staged-wrap"
+            style="display: none"
+          >
+            <div class="gallery-staged-header">
+              <span
+                >Selected for Upload (<span id="gallery-staged-count">0</span
+                >)</span
+              >
+              <button
+                type="button"
+                class="gallery-clear-staged-btn"
+                onclick="clearStagedGalleryImages()"
+              >
+                <i class="bi bi-x-circle"></i> Clear All
+              </button>
+            </div>
+            <div
+              class="multiple-image-preview flex gap-10"
+              id="add-multiple-image-preview"
+            ></div>
+          </div>
+
+          <!-- Action Footer -->
+          <div class="gallery-action-footer">
+            <button
+              type="button"
+              class="gallery-submit-btn"
+              id="btn-add-to-gallery"
+              onclick="addMoreImages()"
+            >
+              <i class="bi bi-cloud-upload-fill"></i> Add to Gallery
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=1.1"></script>
+    <script src="../assets/js/script.js?v=3.0"></script>
+    <script src="../assets/js/product.js?v=5.0"></script>
+    <script>
+      loadCategoryList();
+      loadAllSubCategoryList();
+      loadBrandList();
+      loadProduct();
+      loadStorefrontDisplaySettings();
+
+      const validateInput = (input) => {
+        if (input.value > 5) {
+          input.value = 5;
+        }
+
+        // Ensure value is a single digit
+        if (input.value.length > 1) {
+          input.value = input.value.slice(0, 1);
+        }
+      };
+    </script>
+  </body>
+</html>

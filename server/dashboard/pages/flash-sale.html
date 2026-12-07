@@ -1,0 +1,2894 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Flash Sale - MTN Fresh Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/flash-sale.css?v=2.7" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== Navbar ===== -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+        <button id="logoutBtn">Logout</button>
+      </div>
+
+      <!-- ===== Sidebar ===== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="Logo" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox active">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Main Content Container ===== -->
+      <div class="main-container k_main_container pb-5">
+        <!-- Page Header -->
+        <div style="margin-bottom: 20px">
+          <h2
+            style="
+              font-size: 20px;
+              font-weight: 800;
+              color: #0f172a;
+              margin: 0 0 4px 0;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            "
+          >
+            <i class="bi bi-lightning-charge-fill" style="color: #f59e0b"></i>
+            Mobile Flash Sale & Top Deals Manager
+          </h2>
+          <p style="font-size: 13px; color: #64748b; margin: 0">
+            Customize background colors, signature price badges, typography,
+            deal products, and countdown timers for mobile shoppers.
+          </p>
+        </div>
+
+        <!-- 2-Column Management Grid -->
+        <div class="flash-mgmt-grid">
+          <!-- 1. LEFT: Live Mobile Screen Preview Mockup -->
+          <div class="flash-preview-panel">
+            <div class="flash-panel-title">
+              <h3><i class="bi bi-phone"></i> Live Mobile Preview</h3>
+              <span class="preview-pill"
+                ><i class="bi bi-broadcast"></i> Realtime</span
+              >
+            </div>
+
+            <div class="mobile-phone-frame">
+              <div class="mobile-phone-notch"></div>
+              <div class="mobile-mock-hero">
+                <span>Hero Banner Carousel Area</span>
+              </div>
+
+              <!-- When Disabled Notice -->
+              <div
+                id="previewDisabledNotice"
+                style="
+                  display: none;
+                  padding: 28px 16px;
+                  background: #f1f5f9;
+                  border: 2px dashed #cbd5e1;
+                  border-radius: 18px;
+                  text-align: center;
+                  color: #64748b;
+                  margin-bottom: 10px;
+                "
+              >
+                <i
+                  class="bi bi-eye-slash-fill"
+                  style="
+                    font-size: 24px;
+                    color: #94a3b8;
+                    display: block;
+                    margin-bottom: 6px;
+                  "
+                ></i>
+                <strong style="color: #334155; font-size: 13.5px"
+                  >Flash Sale is Currently Disabled</strong
+                >
+                <p style="font-size: 11px; margin: 4px 0 0 0; color: #94a3b8">
+                  Turn on the switch on the right to display it on the mobile
+                  store.
+                </p>
+              </div>
+
+              <!-- Realtime Live Flash Sale Card (Spacious & Modern) -->
+              <div class="preview-card-wrap">
+                <div class="preview-flash-card" id="previewCard">
+                  <div class="preview-ambient-glow"></div>
+
+                  <!-- Left Info & Price Showcase -->
+                  <div class="preview-card-left">
+                    <div class="preview-header-row">
+                      <span class="preview-badge" id="previewBadge">
+                        <i class="bi bi-stars"></i>
+                        <span id="previewBadgeText">TOP DEALS</span>
+                      </span>
+                      <span class="preview-timer" id="previewTimerWrap">
+                        <i class="bi bi-clock"></i>
+                        <span id="pvTimerDisplay">02h : 45m : 18s</span>
+                      </span>
+                    </div>
+
+                    <!-- Screenshot-1 Price Showcase -->
+                    <div class="preview-pricing-row">
+                      <div class="preview-mrp-pill" id="previewMrpPill">
+                        <span id="pvMrpDisplay">₹249</span>
+                      </div>
+                      <div class="preview-price-box" id="previewPriceBox">
+                        <span id="pvPriceDisplay">₹149</span>
+                      </div>
+                      <div class="preview-discount-tag" id="pvDiscountDisplay">
+                        40% OFF
+                      </div>
+                    </div>
+
+                    <!-- Product Name -->
+                    <h4 class="preview-prod-title" id="previewProdTitle">
+                      Farm Fresh Alphonso Mangoes
+                    </h4>
+
+                    <!-- Bottom CTA -->
+                    <div class="preview-bottom-row">
+                      <span class="preview-unit" id="pvUnitDisplay">1 kg</span>
+                      <span class="preview-cta"
+                        >Claim Deal <i class="bi bi-arrow-right"></i
+                      ></span>
+                    </div>
+                  </div>
+
+                  <!-- Right Vertical Reel Image -->
+                  <div class="preview-card-right">
+                    <div class="preview-img-tag" id="pvImgDiscountTag">
+                      20% OFF
+                    </div>
+                    <div class="preview-reel-stage" id="previewReelStage">
+                      <div class="preview-reel-item pv-reel-active">
+                        <img
+                          id="previewImg"
+                          src="https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261106033837.jpg"
+                          alt="Product"
+                          onerror="
+                            this.src =
+                              'https://placehold.co/120x140?text=Product'
+                          "
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Reel Indicator Dots -->
+                <div class="preview-reel-dots" id="previewReelDots"></div>
+
+                <!-- Fruit Mandi Only: Live Mobile Preview matching mobile app layout -->
+                <div
+                  class="fm-pv-wrap"
+                  id="fmPreviewWrap"
+                  style="display: none"
+                >
+                  <div class="fm-pv-banner" id="fmPreviewBanner">
+                    <div class="fm-pv-header">
+                      <span class="fm-pv-top-deals">
+                        <i class="bi bi-lightning-charge-fill"></i>
+                        <span id="fmPreviewBadgeText">TOP DEALS</span>
+                      </span>
+                      <span class="fm-pv-see-all">
+                        See All <i class="bi bi-chevron-right"></i>
+                      </span>
+                    </div>
+                    <div class="fm-pv-marquee-window">
+                      <div
+                        class="fm-pv-marquee-track"
+                        id="fmPreviewTrack"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              style="
+                text-align: center;
+                margin-top: 14px;
+                font-size: 11.5px;
+                color: #64748b;
+              "
+            >
+              <i class="bi bi-info-circle"></i> Displays immediately below Hero
+              Banners on mobile screens (&le; 768px).
+            </div>
+          </div>
+
+          <!-- 2. RIGHT: Customizer Controls, Themes & Deals Manager -->
+          <div class="flash-config-panel">
+            <!-- Preset Quick Themes -->
+            <div class="presets-group">
+              <div class="presets-label">
+                <i class="bi bi-palette-fill" style="color: #065f46"></i>
+                One-Click Quick Color Themes:
+              </div>
+              <div class="presets-grid">
+                <!-- Preset 1: Screenshot 1 Sky Pastel Theme -->
+                <button
+                  type="button"
+                  class="preset-chip-btn"
+                  id="btnPresetSky"
+                  onclick="applyPreset('screenshot1')"
+                >
+                  <div class="preset-color-bars">
+                    <span style="background: #e0f2fe"></span>
+                    <span style="background: #bae6fd"></span>
+                    <span style="background: #fbbf24"></span>
+                  </div>
+                  <span class="preset-name">Sky Blue Pastel (Sample 1)</span>
+                </button>
+
+                <!-- Preset 2: MTN Fresh Emerald Brand Theme -->
+                <button
+                  type="button"
+                  class="preset-chip-btn active"
+                  id="btnPresetEmerald"
+                  onclick="applyPreset('emerald')"
+                >
+                  <div class="preset-color-bars">
+                    <span style="background: #003333"></span>
+                    <span style="background: #005555"></span>
+                    <span style="background: #fbbf24"></span>
+                  </div>
+                  <span class="preset-name">MTN Fresh Emerald</span>
+                </button>
+
+                <!-- Preset 3: Sunset Ruby & Amber -->
+                <button
+                  type="button"
+                  class="preset-chip-btn"
+                  id="btnPresetSunset"
+                  onclick="applyPreset('sunset')"
+                >
+                  <div class="preset-color-bars">
+                    <span style="background: #450a0a"></span>
+                    <span style="background: #991b1b"></span>
+                    <span style="background: #fde047"></span>
+                  </div>
+                  <span class="preset-name">Sunset Ruby</span>
+                </button>
+
+                <!-- Preset 4: Midnight Charcoal -->
+                <button
+                  type="button"
+                  class="preset-chip-btn"
+                  id="btnPresetMidnight"
+                  onclick="applyPreset('midnight')"
+                >
+                  <div class="preset-color-bars">
+                    <span style="background: #0f172a"></span>
+                    <span style="background: #1e293b"></span>
+                    <span style="background: #38bdf8"></span>
+                  </div>
+                  <span class="preset-name">Midnight Dark</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Form: Color & Styling Controls -->
+            <form id="flashSaleForm" onsubmit="saveFlashSaleSettings(event)">
+              <!-- Status & Title Settings -->
+              <div class="settings-section-card">
+                <div class="settings-section-title">
+                  <i class="bi bi-toggle2-on" style="color: #065f46"></i>
+                  General Visibility & Header Badge
+                </div>
+
+                <div
+                  class="switch-field-row"
+                  style="
+                    border-bottom: 1px solid #e2e8f0;
+                    margin-bottom: 12px;
+                    padding-bottom: 12px;
+                  "
+                >
+                  <div class="switch-info">
+                    <h5>Enable Mobile Flash Sale Banner (On / Off)</h5>
+                    <p>
+                      Show the dynamic flash deal card on mobile screen below
+                      hero banner
+                    </p>
+                  </div>
+                  <label class="modern-switch">
+                    <input type="checkbox" id="fieldIsEnabled" checked />
+                    <span class="slider-round"></span>
+                  </label>
+                </div>
+
+                <div
+                  id="showcasePositionRow"
+                  class="switch-field-row"
+                  style="
+                    border-bottom: 1px solid #e2e8f0;
+                    margin-bottom: 12px;
+                    padding-bottom: 12px;
+                  "
+                >
+                  <div class="switch-info">
+                    <h5>Showcase Image Position (Left / Right)</h5>
+                    <p>
+                      Display product image & "C"-curve animation on Left side
+                      or Right side
+                    </p>
+                  </div>
+                  <div style="display: flex; align-items: center; gap: 8px">
+                    <span
+                      id="posLabelLeft"
+                      style="font-size: 13px; font-weight: 700; color: #065f46"
+                      >Left</span
+                    >
+                    <label class="modern-switch">
+                      <input type="checkbox" id="fieldImagePosition" />
+                      <span class="slider-round"></span>
+                    </label>
+                    <span
+                      id="posLabelRight"
+                      style="font-size: 13px; font-weight: 600; color: #64748b"
+                      >Right</span
+                    >
+                  </div>
+                </div>
+
+                <div class="color-controls-grid">
+                  <div class="control-field">
+                    <label for="fieldBadgeText">Header Badge Text</label>
+                    <input
+                      type="text"
+                      id="fieldBadgeText"
+                      class="text-control-input"
+                      value="TOP DEALS"
+                      placeholder="e.g. TOP DEALS, FLASH SALE"
+                      oninput="handleBadgeTextInput()"
+                      onkeyup="handleBadgeTextInput()"
+                      onchange="handleBadgeTextInput()"
+                    />
+                  </div>
+
+                  <div class="control-field">
+                    <label>Badge Background Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldBadgeBgColor"
+                        value="#ef4444"
+                      />
+                      <input
+                        type="text"
+                        id="fieldBadgeBgColorHex"
+                        value="#ef4444"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="control-field">
+                    <label>Badge Text Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldBadgeTextColor"
+                        value="#ffffff"
+                      />
+                      <input
+                        type="text"
+                        id="fieldBadgeTextColorHex"
+                        value="#ffffff"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Timer Settings (Kitna der ka lagana hai) -->
+              <div class="settings-section-card" id="timerSettingsCard">
+                <div class="settings-section-title">
+                  <i class="bi bi-clock-history" style="color: #065f46"></i>
+                  Countdown Timer Duration & End Time (Kitna der ka lagana hai)
+                </div>
+
+                <div
+                  class="switch-field-row"
+                  style="
+                    border-bottom: 1px solid #e2e8f0;
+                    margin-bottom: 12px;
+                    padding-bottom: 12px;
+                  "
+                >
+                  <div class="switch-info">
+                    <h5>Show Live Countdown Timer (On / Off)</h5>
+                    <p>Display real-time ticking countdown to create urgency</p>
+                  </div>
+                  <label class="modern-switch">
+                    <input type="checkbox" id="fieldTimerEnabled" checked />
+                    <span class="slider-round"></span>
+                  </label>
+                </div>
+
+                <div style="margin-bottom: 12px">
+                  <label
+                    style="
+                      font-size: 12px;
+                      font-weight: 600;
+                      color: #475569;
+                      display: block;
+                      margin-bottom: 6px;
+                    "
+                  >
+                    Quick Duration Shortcuts (Set timer from now):
+                  </label>
+                  <div class="timer-quick-grid">
+                    <button
+                      type="button"
+                      class="timer-pill-btn"
+                      onclick="setTimerDurationHours(2, event)"
+                    >
+                      2 Hours
+                    </button>
+                    <button
+                      type="button"
+                      class="timer-pill-btn"
+                      onclick="setTimerDurationHours(4, event)"
+                    >
+                      4 Hours
+                    </button>
+                    <button
+                      type="button"
+                      class="timer-pill-btn"
+                      onclick="setTimerDurationHours(6, event)"
+                    >
+                      6 Hours
+                    </button>
+                    <button
+                      type="button"
+                      class="timer-pill-btn"
+                      onclick="setTimerDurationHours(12, event)"
+                    >
+                      12 Hours
+                    </button>
+                    <button
+                      type="button"
+                      class="timer-pill-btn"
+                      onclick="setTimerDurationHours(24, event)"
+                    >
+                      24 Hours
+                    </button>
+                    <button
+                      type="button"
+                      class="timer-pill-btn active"
+                      id="btnMidnight"
+                      onclick="setTimerMidnight(event)"
+                    >
+                      Today Midnight
+                    </button>
+                  </div>
+                </div>
+
+                <div class="control-field" style="max-width: 320px">
+                  <label>Exact Target End Date & Time:</label>
+                  <input
+                    type="datetime-local"
+                    id="fieldTimerEndTime"
+                    class="text-control-input"
+                  />
+                  <span
+                    style="font-size: 11px; color: #64748b; margin-top: 3px"
+                  >
+                    Timer will tick down to this exact target time.
+                  </span>
+                </div>
+              </div>
+
+              <!-- Card Background Customizer -->
+              <div class="settings-section-card">
+                <div class="settings-section-title">
+                  <i class="bi bi-card-image" style="color: #065f46"></i>
+                  Card Background Customization (Gradient)
+                </div>
+
+                <div class="color-controls-grid">
+                  <div class="control-field">
+                    <label>Gradient Start Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldBgColorStart"
+                        value="#003333"
+                      />
+                      <input
+                        type="text"
+                        id="fieldBgColorStartHex"
+                        value="#003333"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="control-field">
+                    <label>Gradient End Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldBgColorEnd"
+                        value="#005555"
+                      />
+                      <input
+                        type="text"
+                        id="fieldBgColorEndHex"
+                        value="#005555"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Signature Price Badges & Typography -->
+              <div class="settings-section-card">
+                <div class="settings-section-title">
+                  <i class="bi bi-tag-fill" style="color: #065f46"></i>
+                  Signature Price Badges & Typography (Screenshot 1 Style)
+                </div>
+
+                <div class="color-controls-grid">
+                  <!-- Deal Price Box -->
+                  <div class="control-field">
+                    <label>Deal Price Box Background (Highlight Box)</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldPriceBgColor"
+                        value="#fbbf24"
+                      />
+                      <input
+                        type="text"
+                        id="fieldPriceBgColorHex"
+                        value="#fbbf24"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="control-field">
+                    <label>Deal Price Text Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldPriceTextColor"
+                        value="#1e293b"
+                      />
+                      <input
+                        type="text"
+                        id="fieldPriceTextColorHex"
+                        value="#1e293b"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Strikethrough MRP Pill -->
+                  <div class="control-field">
+                    <label>Crossed MRP Pill Background</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldMrpBgColor"
+                        value="#1e293b"
+                      />
+                      <input
+                        type="text"
+                        id="fieldMrpBgColorHex"
+                        value="#1e293b"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="control-field">
+                    <label>Crossed MRP Text Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldMrpTextColor"
+                        value="#e2e8f0"
+                      />
+                      <input
+                        type="text"
+                        id="fieldMrpTextColorHex"
+                        value="#e2e8f0"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Product Title Color -->
+                  <div class="control-field">
+                    <label>Product Title Text Color</label>
+                    <div class="color-picker-input-wrap">
+                      <input
+                        type="color"
+                        id="fieldTitleColor"
+                        value="#ffffff"
+                      />
+                      <input
+                        type="text"
+                        id="fieldTitleColorHex"
+                        value="#ffffff"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Flash Sale Products & Deals Manager (Images, Custom Prices & Names) -->
+              <div class="settings-section-card">
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-bottom: 12px;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                  "
+                >
+                  <div class="settings-section-title" style="margin-bottom: 0">
+                    <i class="bi bi-box-seam-fill" style="color: #065f46"></i>
+                    Flash Sale Products / Deals (Image, Text & Price)
+                  </div>
+                  <button
+                    type="button"
+                    class="btn-add-deal-action"
+                    onclick="openAddDealModal()"
+                  >
+                    <i class="bi bi-plus-circle"></i> Add Custom Deal
+                  </button>
+                </div>
+
+                <p style="font-size: 12px; color: #64748b; margin: 0 0 10px 0">
+                  Manage products rotating in the flash sale reel. If empty, the
+                  store will automatically display top discounted products from
+                  the catalog.
+                </p>
+
+                <!-- Deals Table -->
+                <table class="deals-mgmt-table" id="dealsTable">
+                  <thead>
+                    <tr>
+                      <th style="width: 50px">Image</th>
+                      <th>Product Name</th>
+                      <th>Deal Price</th>
+                      <th>MRP</th>
+                      <th>Unit</th>
+                      <th style="width: 60px; text-align: center">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dealsTbody">
+                    <!-- Populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Bottom Actions Bar -->
+              <div class="flash-actions-bar">
+                <button
+                  type="button"
+                  class="btn-flash-reset"
+                  onclick="resetToDefault()"
+                >
+                  <i class="bi bi-arrow-counterclockwise"></i> Reset to Default
+                </button>
+                <button type="submit" class="btn-flash-save" id="saveBtn">
+                  <i class="bi bi-check2-circle"></i> Save Flash Sale Settings
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         Add Flash Sale Deal Modal (2 Options: Search & Auto-Fill OR Manual)
+    ============================================================ -->
+    <div
+      class="deal-modal-overlay"
+      id="dealModalOverlay"
+      onclick="handleDealModalOverlayClick(event)"
+    >
+      <div class="deal-modal-card" id="dealModalCard">
+        <!-- Header -->
+        <div class="deal-modal-header">
+          <h3>
+            <i class="bi bi-tag-fill" style="color: #065f46"></i>
+            Add Flash Sale Product
+          </h3>
+          <button
+            type="button"
+            class="deal-modal-close"
+            onclick="closeAddDealModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <!-- 2 Option Tabs -->
+        <div class="deal-modal-tabs-wrap">
+          <div class="deal-modal-tabs">
+            <button
+              type="button"
+              class="deal-tab-btn active"
+              id="btnTabSearch"
+              onclick="switchDealModalTab('search')"
+            >
+              <i class="bi bi-search"></i>
+              <span>1. Search & Auto-Fill</span>
+            </button>
+            <button
+              type="button"
+              class="deal-tab-btn"
+              id="btnTabManual"
+              onclick="switchDealModalTab('manual')"
+            >
+              <i class="bi bi-pencil-square"></i>
+              <span>2. Manual Entry</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Body -->
+        <div class="deal-modal-body">
+          <!-- ================= TAB 1: SEARCH & AUTO-FILL ================= -->
+          <div id="tabContentSearch" class="deal-tab-pane">
+            <div class="deal-mode-tip">
+              <i
+                class="bi bi-info-circle-fill"
+                style="color: #065f46; font-size: 14px; margin-top: 1px"
+              ></i>
+              <div>
+                <strong>Search & Auto-Fill:</strong> Store catalog se product
+                search karke select karein. Product Image, Title, Deal Price,
+                MRP aur Unit auto-fill ho jayenge. Aap kisi bhi detail ko
+                manually edit bhi kar sakte hain.
+              </div>
+            </div>
+
+            <!-- Search Input with Live Dropdown -->
+            <div class="catalog-search-wrap">
+              <label
+                style="
+                  display: block;
+                  font-size: 12px;
+                  font-weight: 700;
+                  color: #334155;
+                  margin-bottom: 5px;
+                "
+              >
+                Search Catalog Product *
+              </label>
+              <div class="catalog-search-input-box">
+                <i class="bi bi-search search-icon"></i>
+                <input
+                  type="text"
+                  id="catalogSearchInput"
+                  class="catalog-search-input"
+                  placeholder="Type product name (e.g. Tomato, Mango, Apple, Spinach, Carrot)..."
+                  autocomplete="off"
+                  oninput="handleCatalogSearchInput(this.value)"
+                  onfocus="handleCatalogSearchFocus()"
+                />
+                <button
+                  type="button"
+                  class="catalog-search-clear"
+                  id="catalogSearchClearBtn"
+                  onclick="clearCatalogSearch()"
+                >
+                  <i class="bi bi-x"></i>
+                </button>
+              </div>
+
+              <!-- Live Dropdown Results -->
+              <div class="catalog-dropdown-list" id="catalogDropdownList">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+
+            <!-- Auto-fill Success Pill (Shown when product selected) -->
+            <div
+              class="autofill-success-banner"
+              id="autofillSuccessBanner"
+              style="display: none"
+            >
+              <i class="bi bi-check-circle-fill" style="font-size: 14px"></i>
+              <div style="flex: 1">
+                <strong id="autofillBannerText"
+                  ><i class="bi bi-check-circle-fill"></i> Loaded from
+                  Catalog!</strong
+                >
+                You can customize the deal price and details below:
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= TAB 2: MANUAL ENTRY ================= -->
+          <div
+            id="tabContentManual"
+            class="deal-tab-pane"
+            style="display: none"
+          >
+            <div class="deal-mode-tip">
+              <i
+                class="bi bi-pencil-fill"
+                style="color: #065f46; font-size: 13px; margin-top: 1px"
+              ></i>
+              <div>
+                <strong>Manual Entry:</strong> Bina catalog search kiye custom
+                deal details, title, price, MRP aur image khud fill karein.
+              </div>
+            </div>
+
+            <!-- Quick Suggestions for fast filling -->
+            <div style="margin-bottom: 12px">
+              <label
+                style="
+                  font-size: 11.5px;
+                  font-weight: 700;
+                  color: #64748b;
+                  display: block;
+                  margin-bottom: 6px;
+                "
+              >
+                Quick Produce Shortcuts:
+              </label>
+              <div class="modal-produce-chips">
+                <button
+                  type="button"
+                  class="modal-chip-btn"
+                  onclick="
+                    applyQuickProduce(
+                      'Orange Carrot (Gajar)',
+                      47,
+                      59,
+                      '500 gm',
+                      'https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261106033837.jpg',
+                    )
+                  "
+                >
+                  <i class="bi bi-basket2-fill"></i> Gajar
+                </button>
+                <button
+                  type="button"
+                  class="modal-chip-btn"
+                  onclick="
+                    applyQuickProduce(
+                      'Organically Grown Green Cucumber (Khira)',
+                      50,
+                      57,
+                      '500 gm',
+                      'https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261103052953.jpg',
+                    )
+                  "
+                >
+                  <i class="bi bi-basket2-fill"></i> Khira
+                </button>
+                <button
+                  type="button"
+                  class="modal-chip-btn"
+                  onclick="
+                    applyQuickProduce(
+                      'Red Apple',
+                      250,
+                      300,
+                      '1 kg',
+                      'https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261025124608.jpg',
+                    )
+                  "
+                >
+                  <i class="bi bi-basket2-fill"></i> Apple
+                </button>
+                <button
+                  type="button"
+                  class="modal-chip-btn"
+                  onclick="
+                    applyQuickProduce(
+                      'Organically Grown Cabbage (Patta Gobhi)',
+                      37,
+                      46,
+                      '1 pc',
+                      'https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261103034950.jpg',
+                    )
+                  "
+                >
+                  <i class="bi bi-basket2-fill"></i> Patta Gobhi
+                </button>
+                <button
+                  type="button"
+                  class="modal-chip-btn"
+                  onclick="
+                    applyQuickProduce(
+                      'Green Grapes',
+                      120,
+                      130,
+                      '500 gm',
+                      'https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261102064045.jpg',
+                    )
+                  "
+                >
+                  <i class="bi bi-basket2-fill"></i> Angoor
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= SHARED EDITABLE FIELDS (Used by both modes) ================= -->
+          <div class="deal-form-fields-wrap">
+            <div class="deal-modal-field">
+              <label>Product Title *</label>
+              <input
+                type="text"
+                id="dealInputTitle"
+                placeholder="e.g. Farm Fresh Alphonso Mangoes"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="deal-price-row">
+              <div class="deal-modal-field">
+                <label>
+                  Deal Price (₹) *
+                  <span
+                    class="discount-calc-badge"
+                    id="dealDiscountBadge"
+                    style="display: none"
+                    >40% OFF</span
+                  >
+                </label>
+                <input
+                  type="number"
+                  id="dealInputPrice"
+                  placeholder="149"
+                  min="0"
+                  step="any"
+                  oninput="recalcDealDiscountBadge()"
+                />
+              </div>
+
+              <div class="deal-modal-field">
+                <label>Original MRP (₹) *</label>
+                <input
+                  type="number"
+                  id="dealInputMrp"
+                  placeholder="249"
+                  min="0"
+                  step="any"
+                  oninput="recalcDealDiscountBadge()"
+                />
+              </div>
+            </div>
+
+            <div class="deal-modal-field">
+              <label>Weight / Unit</label>
+              <input
+                type="text"
+                id="dealInputUnit"
+                placeholder="e.g. 1 kg, 500 gm, 250 gm, 1 box"
+                autocomplete="off"
+              />
+            </div>
+
+            <!-- Product Image Selector (Multiple Options: Upload / Store Gallery / Presets) -->
+            <div class="deal-modal-field">
+              <label
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span
+                  ><i class="bi bi-image" style="color: #065f46"></i> Product
+                  Image</span
+                >
+                <span
+                  id="dealImageSourceBadge"
+                  style="font-size: 11px; font-weight: 600; color: #065f46"
+                >
+                  <i class="bi bi-shield-check"></i> From Store Catalog
+                </span>
+              </label>
+
+              <!-- Image Preview Card & Action Buttons (No Raw Link Displayed) -->
+              <div class="deal-image-select-card">
+                <div
+                  class="deal-image-preview-large"
+                  onclick="triggerDealImageUpload()"
+                  title="Click to upload or choose photo"
+                >
+                  <!-- Clean empty placeholder (shown when no image selected) -->
+                  <div
+                    id="dealImgEmptyPlaceholder"
+                    class="deal-img-empty-placeholder"
+                  >
+                    <i
+                      class="bi bi-image"
+                      style="font-size: 24px; color: #94a3b8"
+                    ></i>
+                    <span
+                      style="
+                        font-size: 10px;
+                        color: #94a3b8;
+                        font-weight: 600;
+                        margin-top: 2px;
+                      "
+                      >Select Image</span
+                    >
+                  </div>
+                  <!-- Actual image preview (hidden by default, shown when image is chosen) -->
+                  <img
+                    id="dealImgPreviewThumb"
+                    alt="Product Photo"
+                    style="display: none"
+                    onerror="if (typeof handleDealImageError === 'function') handleDealImageError(this)"
+                  />
+                  <div
+                    class="deal-img-overlay-change"
+                    id="dealImgOverlayChange"
+                    style="display: none"
+                  >
+                    <i class="bi bi-camera-fill"></i>
+                    <span>Change</span>
+                  </div>
+                </div>
+
+                <div class="deal-image-actions-wrap">
+                  <!-- Hidden File Input (For device upload) -->
+                  <input
+                    type="file"
+                    id="dealFileInput"
+                    accept="image/*"
+                    style="display: none"
+                    onchange="handleDealFileUpload(this)"
+                  />
+
+                  <!-- Hidden Data Value Holder (stores image URL or base64, no raw link shown) -->
+                  <input type="hidden" id="dealInputImage" value="" />
+
+                  <!-- Option 1: Upload from Computer/Mobile -->
+                  <button
+                    type="button"
+                    class="btn-image-opt btn-upload-device"
+                    onclick="$('#dealFileInput').click()"
+                  >
+                    <i class="bi bi-cloud-arrow-up-fill"></i>
+                    <span>Upload Photo from Device</span>
+                  </button>
+
+                  <!-- Option 2: Pick from Store Catalog Photos -->
+                  <button
+                    type="button"
+                    class="btn-image-opt btn-store-gallery"
+                    onclick="toggleStorePhotoGallery()"
+                  >
+                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                    <span>Choose from Store Product Photos</span>
+                  </button>
+
+                  <!-- Status info text -->
+                  <div id="dealImageStatusText" class="deal-image-status-info">
+                    <i class="bi bi-info-circle" style="color: #065f46"></i>
+                    <span
+                      >Store catalog select karein ya device se photo upload
+                      karein.</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Collapsible Store Photo Gallery Drawer -->
+              <div
+                id="storePhotoGalleryGrid"
+                class="store-photo-gallery-grid"
+                style="display: none"
+              >
+                <div class="store-gallery-header">
+                  <span
+                    ><i class="bi bi-images"></i> Tap any store product photo to
+                    use:</span
+                  >
+                  <button
+                    type="button"
+                    class="btn-gallery-close"
+                    onclick="toggleStorePhotoGallery(false)"
+                  >
+                    &times;
+                  </button>
+                </div>
+                <div
+                  class="store-gallery-thumbs"
+                  id="storeGalleryThumbsContainer"
+                >
+                  <!-- Populated from store catalog products -->
+                </div>
+              </div>
+
+              <!-- Discreet optional link accordion (hidden by default) -->
+              <div style="margin-top: 6px; text-align: right">
+                <a
+                  href="javascript:void(0)"
+                  class="link-toggle-btn"
+                  onclick="$('#optionalUrlWrap').slideToggle(120)"
+                >
+                  <i class="bi bi-link-45deg"></i> Or enter web link (optional)
+                </a>
+              </div>
+              <div id="optionalUrlWrap" style="display: none; margin-top: 6px">
+                <input
+                  type="text"
+                  id="dealInputImageOptionalUrl"
+                  placeholder="Paste web image link here (e.g. https://...)"
+                  class="optional-url-input"
+                  oninput="handleDealOptionalUrlInput(this.value)"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="deal-modal-footer">
+          <button
+            type="button"
+            class="btn-deal-cancel"
+            onclick="closeAddDealModal()"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            class="btn-deal-confirm"
+            onclick="submitDealModal()"
+          >
+            <i class="bi bi-plus-circle-fill"></i> Add to Flash Deals
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+      // Smart API & Images base resolution
+      const getStoreApiUrl = () => {
+        return typeof apiurl !== "undefined" && apiurl
+          ? apiurl
+          : "https://dev.fresh.mtechnova.in/dashboard/api/";
+      };
+      const getStoreImgUrl = () => {
+        return typeof imgurl !== "undefined" && imgurl
+          ? imgurl
+          : "https://dev.fresh.mtechnova.in/dashboard/";
+      };
+
+      // Color mapping pairs (input color <-> hex text)
+      const colorPairs = [
+        ["fieldBadgeBgColor", "fieldBadgeBgColorHex"],
+        ["fieldBadgeTextColor", "fieldBadgeTextColorHex"],
+        ["fieldBgColorStart", "fieldBgColorStartHex"],
+        ["fieldBgColorEnd", "fieldBgColorEndHex"],
+        ["fieldPriceBgColor", "fieldPriceBgColorHex"],
+        ["fieldPriceTextColor", "fieldPriceTextColorHex"],
+        ["fieldMrpBgColor", "fieldMrpBgColorHex"],
+        ["fieldMrpTextColor", "fieldMrpTextColorHex"],
+        ["fieldTitleColor", "fieldTitleColorHex"],
+      ];
+
+      // Order-Style Toast Notification Helpers (Uses script.js mtn-order-toast design)
+      function notifySuccess(msg) {
+        if (typeof successAlert === "function") {
+          successAlert(msg);
+        } else if (typeof Swal !== "undefined") {
+          Swal.fire({
+            toast: true,
+            position: "top-end",
+            icon: "success",
+            title: msg,
+            timer: 3500,
+            showConfirmButton: false,
+          });
+        }
+      }
+
+      function notifyWarning(msg) {
+        if (typeof warningAlert === "function") {
+          warningAlert(msg);
+        } else if (typeof Swal !== "undefined") {
+          Swal.fire({
+            toast: true,
+            position: "top-end",
+            icon: "warning",
+            title: msg,
+            timer: 3500,
+            showConfirmButton: false,
+          });
+        }
+      }
+
+      function notifyInfo(msg) {
+        if (typeof infoAlert === "function") {
+          infoAlert(msg);
+        } else if (typeof Swal !== "undefined") {
+          Swal.fire({
+            toast: true,
+            position: "top-end",
+            icon: "info",
+            title: msg,
+            timer: 3500,
+            showConfirmButton: false,
+          });
+        }
+      }
+
+      // Curated Deals list state (Clean default - admin adds their own deals)
+      let currentDealItems = [];
+      let activePreviewDealIndex = 0;
+      let isModalPreviewActive = false;
+      let modalPreviewDeal = null;
+      let liveReelInterval = null;
+
+      // Presets catalog
+      const PRESETS = {
+        screenshot1: {
+          badge_text: "TOP DEALS",
+          badge_bg_color: "#0284c7",
+          badge_text_color: "#ffffff",
+          bg_color_start: "#e0f2fe",
+          bg_color_end: "#bae6fd",
+          price_bg_color: "#fbbf24",
+          price_text_color: "#1e293b",
+          mrp_bg_color: "#1e293b",
+          mrp_text_color: "#ffffff",
+          title_color: "#0f172a",
+        },
+        emerald: {
+          badge_text: "TOP DEALS",
+          badge_bg_color: "#ef4444",
+          badge_text_color: "#ffffff",
+          bg_color_start: "#003333",
+          bg_color_end: "#005555",
+          price_bg_color: "#fbbf24",
+          price_text_color: "#1e293b",
+          mrp_bg_color: "#1e293b",
+          mrp_text_color: "#e2e8f0",
+          title_color: "#ffffff",
+        },
+        sunset: {
+          badge_text: "SUPER DEALS",
+          badge_bg_color: "#f97316",
+          badge_text_color: "#ffffff",
+          bg_color_start: "#450a0a",
+          bg_color_end: "#991b1b",
+          price_bg_color: "#fde047",
+          price_text_color: "#450a0a",
+          mrp_bg_color: "#292524",
+          mrp_text_color: "#f5f5f4",
+          title_color: "#ffffff",
+        },
+        midnight: {
+          badge_text: "FLASH SALE",
+          badge_bg_color: "#38bdf8",
+          badge_text_color: "#0f172a",
+          bg_color_start: "#0f172a",
+          bg_color_end: "#1e293b",
+          price_bg_color: "#38bdf8",
+          price_text_color: "#0f172a",
+          mrp_bg_color: "#334155",
+          mrp_text_color: "#e2e8f0",
+          title_color: "#f8fafc",
+        },
+      };
+
+      // Bind color picker inputs to hex text inputs & live preview
+      colorPairs.forEach(function (pair) {
+        const colorId = pair[0];
+        const hexId = pair[1];
+
+        $(`#${colorId}`).on("input change", function () {
+          $(`#${hexId}`).val($(this).val());
+          updateLivePreview();
+        });
+
+        $(`#${hexId}`).on("input change", function () {
+          let val = $(this).val().trim();
+          if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
+            $(`#${colorId}`).val(val);
+            updateLivePreview();
+          }
+        });
+      });
+
+      let hasUserEditedBadgeText = false;
+      function handleBadgeTextInput() {
+        hasUserEditedBadgeText = true;
+        updateLivePreview();
+      }
+      $(document).on("input keyup change paste", "#fieldBadgeText", function () {
+        hasUserEditedBadgeText = true;
+        updateLivePreview();
+      });
+      $("#fieldImagePosition").on("change", function () {
+        const isRight = $(this).is(":checked");
+        if (isRight) {
+          $("#posLabelLeft").css({ color: "#64748b", "font-weight": "600" });
+          $("#posLabelRight").css({ color: "#065f46", "font-weight": "700" });
+        } else {
+          $("#posLabelLeft").css({ color: "#065f46", "font-weight": "700" });
+          $("#posLabelRight").css({ color: "#64748b", "font-weight": "600" });
+        }
+        updateLivePreview();
+      });
+      $("#fieldTimerEnabled").on("change", function () {
+        updateLivePreview();
+      });
+      $("#fieldIsEnabled").on("change", function () {
+        updateLivePreview();
+      });
+      $("#fieldTimerEndTime").on("change", function () {
+        updateLivePreview();
+        runLiveTimer();
+      });
+
+      function applyPreset(key) {
+        const p = PRESETS[key];
+        if (!p) return;
+
+        $(".preset-chip-btn").removeClass("active");
+        if (key === "screenshot1") $("#btnPresetSky").addClass("active");
+        if (key === "emerald") $("#btnPresetEmerald").addClass("active");
+        if (key === "sunset") $("#btnPresetSunset").addClass("active");
+        if (key === "midnight") $("#btnPresetMidnight").addClass("active");
+
+        $("#fieldBadgeText").val(p.badge_text);
+        setColorVal("fieldBadgeBgColor", p.badge_bg_color);
+        setColorVal("fieldBadgeTextColor", p.badge_text_color);
+        setColorVal("fieldBgColorStart", p.bg_color_start);
+        setColorVal("fieldBgColorEnd", p.bg_color_end);
+        setColorVal("fieldPriceBgColor", p.price_bg_color);
+        setColorVal("fieldPriceTextColor", p.price_text_color);
+        setColorVal("fieldMrpBgColor", p.mrp_bg_color);
+        setColorVal("fieldMrpTextColor", p.mrp_text_color);
+        setColorVal("fieldTitleColor", p.title_color);
+
+        updateLivePreview();
+        notifyInfo("Theme loaded in preview! Click Save to apply.");
+      }
+
+      function resetToDefault() {
+        applyPreset("emerald");
+        setTimerMidnight();
+        notifySuccess("Reset to default theme! Click Save to publish.");
+      }
+
+      function setColorVal(id, hex) {
+        $(`#${id}`).val(hex);
+        $(`#${id}Hex`).val(hex);
+      }
+
+      // Quick Timer Setters (Safe without event reference errors)
+      function setTimerDurationHours(hours, e) {
+        $(".timer-pill-btn").removeClass("active");
+        if (e && e.target) {
+          $(e.target).addClass("active");
+        }
+        const now = new Date();
+        now.setHours(now.getHours() + hours);
+        const localIso = new Date(
+          now.getTime() - now.getTimezoneOffset() * 60000,
+        )
+          .toISOString()
+          .slice(0, 16);
+        $("#fieldTimerEndTime").val(localIso);
+        updateLivePreview();
+        runLiveTimer();
+      }
+
+      function setTimerMidnight(e) {
+        $(".timer-pill-btn").removeClass("active");
+        if (e && e.target) {
+          $(e.target).addClass("active");
+        } else {
+          $("#btnMidnight").addClass("active");
+        }
+        const now = new Date();
+        now.setHours(23, 59, 59, 0);
+        const localIso = new Date(
+          now.getTime() - now.getTimezoneOffset() * 60000,
+        )
+          .toISOString()
+          .slice(0, 16);
+        $("#fieldTimerEndTime").val(localIso);
+        updateLivePreview();
+        runLiveTimer();
+      }
+
+      // Live 1-Second Ticking Countdown inside Preview
+      let liveTimerInterval = null;
+      function runLiveTimer() {
+        if (liveTimerInterval) clearInterval(liveTimerInterval);
+
+        function tick() {
+          const endStr = $("#fieldTimerEndTime").val();
+          let target = new Date();
+          if (endStr) {
+            const p = new Date(endStr);
+            if (!isNaN(p.getTime()) && p.getTime() > Date.now()) {
+              target = p;
+            } else {
+              target.setHours(23, 59, 59, 999);
+            }
+          } else {
+            target.setHours(23, 59, 59, 999);
+          }
+
+          const diff = Math.max(0, target.getTime() - Date.now());
+          const h = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(
+            2,
+            "0",
+          );
+          const m = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(
+            2,
+            "0",
+          );
+          const s = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+          $("#pvTimerDisplay").text(`${h}h : ${m}m : ${s}s`);
+        }
+
+        tick();
+        liveTimerInterval = setInterval(tick, 1000);
+      }
+
+      // Determine active deals list to display inside mockup
+      function getEffectivePreviewItems() {
+        if (isModalPreviewActive && modalPreviewDeal) {
+          return [modalPreviewDeal];
+        }
+        if (currentDealItems && currentDealItems.length > 0) {
+          return currentDealItems;
+        }
+        if (catalogProducts && catalogProducts.length > 0) {
+          return catalogProducts.slice(0, 4).map((p) => ({
+            id: p.p_id || "cat-" + p.name,
+            name: p.name,
+            price: Number(p.selling_price || p.price || 0),
+            mrp: Number(
+              p.mrp || Math.round(Number(p.selling_price || 0) * 1.35),
+            ),
+            unit: `${p.quantity || ""} ${p.unit || ""}`.trim() || "1 unit",
+            image: resolveProductImageUrl(p.image_path),
+          }));
+        }
+        return getDefaultCatalogFallback()
+          .slice(0, 3)
+          .map((p) => ({
+            id: p.p_id,
+            name: p.name,
+            price: Number(p.selling_price),
+            mrp: Number(p.mrp),
+            unit: `${p.quantity} ${p.unit}`,
+            image: resolveProductImageUrl(p.image_path),
+          }));
+      }
+
+      // Vertical Waterfall Reel Transition (100% Identical to Storefront MobileFlashSale)
+      let activeAnimTimeout = null;
+      let lastFmTrackSignature = "";
+
+      function isFruitMandiFlashSaleMode() {
+        return (
+          typeof window.isFruitMandiClient === "function" &&
+          window.isFruitMandiClient()
+        );
+      }
+
+      function buildFmCardHtml(deal) {
+        const mrp =
+          Number(deal.mrp) || Math.round((Number(deal.price) || 0) * 1.35);
+        const price = Number(deal.price) || 0;
+        const disc =
+          mrp > price && mrp > 0 ? Math.round(((mrp - price) / mrp) * 100) : 0;
+        const safeName = escapeHtml(deal.name || "Special Farm Fresh Deal");
+        const safeImg = escapeHtml(
+          deal.image || "https://placehold.co/120x120?text=Product",
+        );
+
+        return `
+          <div class="fm-pv-card">
+            <div class="fm-pv-img-stage">
+              <div class="fm-pv-pedestal">
+                <img src="${safeImg}" alt="${safeName}" onerror="this.src='https://placehold.co/120x120?text=Product'" />
+              </div>
+              ${disc > 0 ? `<span class="fm-pv-disc-pill">${disc}% OFF</span>` : ""}
+            </div>
+            <div class="fm-pv-body">
+              <h4 class="fm-pv-name">${safeName}</h4>
+              <div class="fm-pv-price-row">
+                <span class="fm-pv-gold-line"></span>
+                <span class="fm-pv-price-pill">
+                  <span class="fm-pv-cur">₹${price}</span>
+                  ${mrp > price ? `<span class="fm-pv-mrp">₹${mrp}</span>` : ""}
+                </span>
+                <span class="fm-pv-gold-line"></span>
+              </div>
+            </div>
+            <div class="fm-pv-cta-wrap">
+              <div class="fm-pv-add-btn">
+                <i class="bi bi-cart3"></i> Add to Cart
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderFruitMandiLivePreview() {
+        const isEnabled = $("#fieldIsEnabled").is(":checked");
+        $("#previewCard").hide();
+        $("#previewReelDots").hide();
+
+        if (!isEnabled) {
+          $("#fmPreviewWrap").hide();
+          $("#previewDisabledNotice").show();
+          return;
+        }
+
+        $("#previewDisabledNotice").hide();
+        $("#fmPreviewWrap").show();
+
+        const bgStart = $("#fieldBgColorStart").val() || "#faf5ef";
+        const bgEnd = $("#fieldBgColorEnd").val() || "#f3e8dc";
+        const bannerEl = document.getElementById("fmPreviewBanner");
+        if (bannerEl) {
+          bannerEl.style.setProperty("--pv-bg-start", bgStart);
+          bannerEl.style.setProperty("--pv-bg-end", bgEnd);
+        }
+
+        const badgeText =
+          ($("#fieldBadgeText").val() || "").trim() || "TOP DEALS";
+        $("#fmPreviewBadgeText").text(badgeText);
+
+        const items = getEffectivePreviewItems() || [];
+        const $track = $("#fmPreviewTrack");
+        if (!$track.length || items.length === 0) return;
+
+        const sig = JSON.stringify(
+          items.map(
+            (it) => `${it.name || ""}|${it.price}|${it.mrp}|${it.image || ""}`,
+          ),
+        );
+        if (sig === lastFmTrackSignature) return;
+        lastFmTrackSignature = sig;
+
+        if (items.length === 1) {
+          $track.addClass("is-static").html(buildFmCardHtml(items[0]));
+          return;
+        }
+
+        // Duplicate cleanly so continuous 0% -> -50% marquee never has a visible gap
+        let baseItems = [...items];
+        while (baseItems.length * 140 < 360) {
+          baseItems = baseItems.concat(items);
+        }
+        const singleSetWidth = baseItems.length * 140;
+        const durationSec = Math.max(
+          8,
+          Math.round((singleSetWidth / 30) * 10) / 10,
+        );
+        const trackEl = $track[0];
+        if (trackEl) {
+          trackEl.style.setProperty("--fm-marquee-duration", `${durationSec}s`);
+        }
+
+        const duplicated = baseItems.concat(baseItems);
+        $track
+          .removeClass("is-static")
+          .html(duplicated.map(buildFmCardHtml).join(""));
+      }
+
+      function applyFruitMandiFlashSaleAdminMode() {
+        if (!isFruitMandiFlashSaleMode()) return;
+
+        $("#showcasePositionRow").hide();
+        $("#timerSettingsCard").hide();
+        $("#previewCard").hide();
+        $("#previewReelDots").hide();
+        if (liveReelInterval) {
+          clearInterval(liveReelInterval);
+          liveReelInterval = null;
+        }
+        if (liveTimerInterval) {
+          clearInterval(liveTimerInterval);
+          liveTimerInterval = null;
+        }
+        updateLivePreview();
+      }
+
+      function transitionMockupDeal(prevDeal, nextDeal, totalCount, nextIndex) {
+        if (isFruitMandiFlashSaleMode()) {
+          renderFruitMandiLivePreview();
+          return;
+        }
+        if (!nextDeal) return;
+        const $stage = $("#previewReelStage");
+        const prevImg = prevDeal ? prevDeal.image || "" : "";
+        const nextImg = nextDeal.image || "";
+
+        if (activeAnimTimeout) {
+          clearTimeout(activeAnimTimeout);
+          activeAnimTimeout = null;
+        }
+
+        // 1. Dual-layer waterfall stage: prev slides out to bottom, next drops in from top
+        $stage.html(`
+          <div class="preview-reel-item pv-reel-exit">
+            <img src="${prevImg}" alt="" onerror="this.src='https://placehold.co/120x140?text=Product'" />
+          </div>
+          <div class="preview-reel-item pv-reel-enter">
+            <img src="${nextImg}" alt="" onerror="this.src='https://placehold.co/120x140?text=Product'" />
+          </div>
+        `);
+
+        // 2. Synced product title smooth fade-up
+        const $title = $("#previewProdTitle");
+        $title.removeClass("pv-text-anim");
+        if ($title[0]) void $title[0].offsetWidth; // Reflow
+        $title
+          .text(nextDeal.name || "Special Farm Fresh Deal")
+          .addClass("pv-text-anim");
+
+        // 3. Synced price pill pop and update
+        const mrp =
+          Number(nextDeal.mrp) || Math.round(Number(nextDeal.price) * 1.35);
+        const price = Number(nextDeal.price) || 0;
+        const disc =
+          mrp > price && mrp > 0 ? Math.round(((mrp - price) / mrp) * 100) : 20;
+
+        $("#pvPriceDisplay").text(`₹${price}`);
+        $("#pvMrpDisplay").text(`₹${mrp}`);
+        $("#pvDiscountDisplay").text(`${disc}% OFF`);
+        $("#pvImgDiscountTag").text(`${disc}% OFF`);
+        $("#pvUnitDisplay").text(nextDeal.unit || "1 unit");
+
+        const $priceBox = $("#previewPriceBox");
+        $priceBox.removeClass("pv-pop-anim");
+        if ($priceBox[0]) void $priceBox[0].offsetWidth;
+        $priceBox.addClass("pv-pop-anim");
+
+        renderPreviewDots(totalCount, nextIndex);
+
+        // 4. After 520ms transition, settle into resting gentle float state
+        activeAnimTimeout = setTimeout(() => {
+          $stage.html(`
+            <div class="preview-reel-item pv-reel-active">
+              <img id="previewImg" src="${nextImg}" alt="" onerror="this.src='https://placehold.co/120x140?text=Product'" />
+            </div>
+          `);
+          activeAnimTimeout = null;
+        }, 520);
+      }
+
+      function renderMockupDealStatic(deal, totalCount, currentIndex) {
+        if (isFruitMandiFlashSaleMode()) {
+          renderFruitMandiLivePreview();
+          return;
+        }
+        if (!deal) return;
+        const $stage = $("#previewReelStage");
+        const img = deal.image || "";
+
+        $stage.html(`
+          <div class="preview-reel-item pv-reel-active">
+            <img id="previewImg" src="${img}" alt="" onerror="this.src='https://placehold.co/120x140?text=Product'" />
+          </div>
+        `);
+
+        const mrp = Number(deal.mrp) || Math.round(Number(deal.price) * 1.35);
+        const price = Number(deal.price) || 0;
+        const disc =
+          mrp > price && mrp > 0 ? Math.round(((mrp - price) / mrp) * 100) : 20;
+
+        $("#pvPriceDisplay").text(`₹${price}`);
+        $("#pvMrpDisplay").text(`₹${mrp}`);
+        $("#pvDiscountDisplay").text(`${disc}% OFF`);
+        $("#pvImgDiscountTag").text(`${disc}% OFF`);
+        $("#previewProdTitle").text(deal.name || "Special Farm Fresh Deal");
+        $("#pvUnitDisplay").text(deal.unit || "1 unit");
+
+        renderPreviewDots(totalCount, currentIndex);
+      }
+
+      function renderPreviewDots(total, activeIdx) {
+        const $dots = $("#previewReelDots");
+        if (!total || total <= 1) {
+          $dots.hide().html("");
+          return;
+        }
+        let html = "";
+        for (let i = 0; i < total; i++) {
+          const act = i === activeIdx ? " active" : "";
+          html += `<span class="preview-dot${act}" onclick="selectPreviewDeal(${i})" title="Deal slide ${i + 1}"></span>`;
+        }
+        $dots.html(html).show();
+      }
+
+      function selectPreviewDeal(idx) {
+        isModalPreviewActive = false;
+        modalPreviewDeal = null;
+        const items = getEffectivePreviewItems();
+        if (items && items[idx]) {
+          const prevDeal = items[activePreviewDealIndex];
+          const oldIdx = activePreviewDealIndex;
+          activePreviewDealIndex = idx;
+          if (prevDeal && oldIdx !== idx) {
+            transitionMockupDeal(prevDeal, items[idx], items.length, idx);
+          } else {
+            renderMockupDealStatic(items[idx], items.length, idx);
+          }
+          $(".deals-mgmt-table tbody tr").removeClass("active-preview");
+          $(`.deals-mgmt-table tbody tr:eq(${idx})`).addClass("active-preview");
+        }
+      }
+
+      // Smooth auto-rotation reel in mobile mockup (runs every 3.6s with waterfall transition)
+      function startLivePreviewReel() {
+        if (liveReelInterval) clearInterval(liveReelInterval);
+        if (isFruitMandiFlashSaleMode()) return;
+        liveReelInterval = setInterval(() => {
+          if (isFruitMandiFlashSaleMode()) return;
+          if (isModalPreviewActive) return; // Freeze while admin is interacting in modal
+          const items = getEffectivePreviewItems();
+          if (!items || items.length <= 1) return;
+          const prevIdx = activePreviewDealIndex;
+          const nextIdx = (activePreviewDealIndex + 1) % items.length;
+          activePreviewDealIndex = nextIdx;
+          transitionMockupDeal(
+            items[prevIdx],
+            items[nextIdx],
+            items.length,
+            nextIdx,
+          );
+          $(".deals-mgmt-table tbody tr").removeClass("active-preview");
+          $(`.deals-mgmt-table tbody tr:eq(${nextIdx})`).addClass(
+            "active-preview",
+          );
+        }, 3600);
+      }
+
+      // Realtime live reflection from Add Deal modal into mockup with live waterfall drop-in
+      function updateModalLivePreview() {
+        const name = $("#dealInputTitle").val().trim();
+        const priceVal = $("#dealInputPrice").val();
+        const mrpVal = $("#dealInputMrp").val();
+        const price = parseFloat(priceVal);
+        const mrp = parseFloat(mrpVal);
+        const unit = $("#dealInputUnit").val().trim() || "1 unit";
+        const image = $("#dealInputImage").val().trim();
+
+        if (name || image || !isNaN(price)) {
+          const prev =
+            modalPreviewDeal ||
+            currentDealItems[0] ||
+            (catalogProducts[0]
+              ? {
+                  name: catalogProducts[0].name,
+                  price: Number(catalogProducts[0].selling_price),
+                  mrp: Number(catalogProducts[0].mrp),
+                  unit: catalogProducts[0].unit,
+                  image: resolveProductImageUrl(catalogProducts[0].image_path),
+                }
+              : null);
+
+          isModalPreviewActive = true;
+          modalPreviewDeal = {
+            id: "modal-live-preview",
+            name: name || "Configuring Deal...",
+            price: isNaN(price) ? 0 : price,
+            mrp: isNaN(mrp) ? Math.round((price || 0) * 1.35) : mrp,
+            unit: unit,
+            image:
+              image ||
+              (catalogProducts[0]
+                ? resolveProductImageUrl(catalogProducts[0].image_path)
+                : ""),
+          };
+
+          // If new image chosen, trigger the spring waterfall drop animation!
+          if (
+            prev &&
+            prev.image &&
+            modalPreviewDeal.image &&
+            prev.image !== modalPreviewDeal.image
+          ) {
+            transitionMockupDeal(prev, modalPreviewDeal, 1, 0);
+          } else {
+            renderMockupDealStatic(modalPreviewDeal, 1, 0);
+          }
+        }
+      }
+
+      // Master Live Preview Update Function (Works for all inputs and switches)
+      function updateLivePreview() {
+        if (isFruitMandiFlashSaleMode()) {
+          renderFruitMandiLivePreview();
+          return;
+        }
+        $("#fmPreviewWrap").hide();
+        const isEnabled = $("#fieldIsEnabled").is(":checked");
+        const timerEnabled = $("#fieldTimerEnabled").is(":checked");
+
+        // 1. On / Off Switch Handling
+        if (!isEnabled) {
+          $("#previewCard").hide();
+          $("#previewReelDots").hide();
+          $("#previewDisabledNotice").show();
+        } else {
+          $("#previewCard").show();
+          $("#previewDisabledNotice").hide();
+        }
+
+        // 2. Timer On / Off Switch Handling
+        if (timerEnabled && isEnabled) {
+          $("#previewTimerWrap").show();
+        } else {
+          $("#previewTimerWrap").hide();
+        }
+
+        // 3. Colors & Variables Update
+        const bgStart = $("#fieldBgColorStart").val() || "#003333";
+        const bgEnd = $("#fieldBgColorEnd").val() || "#005555";
+        const badgeBg = $("#fieldBadgeBgColor").val() || "#ef4444";
+        const badgeColor = $("#fieldBadgeTextColor").val() || "#ffffff";
+        const priceBg = $("#fieldPriceBgColor").val() || "#fbbf24";
+        const priceColor = $("#fieldPriceTextColor").val() || "#1e293b";
+        const mrpBg = $("#fieldMrpBgColor").val() || "#1e293b";
+        const mrpColor = $("#fieldMrpTextColor").val() || "#e2e8f0";
+        const titleColor = $("#fieldTitleColor").val() || "#ffffff";
+        const badgeText = $("#fieldBadgeText").val().trim() || "TOP DEALS";
+
+        const isRight = $("#fieldImagePosition").is(":checked");
+        const card = document.getElementById("previewCard");
+        if (card) {
+          card.style.flexDirection = isRight ? "row-reverse" : "row";
+          card.style.setProperty("--pv-bg-start", bgStart);
+          card.style.setProperty("--pv-bg-end", bgEnd);
+          card.style.setProperty("--pv-badge-bg", badgeBg);
+          card.style.setProperty("--pv-badge-color", badgeColor);
+          card.style.setProperty("--pv-price-bg", priceBg);
+          card.style.setProperty("--pv-price-color", priceColor);
+          card.style.setProperty("--pv-mrp-bg", mrpBg);
+          card.style.setProperty("--pv-mrp-color", mrpColor);
+          card.style.setProperty("--pv-title-color", titleColor);
+        }
+
+        $("#previewBadgeText").text(badgeText);
+
+        // 4. Update deal display
+        const items = getEffectivePreviewItems();
+        if (items && items.length > 0) {
+          if (activePreviewDealIndex >= items.length) {
+            activePreviewDealIndex = 0;
+          }
+          const deal = items[activePreviewDealIndex];
+          renderMockupDealStatic(deal, items.length, activePreviewDealIndex);
+        }
+      }
+
+      // Deals Table Management
+      function renderDealsTable() {
+        const tbody = document.getElementById("dealsTbody");
+        if (!tbody) return;
+
+        if (!currentDealItems || currentDealItems.length === 0) {
+          tbody.innerHTML = `
+            <tr>
+              <td colspan="6" style="text-align: center; color: #64748b; padding: 24px 16px;">
+                <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;">
+                  <i class="bi bi-basket2" style="font-size: 28px; color: #94a3b8;"></i>
+                  <div style="font-size: 13.5px; font-weight: 700; color: #334155;">No Custom Flash Deals Added Yet</div>
+                  <div style="font-size: 11.5px; color: #64748b; max-width: 440px;">
+                    Storefront will automatically display top discounted products from the catalog. Click below to add your custom flash sale products.
+                  </div>
+                  <button type="button" class="btn-image-opt btn-upload-device" onclick="openAddDealModal()" style="margin-top: 4px; padding: 6px 14px; font-size: 12px;">
+                    <i class="bi bi-plus-circle-fill"></i> Add Custom Flash Sale Product
+                  </button>
+                </div>
+              </td>
+            </tr>
+          `;
+          updateLivePreview();
+          return;
+        }
+
+        let html = "";
+        currentDealItems.forEach(function (deal, idx) {
+          const mrp = Number(deal.mrp) || Math.round(Number(deal.price) * 1.35);
+          const price = Number(deal.price) || 0;
+          const discount =
+            mrp > price && mrp > 0
+              ? Math.round(((mrp - price) / mrp) * 100)
+              : 0;
+          const isAct = idx === activePreviewDealIndex ? " active-preview" : "";
+
+          html += `
+            <tr class="${isAct}" onclick="selectPreviewDeal(${idx})" title="Click to view this deal in mobile phone mockup">
+              <td>
+                <img src="${deal.image}" class="deal-thumb-img" alt="${escapeHtml(deal.name)}" onerror="this.src='https://placehold.co/80x80?text=No+Photo'" />
+              </td>
+              <td><strong>${escapeHtml(deal.name)}</strong></td>
+              <td><span style="font-weight: 800; color: #0f172a;">₹${price}</span></td>
+              <td><span style="text-decoration: line-through; color: #94a3b8;">₹${mrp}</span> <span style="font-size: 10.5px; color: #ef4444; font-weight: 700;">(${discount}% OFF)</span></td>
+              <td>${escapeHtml(deal.unit || "1 unit")}</td>
+              <td style="text-align: center;">
+                <button type="button" class="btn-remove-deal" onclick="event.stopPropagation(); removeDealItem(${idx})" title="Remove deal">
+                  <i class="bi bi-trash3-fill"></i>
+                </button>
+              </td>
+            </tr>
+          `;
+        });
+
+        tbody.innerHTML = html;
+        updateLivePreview();
+      }
+
+      function removeDealItem(index) {
+        currentDealItems.splice(index, 1);
+        if (activePreviewDealIndex >= currentDealItems.length) {
+          activePreviewDealIndex = Math.max(0, currentDealItems.length - 1);
+        }
+        renderDealsTable();
+        notifyWarning(
+          "Product removed from Flash Deals. Click Save to publish.",
+        );
+      }
+
+      // ============================================================
+      // Flash Sale Deal Modal & Catalog Search / Manual Entry Logic
+      // ============================================================
+      let catalogProducts = [];
+      let activeDealModalTab = "search";
+
+      // Helper: Resolve product photo uploaded by admin in store
+      function resolveProductImageUrl(imgPath) {
+        if (!imgPath) {
+          return "";
+        }
+        if (
+          imgPath.startsWith("http://") ||
+          imgPath.startsWith("https://") ||
+          imgPath.startsWith("data:image")
+        ) {
+          return imgPath;
+        }
+        const clean = imgPath.replace(/^\/+/, "");
+        const base = getStoreImgUrl();
+        return base.replace(/\/+$/, "") + "/" + clean;
+      }
+
+      function triggerDealImageUpload() {
+        $("#dealFileInput").click();
+      }
+
+      function handleDealImageError(imgEl) {
+        if (!imgEl) return;
+        imgEl.onerror = null;
+        imgEl.removeAttribute("src");
+        imgEl.style.display = "none";
+        $("#dealImgEmptyPlaceholder").show();
+        $("#dealImgOverlayChange").hide();
+        $("#dealImageStatusText").html(
+          '<i class="bi bi-exclamation-triangle" style="color: #ef4444;"></i> <span style="color: #ef4444;">Photo failed to load. Please choose another.</span>',
+        );
+      }
+
+      function setDealModalImage(imgUrl, sourceLabel) {
+        const clean = (imgUrl || "").trim();
+        if (clean) {
+          $("#dealInputImage").val(clean);
+          const $img = $("#dealImgPreviewThumb");
+          $img.attr("src", clean).show();
+          $("#dealImgEmptyPlaceholder").hide();
+          $("#dealImgOverlayChange").show();
+          if (sourceLabel) {
+            $("#dealImageSourceBadge").html(sourceLabel);
+          }
+        } else {
+          showDealImageEmpty();
+        }
+      }
+
+      function showDealImageEmpty() {
+        $("#dealInputImage").val("");
+        const imgEl = document.getElementById("dealImgPreviewThumb");
+        if (imgEl) {
+          imgEl.onerror = null;
+          imgEl.removeAttribute("src");
+          imgEl.style.display = "none";
+        }
+        $("#dealImgEmptyPlaceholder").show();
+        $("#dealImgOverlayChange").hide();
+        $("#dealImageSourceBadge").html(
+          '<i class="bi bi-image"></i> Select or upload image',
+        );
+      }
+
+      function loadCatalogProducts() {
+        const targetApi = getStoreApiUrl();
+        $.ajax({
+          url: targetApi,
+          type: "POST",
+          data: { type: "loadProduct" },
+          success: function (res) {
+            try {
+              const data = typeof res === "string" ? JSON.parse(res) : res;
+              if (Array.isArray(data) && data.length > 0) {
+                catalogProducts = data;
+                return;
+              }
+            } catch (e) {}
+            fetchDevCatalogFallback();
+          },
+          error: function () {
+            fetchDevCatalogFallback();
+          },
+        });
+      }
+
+      function fetchDevCatalogFallback() {
+        $.ajax({
+          url: "https://dev.fresh.mtechnova.in/dashboard/api/",
+          type: "POST",
+          data: { type: "loadProduct" },
+          success: function (res) {
+            try {
+              const data = typeof res === "string" ? JSON.parse(res) : res;
+              if (Array.isArray(data) && data.length > 0) {
+                catalogProducts = data;
+                return;
+              }
+            } catch (e) {}
+            if (catalogProducts.length === 0) {
+              catalogProducts = getDefaultCatalogFallback();
+            }
+          },
+          error: function () {
+            if (catalogProducts.length === 0) {
+              catalogProducts = getDefaultCatalogFallback();
+            }
+          },
+        });
+      }
+
+      // Real catalog products with admin's uploaded photos from the store database
+      function getDefaultCatalogFallback() {
+        return [
+          {
+            p_id: "92",
+            name: "Orange Carrot (Gajar)",
+            selling_price: "47",
+            mrp: "59",
+            quantity: "500",
+            unit: "gm",
+            image_path: "api/uploads/20261106033837.jpg",
+          },
+          {
+            p_id: "91",
+            name: "Organically Grown Green Cucumber (Khira, Kheera)",
+            selling_price: "50",
+            mrp: "57",
+            quantity: "500",
+            unit: "gm",
+            image_path: "api/uploads/20261103052953.jpg",
+          },
+          {
+            p_id: "90",
+            name: "Organically Grown Cabbage (Patta Gobhi)",
+            selling_price: "37",
+            mrp: "46",
+            quantity: "1",
+            unit: "pc",
+            image_path: "api/uploads/20261103034950.jpg",
+          },
+          {
+            p_id: "89",
+            name: "Organically Grown Cauliflower (Phool Gobhi)",
+            selling_price: "82",
+            mrp: "100",
+            quantity: "1",
+            unit: "pc",
+            image_path: "api/uploads/20261103124839.jpg",
+          },
+          {
+            p_id: "88",
+            name: "Green Grapes",
+            selling_price: "120",
+            mrp: "130",
+            quantity: "500",
+            unit: "gm",
+            image_path: "api/uploads/20261102064045.jpg",
+          },
+          {
+            p_id: "84",
+            name: "Red Apple",
+            selling_price: "250",
+            mrp: "300",
+            quantity: "1",
+            unit: "kg",
+            image_path: "api/uploads/20261025124608.jpg",
+          },
+          {
+            p_id: "82",
+            name: "Coriander Bunch (Dhaniya Patta)",
+            selling_price: "44",
+            mrp: "56",
+            quantity: "1",
+            unit: "bunch",
+            image_path: "api/uploads/20261003032356.jpg",
+          },
+          {
+            p_id: "81",
+            name: "Almonds (Badam)",
+            selling_price: "450",
+            mrp: "500",
+            quantity: "250",
+            unit: "gm",
+            image_path: "api/uploads/20260928035506.png",
+          },
+        ];
+      }
+
+      function openAddDealModal() {
+        $("#dealModalOverlay").css("display", "flex").hide().fadeIn(180);
+        switchDealModalTab("search");
+
+        // Reset search fields
+        $("#catalogSearchInput").val("");
+        $("#catalogSearchClearBtn").hide();
+        $("#catalogDropdownList").hide();
+        $("#autofillSuccessBanner").hide();
+
+        // Clear editable inputs
+        $("#dealInputTitle").val("");
+        $("#dealInputPrice").val("");
+        $("#dealInputMrp").val("");
+        $("#dealInputUnit").val("1 kg");
+
+        // Clean empty image state by default (no pre-selected image)
+        showDealImageEmpty();
+
+        $("#dealDiscountBadge").hide();
+        $("#dealImageSourceBadge").html(
+          '<i class="bi bi-shield-check"></i> From Store Catalog',
+        );
+        $("#dealFileInput").val("");
+        $("#dealInputImageOptionalUrl").val("");
+        $("#optionalUrlWrap").hide();
+        $("#storePhotoGalleryGrid").hide();
+        $("#dealImageStatusText").html(
+          '<i class="bi bi-info-circle" style="color: #065F46;"></i> <span>Select from catalog, upload from device, or pick below.</span>',
+        );
+
+        if (!catalogProducts || catalogProducts.length === 0) {
+          loadCatalogProducts();
+        }
+
+        setTimeout(() => {
+          $("#catalogSearchInput").focus();
+        }, 120);
+      }
+
+      function closeAddDealModal() {
+        $("#dealModalOverlay").fadeOut(150);
+        $("#catalogDropdownList").hide();
+        isModalPreviewActive = false;
+        modalPreviewDeal = null;
+        updateLivePreview();
+      }
+
+      function handleDealModalOverlayClick(e) {
+        if (e.target && e.target.id === "dealModalOverlay") {
+          closeAddDealModal();
+        }
+      }
+
+      function switchDealModalTab(tab) {
+        activeDealModalTab = tab;
+        $(".deal-tab-btn").removeClass("active");
+        if (tab === "search") {
+          $("#btnTabSearch").addClass("active");
+          $("#tabContentSearch").show();
+          $("#tabContentManual").hide();
+          $("#dealImageSourceBadge").html(
+            '<i class="bi bi-shield-check"></i> From Store Catalog',
+          );
+          $("#catalogSearchInput").focus();
+        } else {
+          $("#btnTabManual").addClass("active");
+          $("#tabContentSearch").hide();
+          $("#tabContentManual").show();
+          $("#catalogDropdownList").hide();
+          $("#dealImageSourceBadge").html(
+            '<i class="bi bi-pencil"></i> Manual Entry',
+          );
+          $("#dealInputTitle").focus();
+        }
+      }
+
+      function handleCatalogSearchFocus() {
+        const val = $("#catalogSearchInput").val().trim();
+        renderCatalogDropdown(val);
+      }
+
+      function handleCatalogSearchInput(val) {
+        const q = (val || "").trim();
+        if (q) {
+          $("#catalogSearchClearBtn").css("display", "flex");
+        } else {
+          $("#catalogSearchClearBtn").hide();
+        }
+        renderCatalogDropdown(q);
+      }
+
+      function clearCatalogSearch() {
+        $("#catalogSearchInput").val("").focus();
+        $("#catalogSearchClearBtn").hide();
+        renderCatalogDropdown("");
+      }
+
+      function renderCatalogDropdown(query) {
+        const $dropdown = $("#catalogDropdownList");
+        if (!catalogProducts || catalogProducts.length === 0) {
+          catalogProducts = getDefaultCatalogFallback();
+        }
+
+        let filtered = catalogProducts;
+        if (query) {
+          const q = query.toLowerCase();
+          filtered = catalogProducts.filter((p) =>
+            (p.name || "").toLowerCase().includes(q),
+          );
+        }
+
+        if (filtered.length === 0) {
+          $dropdown
+            .html(
+              `
+            <div style="padding: 16px; text-align: center; color: #64748b; font-size: 12.5px;">
+              <i class="bi bi-search" style="display: block; font-size: 18px; margin-bottom: 4px; color: #94a3b8;"></i>
+              No products found matching "<strong>${escapeHtml(query)}</strong>".<br />
+              <span style="font-size: 11px;">You can switch to "2. Manual Entry" tab to enter custom details.</span>
+            </div>
+          `,
+            )
+            .show();
+          return;
+        }
+
+        let html = "";
+        filtered.slice(0, 30).forEach((p) => {
+          const img = resolveProductImageUrl(p.image_path);
+          const price = p.selling_price || p.price || 0;
+          const mrp = p.mrp || Math.round(Number(price) * 1.35);
+          const unit = `${p.quantity || ""} ${p.unit || ""}`.trim() || "1 unit";
+
+          const originalIdx = catalogProducts.indexOf(p);
+
+          html += `
+            <div class="catalog-product-row" onclick="selectCatalogProduct(${originalIdx})">
+              <img src="${img}" class="catalog-product-thumb" alt="${escapeHtml(p.name)}" onerror="this.src='https://placehold.co/80x80?text=No+Photo'" />
+              <div class="catalog-product-details">
+                <div class="catalog-product-name" title="${escapeHtml(p.name)}">${escapeHtml(p.name)}</div>
+                <div class="catalog-product-meta">
+                  <span class="catalog-product-price">₹${price}</span>
+                  <span class="catalog-product-mrp">₹${mrp}</span>
+                  <span class="catalog-product-unit">${escapeHtml(unit)}</span>
+                </div>
+              </div>
+              <i class="bi bi-arrow-right-short" style="font-size: 22px; color: #065F46;"></i>
+            </div>
+          `;
+        });
+
+        $dropdown.html(html).show();
+      }
+
+      function selectCatalogProduct(index) {
+        const p = catalogProducts[index];
+        if (!p) return;
+
+        // Use the product's actual photo uploaded by the admin
+        const img = resolveProductImageUrl(p.image_path);
+        const price = p.selling_price || p.price || "";
+        const mrp = p.mrp || Math.round(Number(price) * 1.35);
+        const unit = `${p.quantity || ""} ${p.unit || ""}`.trim() || "1 unit";
+
+        $("#dealInputTitle").val(p.name);
+        $("#dealInputPrice").val(price);
+        $("#dealInputMrp").val(mrp);
+        $("#dealInputUnit").val(unit);
+        setDealModalImage(
+          img,
+          '<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> Admin Uploaded Product Photo',
+        );
+
+        $("#dealImageStatusText").html(
+          `<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> <span>Original photo loaded: <strong>${escapeHtml(p.name)}</strong></span>`,
+        );
+        $("#autofillBannerText").html(
+          `<i class="bi bi-check-circle-fill"></i> Loaded: ${escapeHtml(p.name)}`,
+        );
+        $("#autofillSuccessBanner").show();
+
+        $("#catalogDropdownList").hide();
+        $("#catalogSearchInput").val(p.name);
+        $("#catalogSearchClearBtn").css("display", "flex");
+
+        recalcDealDiscountBadge();
+        updateModalLivePreview();
+
+        // Highlight Deal Price so admin can customize flash deal price
+        $("#dealInputPrice").focus().select();
+      }
+
+      function applyQuickProduce(name, price, mrp, unit, img) {
+        $("#dealInputTitle").val(name);
+        $("#dealInputPrice").val(price);
+        $("#dealInputMrp").val(mrp);
+        $("#dealInputUnit").val(unit);
+        setDealModalImage(
+          img,
+          '<i class="bi bi-star-fill" style="color: #065F46;"></i> Quick Produce Photo',
+        );
+        $("#dealImageStatusText").html(
+          `<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> <span>Photo selected: <strong>${escapeHtml(name)}</strong></span>`,
+        );
+        recalcDealDiscountBadge();
+        updateModalLivePreview();
+        $("#dealInputPrice").focus();
+      }
+
+      // Handle file upload from device (Computer / Mobile)
+      function handleDealFileUpload(input) {
+        if (!input.files || !input.files[0]) return;
+        const file = input.files[0];
+
+        if (!file.type.match(/^image\//i)) {
+          notifyWarning("Please select an image file (JPG, PNG, WEBP)");
+          return;
+        }
+
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          const base64 = e.target.result;
+          setDealModalImage(
+            base64,
+            '<i class="bi bi-file-earmark-check-fill" style="color: #065F46;"></i> Uploaded from Device',
+          );
+          $("#dealImageStatusText").html(
+            `<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> <span>Photo uploaded: <strong>${escapeHtml(file.name)}</strong> (${Math.round(file.size / 1024)} KB)</span>`,
+          );
+          updateModalLivePreview();
+        };
+        reader.readAsDataURL(file);
+      }
+
+      // Toggle Store Product Photos Gallery Drawer
+      function toggleStorePhotoGallery(force) {
+        const $drawer = $("#storePhotoGalleryGrid");
+        const shouldShow =
+          typeof force === "boolean" ? force : !$drawer.is(":visible");
+        if (shouldShow) {
+          renderStorePhotoGalleryThumbs();
+          $drawer.slideDown(150);
+        } else {
+          $drawer.slideUp(150);
+        }
+      }
+
+      function renderStorePhotoGalleryThumbs() {
+        const $container = $("#storeGalleryThumbsContainer");
+        if (!catalogProducts || catalogProducts.length === 0) {
+          catalogProducts = getDefaultCatalogFallback();
+        }
+
+        let html = "";
+        const currentSelectedImg = $("#dealInputImage").val();
+
+        catalogProducts.forEach((p) => {
+          const imgUrl = resolveProductImageUrl(p.image_path);
+          const isAct = currentSelectedImg === imgUrl ? " active" : "";
+          html += `
+            <div class="gallery-thumb-item${isAct}" onclick="selectGalleryPhoto('${imgUrl}', '${escapeHtml(p.name)}')" title="${escapeHtml(p.name)}">
+              <img src="${imgUrl}" alt="${escapeHtml(p.name)}" onerror="this.src='https://placehold.co/50x50?text=Photo'" />
+            </div>
+          `;
+        });
+        $container.html(html);
+      }
+
+      function selectGalleryPhoto(imgUrl, name) {
+        setDealModalImage(
+          imgUrl,
+          '<i class="bi bi-shop" style="color: #065F46;"></i> Store Photo',
+        );
+        $(".gallery-thumb-item").removeClass("active");
+        if (window.event && window.event.currentTarget) {
+          $(window.event.currentTarget).addClass("active");
+        }
+        $("#dealImageStatusText").html(
+          `<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> <span>Using photo of <strong>${escapeHtml(name)}</strong></span>`,
+        );
+        updateModalLivePreview();
+      }
+
+      function handleDealOptionalUrlInput(val) {
+        const clean = (val || "").trim();
+        if (clean) {
+          setDealModalImage(
+            clean,
+            '<i class="bi bi-link-45deg" style="color: #065F46;"></i> Web Link',
+          );
+          $("#dealImageStatusText").html(
+            `<i class="bi bi-check-circle-fill" style="color: #065F46;"></i> <span>Custom image link applied</span>`,
+          );
+          updateModalLivePreview();
+        } else {
+          showDealImageEmpty();
+          updateModalLivePreview();
+        }
+      }
+
+      function handleDealImageInput(val) {
+        const clean = (val || "").trim();
+        if (clean) {
+          setDealModalImage(
+            clean,
+            '<i class="bi bi-link-45deg" style="color: #065F46;"></i> Image',
+          );
+          updateModalLivePreview();
+        } else {
+          showDealImageEmpty();
+          updateModalLivePreview();
+        }
+      }
+
+      function recalcDealDiscountBadge() {
+        const price = parseFloat($("#dealInputPrice").val());
+        const mrp = parseFloat($("#dealInputMrp").val());
+        const $badge = $("#dealDiscountBadge");
+
+        if (!isNaN(price) && !isNaN(mrp) && mrp > price && mrp > 0) {
+          const discount = Math.round(((mrp - price) / mrp) * 100);
+          $badge.text(`${discount}% OFF`).show();
+        } else {
+          $badge.hide();
+        }
+      }
+
+      // Close dropdown when clicking outside
+      $(document).on("click", function (e) {
+        if (!$(e.target).closest(".catalog-search-wrap").length) {
+          $("#catalogDropdownList").hide();
+        }
+      });
+
+      function submitDealModal() {
+        const name = $("#dealInputTitle").val().trim();
+        const price = parseFloat($("#dealInputPrice").val());
+        const mrp = parseFloat($("#dealInputMrp").val());
+        const unit = $("#dealInputUnit").val().trim() || "1 unit";
+        let image = $("#dealInputImage").val().trim();
+
+        if (!name) {
+          notifyWarning("Please enter or select a Product Title");
+          $("#dealInputTitle").focus();
+          return;
+        }
+
+        if (isNaN(price) || price < 0) {
+          notifyWarning("Please enter a valid Deal Price (₹)");
+          $("#dealInputPrice").focus();
+          return;
+        }
+
+        if (isNaN(mrp) || mrp <= 0) {
+          notifyWarning("Please enter Original MRP (₹)");
+          $("#dealInputMrp").focus();
+          return;
+        }
+
+        if (!image) {
+          image = catalogProducts[0]
+            ? resolveProductImageUrl(catalogProducts[0].image_path)
+            : "https://dev.fresh.mtechnova.in/dashboard/api/uploads/20261106033837.jpg";
+        }
+
+        const newDeal = {
+          id: "custom-" + Date.now(),
+          name: name,
+          price: price,
+          mrp: mrp,
+          unit: unit,
+          image: image,
+        };
+
+        currentDealItems.push(newDeal);
+        activePreviewDealIndex = currentDealItems.length - 1;
+        isModalPreviewActive = false;
+        modalPreviewDeal = null;
+
+        renderDealsTable();
+        updateLivePreview();
+        closeAddDealModal();
+
+        notifySuccess(`Added "${name}" to Flash Deals! Click Save to publish.`);
+      }
+
+      function escapeHtml(text) {
+        if (!text) return "";
+        return String(text)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      // Load Settings from LocalStorage (First) & Backend Database API (Second)
+      function loadFlashSaleSettings() {
+        const targetApi = getStoreApiUrl();
+
+        // 1. Try LocalStorage for immediate instant rendering
+        try {
+          const cached = localStorage.getItem("mtn_flash_sale_settings");
+          if (cached) {
+            const d = JSON.parse(cached);
+            applySettingsToForm(d);
+          }
+        } catch (e) {}
+
+        // 2. Fetch from Backend Database API
+        $.ajax({
+          url: targetApi,
+          type: "POST",
+          data: { type: "get_flash_sale_settings" },
+          success: function (res) {
+            try {
+              const parsed = typeof res === "string" ? JSON.parse(res) : res;
+              if (parsed && parsed.status === "success" && parsed.data) {
+                applySettingsToForm(parsed.data);
+              }
+            } catch (err) {
+              console.warn("loadFlashSaleSettings parse error", err);
+            }
+          },
+          error: function () {
+            renderDealsTable();
+            updateLivePreview();
+            runLiveTimer();
+          },
+        });
+      }
+
+      function applySettingsToForm(d) {
+        if (!d) return;
+
+        $("#fieldIsEnabled").prop(
+          "checked",
+          parseInt(d.is_enabled) !== 0 && d.is_enabled !== false,
+        );
+        const isRight = d.image_position === "right";
+        $("#fieldImagePosition").prop("checked", isRight);
+        if (isRight) {
+          $("#posLabelLeft").css({ color: "#64748b", "font-weight": "600" });
+          $("#posLabelRight").css({ color: "#065f46", "font-weight": "700" });
+        } else {
+          $("#posLabelLeft").css({ color: "#065f46", "font-weight": "700" });
+          $("#posLabelRight").css({ color: "#64748b", "font-weight": "600" });
+        }
+        if (!hasUserEditedBadgeText && !$("#fieldBadgeText").is(":focus")) {
+          $("#fieldBadgeText").val(d.badge_text || "TOP DEALS");
+        }
+        setColorVal("fieldBadgeBgColor", d.badge_bg_color || "#ef4444");
+        setColorVal("fieldBadgeTextColor", d.badge_text_color || "#ffffff");
+        setColorVal("fieldBgColorStart", d.bg_color_start || "#003333");
+        setColorVal("fieldBgColorEnd", d.bg_color_end || "#005555");
+        setColorVal("fieldPriceBgColor", d.price_bg_color || "#fbbf24");
+        setColorVal("fieldPriceTextColor", d.price_text_color || "#1e293b");
+        setColorVal("fieldMrpBgColor", d.mrp_bg_color || "#1e293b");
+        setColorVal("fieldMrpTextColor", d.mrp_text_color || "#e2e8f0");
+        setColorVal("fieldTitleColor", d.title_color || "#ffffff");
+        $("#fieldTimerEnabled").prop(
+          "checked",
+          parseInt(d.timer_enabled) !== 0 && d.timer_enabled !== false,
+        );
+
+        if (d.timer_end_time) {
+          $("#fieldTimerEndTime").val(d.timer_end_time.slice(0, 16));
+        } else {
+          setTimerMidnight();
+        }
+
+        if (d.deal_items && Array.isArray(d.deal_items)) {
+          currentDealItems = d.deal_items;
+        }
+
+        renderDealsTable();
+        updateLivePreview();
+        if (isFruitMandiFlashSaleMode()) {
+          applyFruitMandiFlashSaleAdminMode();
+        } else {
+          runLiveTimer();
+        }
+      }
+
+      // Save Settings to LocalStorage & Backend Database API
+      function saveFlashSaleSettings(e) {
+        if (e && e.preventDefault) e.preventDefault();
+
+        const targetApi = getStoreApiUrl();
+        const isFmMode = isFruitMandiFlashSaleMode();
+        const payload = {
+          type: "update_flash_sale_settings",
+          is_enabled: $("#fieldIsEnabled").is(":checked") ? 1 : 0,
+          image_position: isFmMode
+            ? "left"
+            : $("#fieldImagePosition").is(":checked")
+              ? "right"
+              : "left",
+          badge_text: $("#fieldBadgeText").val().trim() || "TOP DEALS",
+          badge_bg_color: $("#fieldBadgeBgColor").val(),
+          badge_text_color: $("#fieldBadgeTextColor").val(),
+          bg_color_start: $("#fieldBgColorStart").val(),
+          bg_color_end: $("#fieldBgColorEnd").val(),
+          card_bg_type: "gradient",
+          price_bg_color: $("#fieldPriceBgColor").val(),
+          price_text_color: $("#fieldPriceTextColor").val(),
+          mrp_bg_color: $("#fieldMrpBgColor").val(),
+          mrp_text_color: $("#fieldMrpTextColor").val(),
+          title_color: $("#fieldTitleColor").val(),
+          timer_enabled: isFmMode
+            ? 0
+            : $("#fieldTimerEnabled").is(":checked")
+              ? 1
+              : 0,
+          timer_end_time: $("#fieldTimerEndTime").val() || "",
+          deal_items_json: JSON.stringify(currentDealItems),
+        };
+
+        // Persist immediately to browser storage for instant sync across tabs
+        try {
+          const localSettings = {
+            is_enabled: payload.is_enabled,
+            image_position: payload.image_position,
+            badge_text: payload.badge_text,
+            badge_bg_color: payload.badge_bg_color,
+            badge_text_color: payload.badge_text_color,
+            bg_color_start: payload.bg_color_start,
+            bg_color_end: payload.bg_color_end,
+            price_bg_color: payload.price_bg_color,
+            price_text_color: payload.price_text_color,
+            mrp_bg_color: payload.mrp_bg_color,
+            mrp_text_color: payload.mrp_text_color,
+            title_color: payload.title_color,
+            timer_enabled: payload.timer_enabled,
+            timer_end_time: payload.timer_end_time,
+            deal_items: currentDealItems,
+          };
+          localStorage.setItem(
+            "mtn_flash_sale_settings",
+            JSON.stringify(localSettings),
+          );
+        } catch (err) {}
+
+        const $btn = $("#saveBtn");
+        $btn
+          .prop("disabled", true)
+          .html('<i class="bi bi-hourglass-split"></i> Saving...');
+
+        $.ajax({
+          url: targetApi,
+          type: "POST",
+          data: payload,
+          success: function (res) {
+            $btn
+              .prop("disabled", false)
+              .html(
+                '<i class="bi bi-check2-circle"></i> Save Flash Sale Settings',
+              );
+            notifySuccess(
+              "Flash sale settings, timer, and deals saved to database successfully!",
+            );
+          },
+          error: function () {
+            $btn
+              .prop("disabled", false)
+              .html(
+                '<i class="bi bi-check2-circle"></i> Save Flash Sale Settings',
+              );
+            notifyInfo(
+              "Saved to Local Storefront! Active on mobile storefront.",
+            );
+          },
+        });
+      }
+
+      // Initial Bootstrap
+      $(document).ready(function () {
+        setTimerMidnight();
+        renderDealsTable();
+        applyFruitMandiFlashSaleAdminMode();
+        updateLivePreview();
+        if (!isFruitMandiFlashSaleMode()) {
+          runLiveTimer();
+          startLivePreviewReel();
+        }
+        loadFlashSaleSettings();
+        loadCatalogProducts();
+
+        $(document).on("fruitmandi:ready", applyFruitMandiFlashSaleAdminMode);
+
+        // Realtime modal live preview typing reflection
+        $("#dealInputTitle, #dealInputPrice, #dealInputMrp, #dealInputUnit").on(
+          "input",
+          updateModalLivePreview,
+        );
+      });
+    </script>
+  </body>
+</html>

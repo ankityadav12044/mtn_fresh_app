@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banner - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+    <link rel="stylesheet" href="../assets/css/banner.css?v=3.1" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox active">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+
+      <div class="main-container k_main_container">
+        <!-- Page Header -->
+        <div class="banner-page-header">
+          <div class="banner-page-title-wrap">
+            <div class="banner-page-icon">
+              <i class="bi bi-image-alt"></i>
+            </div>
+            <div>
+              <h2 class="banner-page-title">Banner Setup</h2>
+              <p class="banner-page-subtitle">
+                Upload, crop, and configure promotional banners for Web-Store &
+                Mobile App
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="ban-main-add-btn"
+            id="btn-toggle-add-banner"
+            onclick="toggleBannerForm()"
+            title="Add New Banner"
+          >
+            <i class="bi bi-plus-circle-fill" id="btn-ban-toggle-icon"></i>
+            <span id="btn-ban-toggle-text">Add New Banner</span>
+          </button>
+        </div>
+
+        <!-- Form Card (Collapsible) -->
+        <div
+          class="form-container banner-form-card"
+          id="banner-form-card"
+          style="display: none"
+        >
+          <div class="banner-card-header">
+            <div class="banner-card-header-left">
+              <h3 class="banner-card-title">
+                <i class="bi bi-plus-circle-fill"></i> Add New Banner
+              </h3>
+              <p class="banner-card-sub">
+                Select banner placement, choose target category/subcategory, and
+                crop banner photo
+              </p>
+            </div>
+          </div>
+
+          <form id="banner-form" class="form">
+            <div class="banner-form-grid">
+              <!-- Left: Inputs & Actions -->
+              <div class="banner-form-fields">
+                <div class="banner-inputs-grid k_form_group_container">
+                  <div class="form-group banner-input-group k_form_group">
+                    <label for="banner_type"
+                      >Banner Type <span class="req">*</span></label
+                    >
+                    <select
+                      id="banner_type"
+                      name="brand-name"
+                      required
+                      onchange="bannerType()"
+                    >
+                      <option value="">Select Banner Type</option>
+                      <option value="main">Mobile Main Banner</option>
+                      <option value="upper">Upper Strip Banner</option>
+                      <option value="mid">Mid Promo Banner</option>
+                      <option value="lower">Lower Promo Banner</option>
+                      <option value="last">Last Combo Banner</option>
+                      <option value="website_bannner">
+                        Website Main Banner
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group banner-input-group banner-theme" style="display: none">
+                    <label for="text-theme">Header Text Colour</label>
+                    <select id="text-theme" name="text-theme">
+                      <option value="light">Light - white text (for dark banners)</option>
+                      <option value="dark">Dark - black text (for light banners)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group banner-input-group banner-category">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                      <option value="" selected disabled hidden>
+                        Select Category
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group banner-input-group banner-subcategory">
+                    <label for="sub-category">Sub-Category</label>
+                    <select id="sub-category" name="sub-category">
+                      <option value="">Select Sub-Category</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group banner-input-group k_form_group">
+                    <label for="banner-image">
+                      <span>Banner Image <span class="req">*</span></span>
+                      <span
+                        id="banner-ratio-hint"
+                        class="banner-hint-pill"
+                        style="display: none"
+                      ></span>
+                    </label>
+                    <input
+                      type="file"
+                      id="banner-image"
+                      accept="image/*"
+                      required
+                    />
+                    <button
+                      type="button"
+                      id="btn-recrop-banner"
+                      class="btn-recrop-banner"
+                      style="display: none"
+                    >
+                      <i class="bi bi-crop"></i> Re-Crop / Adjust Area
+                    </button>
+                  </div>
+                </div>
+
+                <div class="buttons banner-form-actions">
+                  <button
+                    type="button"
+                    id="reset-button"
+                    class="banner-btn-reset"
+                  >
+                    <i class="bi bi-arrow-counterclockwise"></i> Reset
+                  </button>
+                  <button
+                    type="submit"
+                    id="submit-button"
+                    class="banner-btn-submit"
+                  >
+                    <i class="bi bi-cloud-arrow-up-fill"></i> Submit Banner
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right: Dedicated Widescreen Live Preview Box -->
+              <div class="banner-preview-column">
+                <div class="banner-preview-header">
+                  <label class="banner-preview-label">
+                    <i class="bi bi-eye-fill"></i> Live Banner Preview
+                  </label>
+                  <span class="banner-preview-tag">Auto Ratio</span>
+                </div>
+                <div
+                  class="banner-preview-box image-preview banner-img-preview"
+                >
+                  <img
+                    id="preview-img"
+                    src="data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22600%22%20height%3D%22220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20220%22%3E%3Crect%20fill%3D%22%23F8FAFC%22%20stroke%3D%22%23CBD5E1%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%204%22%20width%3D%22596%22%20height%3D%22216%22%20x%3D%222%22%20y%3D%222%22%20rx%3D%2210%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2394A3B8%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20transform%3D%22translate(276%2C%2050)%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2248%22%20height%3D%2236%22%20rx%3D%226%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M4%2032l12-11%208%207%2012-10%208%206%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22300%22%20y%3D%22135%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22700%22%20fill%3D%22%23475569%22%20text-anchor%3D%22middle%22%3EBanner%20Live%20Preview%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22160%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22500%22%20fill%3D%22%2394A3B8%22%20text-anchor%3D%22middle%22%3ESelect%20Banner%20Type%20%26amp%3B%20Upload%20Photo%3C%2Ftext%3E%3C%2Fsvg%3E"
+                    alt="Banner Live Preview"
+                  />
+                </div>
+                <div
+                  id="compression-info"
+                  class="banner-compression-info"
+                  style="display: none"
+                ></div>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Banner Table Card -->
+        <div class="result k_result banner-table-card">
+          <div class="result-header k_header banner-table-header">
+            <div class="banner-table-title-wrap">
+              <h3 class="banner-table-title">Banner Table</h3>
+              <span id="totalData" class="banner-count-badge">0</span>
+            </div>
+
+            <div class="search-container banner-search-box">
+              <i class="bi bi-search banner-search-icon"></i>
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search banner type or category..."
+              />
+              <button id="search-button" type="button">Search</button>
+            </div>
+          </div>
+
+          <div class="banner-table-responsive">
+            <table class="table k_table banner-modern-table" id="result">
+              <!-- Populated by banner.js -->
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=2.6"></script>
+    <script src="../assets/js/script.js"></script>
+    <!-- <script src="../assets/js/brands.js"></script> -->
+    <script src="../assets/js/banner.js?v=3.7"></script>
+    <script>
+      loadCategoryList();
+      loadSubCategoryList();
+      loadBanner();
+    </script>
+  </body>
+</html>

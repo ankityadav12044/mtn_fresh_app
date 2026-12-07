@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css?v=3.3" />
+    <link rel="stylesheet" href="../assets/css/home.css?v=3.3" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+        <div>
+          <button>Logout</button>
+        </div>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 active dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+
+      <div class="main-container k_main_container">
+        <!-- 1. Store Welcome Banner -->
+        <div class="dash-welcome-banner">
+          <div class="dash-welcome-left">
+            <div class="badge-pill">
+              <span class="pulse-dot"></span> Store Live Operations
+            </div>
+            <h1>Welcome back, Admin 👋</h1>
+            <p>
+              Real-time orders, revenue performance, and store fulfillment
+              overview.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2. KPI Metric Cards Grid (Tier 1) -->
+        <div class="dash-kpi-grid">
+          <!-- KPI 1: Total Revenue -->
+          <a class="kpi-card kpi-sales" href="sales-report.html">
+            <div class="kpi-header">
+              <span class="kpi-label">Total Revenue</span>
+              <div class="kpi-icon-wrap">
+                <i class="bi bi-currency-rupee"></i>
+              </div>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-value" id="kpiTotalRevenue">₹0</div>
+            </div>
+            <div class="kpi-footer">
+              <span>Today's Sales</span>
+              <span class="kpi-trend positive" id="kpiTodayRevenue">₹0</span>
+            </div>
+          </a>
+
+          <!-- KPI 2: Active / Pending Orders -->
+          <a class="kpi-card kpi-pending" href="order.html?type=pending">
+            <div class="kpi-header">
+              <span class="kpi-label">Active Orders</span>
+              <div class="kpi-icon-wrap">
+                <i class="bi bi-hourglass-split"></i>
+              </div>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-value" id="kpiPendingOrders">0</div>
+            </div>
+            <div class="kpi-footer">
+              <span>Action Required</span>
+              <span class="kpi-trend warning" id="kpiTotalOrdersRef"
+                >0 total</span
+              >
+            </div>
+          </a>
+
+          <!-- KPI 3: Delivered Orders -->
+          <a class="kpi-card kpi-orders" href="order.html?type=delivered">
+            <div class="kpi-header">
+              <span class="kpi-label">Delivered Orders</span>
+              <div class="kpi-icon-wrap">
+                <i class="bi bi-bag-check-fill"></i>
+              </div>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-value" id="kpiDeliveredOrders">0</div>
+            </div>
+            <div class="kpi-footer">
+              <span>Completion Rate</span>
+              <span class="kpi-trend positive" id="kpiDeliveryRate">100%</span>
+            </div>
+          </a>
+
+          <!-- KPI 4: Total Products & Inventory -->
+          <a class="kpi-card kpi-products" href="product.html">
+            <div class="kpi-header">
+              <span class="kpi-label">Total Products</span>
+              <div class="kpi-icon-wrap">
+                <i class="bi bi-boxes"></i>
+              </div>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-value" id="kpiTotalProducts">0</div>
+            </div>
+            <div class="kpi-footer">
+              <span>Stock Status</span>
+              <span class="kpi-trend neutral" id="kpiLowStockAlert"
+                >Checking...</span
+              >
+            </div>
+          </a>
+        </div>
+
+        <!-- Hidden legacy counters for full backward compatibility -->
+        <div style="display: none">
+          <span class="orderCount">0</span>
+          <span class="posProductCount">0</span>
+          <span class="productCount">0</span>
+          <span class="userCount">0</span>
+        </div>
+
+        <!-- 3. Modern Analytics & Donut Charts Grid (Tier 2: 68% : 32%) -->
+        <div class="dash-charts-grid">
+          <!-- Main Area Chart: Revenue & Orders -->
+          <div class="dash-chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3>
+                  <i class="bi bi-graph-up-arrow"></i> Revenue & Order
+                  Performance
+                </h3>
+                <p>Interactive sales volume and fulfillment curves</p>
+              </div>
+              <div class="chart-controls-wrap">
+                <!-- Metric Switcher: Revenue vs Orders -->
+                <div class="metric-switcher">
+                  <button
+                    type="button"
+                    class="metric-switch-btn active"
+                    data-metric="revenue"
+                  >
+                    <i class="bi bi-currency-rupee"></i> Revenue
+                  </button>
+                  <button
+                    type="button"
+                    class="metric-switch-btn"
+                    data-metric="orders"
+                  >
+                    <i class="bi bi-bag"></i> Orders
+                  </button>
+                </div>
+                <!-- Time Period Tabs -->
+                <div class="segmented-tabs tabs">
+                  <button
+                    type="button"
+                    class="segmented-tab-btn active"
+                    id="thisYear"
+                    data-period="thisYear"
+                  >
+                    Year
+                  </button>
+                  <button
+                    type="button"
+                    class="segmented-tab-btn"
+                    id="thisMonth"
+                    data-period="thisMonth"
+                  >
+                    Month
+                  </button>
+                  <button
+                    type="button"
+                    class="segmented-tab-btn"
+                    id="thisWeek"
+                    data-period="thisWeek"
+                  >
+                    Week
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Canvas Container -->
+            <div class="main-chart-canvas-wrap">
+              <canvas id="orderChart"></canvas>
+            </div>
+
+            <!-- Summary Strip -->
+            <div class="chart-summary-strip">
+              <div class="summary-strip-item">
+                <div class="strip-label">Total in Period</div>
+                <div class="strip-val" id="chartSummaryTotal">₹0</div>
+              </div>
+              <div class="summary-strip-item">
+                <div class="strip-label">Period Average</div>
+                <div class="strip-val" id="chartSummaryAvg">₹0</div>
+              </div>
+              <div class="summary-strip-item">
+                <div class="strip-label">Peak Performance</div>
+                <div class="strip-val" id="chartSummaryPeak">₹0</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Status Donut Chart -->
+          <div class="dash-chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3>
+                  <i class="bi bi-pie-chart-fill"></i> Order Status Pipeline
+                </h3>
+                <p>Live distribution across order stages</p>
+              </div>
+            </div>
+
+            <div class="donut-chart-container">
+              <div class="donut-canvas-relative">
+                <canvas id="donutChart"></canvas>
+                <div class="donut-center-stat">
+                  <div class="donut-center-number" id="donutCenterNumber">
+                    0
+                  </div>
+                  <div class="donut-center-label">Total Orders</div>
+                </div>
+              </div>
+
+              <!-- Modern Legend Pills -->
+              <div class="donut-modern-legend">
+                <div class="legend-pill-item">
+                  <div class="legend-pill-left">
+                    <span
+                      class="legend-color-dot"
+                      style="background: #f59e0b"
+                    ></span>
+                    <span>Pending</span>
+                  </div>
+                  <span class="legend-pill-count" id="legendCountPending"
+                    >0</span
+                  >
+                </div>
+
+                <div class="legend-pill-item">
+                  <div class="legend-pill-left">
+                    <span
+                      class="legend-color-dot"
+                      style="background: #3b82f6"
+                    ></span>
+                    <span>Processing</span>
+                  </div>
+                  <span class="legend-pill-count" id="legendCountOngoing"
+                    >0</span
+                  >
+                </div>
+
+                <div class="legend-pill-item">
+                  <div class="legend-pill-left">
+                    <span
+                      class="legend-color-dot"
+                      style="background: #10b981"
+                    ></span>
+                    <span>Delivered</span>
+                  </div>
+                  <span class="legend-pill-count" id="legendCountDelivered"
+                    >0</span
+                  >
+                </div>
+
+                <div class="legend-pill-item">
+                  <div class="legend-pill-left">
+                    <span
+                      class="legend-color-dot"
+                      style="background: #ef4444"
+                    ></span>
+                    <span>Canceled</span>
+                  </div>
+                  <span class="legend-pill-count" id="legendCountCanceled"
+                    >0</span
+                  >
+                </div>
+
+                <div class="legend-pill-item" style="grid-column: span 2">
+                  <div class="legend-pill-left">
+                    <span
+                      class="legend-color-dot"
+                      style="background: #8b5cf6"
+                    ></span>
+                    <span>Returned</span>
+                  </div>
+                  <span class="legend-pill-count" id="legendCountReturned"
+                    >0</span
+                  >
+                </div>
+              </div>
+
+              <!-- Hidden legacy legend spans for backwards compatibility -->
+              <div style="display: none">
+                <span class="c_pending"></span>
+                <span class="c_ongoing"></span>
+                <span class="c_delivered"></span>
+                <span class="c_canceled"></span>
+                <span class="c_returned"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Operations & Tables Section (Tier 3: 60% : 40%) -->
+        <div class="dash-operations-grid">
+          <!-- Recent Orders Table Panel -->
+          <div class="dash-panel-card">
+            <div class="panel-header">
+              <div class="panel-header-title">
+                <i class="bi bi-clock-history"></i>
+                <h3>Recent Live Orders</h3>
+              </div>
+              <a href="order.html?type=all" class="panel-header-link">
+                View All Orders <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="recent-orders-table-wrap">
+              <table class="recent-orders-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Date / Time</th>
+                    <th style="text-align: right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="recentOrdersTbody">
+                  <tr>
+                    <td colspan="6" class="dash-empty-state">
+                      <i
+                        class="bi bi-arrow-repeat"
+                        style="animation: spin 1s linear infinite"
+                      ></i>
+                      <p>Loading recent orders...</p>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Top Fresh Products Panel -->
+          <div class="dash-panel-card">
+            <div class="panel-header">
+              <div class="panel-header-title">
+                <i class="bi bi-stars"></i>
+                <h3>Top Grocery Products</h3>
+              </div>
+              <a href="product.html" class="panel-header-link">
+                Inventory <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="top-products-list" id="topProductsList">
+              <div class="dash-empty-state">
+                <i
+                  class="bi bi-arrow-repeat"
+                  style="animation: spin 1s linear infinite"
+                ></i>
+                <p>Loading products...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../assets/js/script.js?v=3.4"></script>
+    <script src="../assets/js/chart.js?v=3.4"></script>
+    <script src="../assets/js/dashboard.js?v=3.4"></script>
+
+    <script>
+      checkLogintStatus();
+      loadAllData();
+      getOrderData();
+    </script>
+  </body>
+</html>

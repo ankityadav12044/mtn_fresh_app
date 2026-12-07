@@ -1,0 +1,145 @@
+/* Website Offer Strip Styles */
+.website-offer-strip {
+  position: relative;
+  background: 
+    radial-gradient(circle at 90% 50%, rgba(254, 243, 199, 0.08) 0%, transparent 50%),
+    linear-gradient(135deg, #064E3B 0%, #065F46 50%, #047857 100%);
+  border-radius: 16px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #FFFFFF;
+  box-shadow: 0 4px 16px rgba(6, 95, 70, 0.2);
+  margin: 6px 0;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+/* Balanced Geometric & Star Sparkle Vector Pattern */
+.website-offer-strip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M10,25 C10,18 18,12 25,12 C25,20 18,27 10,25 Z' fill='%23FFFFFF' fill-opacity='0.04' stroke='%23FFFFFF' stroke-width='1' opacity='0.09'/%3E%3Cpath d='M45,45 C48,40 54,42 55,45 C52,48 46,48 45,45 Z' fill='%23FFFFFF' fill-opacity='0.04' stroke='%23FFFFFF' stroke-width='1' opacity='0.09'/%3E%3Ccircle cx='35' cy='18' r='1.5' fill='%23FDE68A' opacity='0.14'/%3E%3Ccircle cx='50' cy='30' r='1.2' fill='%23FDE68A' opacity='0.14'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  pointer-events: none;
+}
+
+.offer-strip-left,
+.offer-strip-right {
+  position: relative;
+  z-index: 1;
+}
+
+.offer-strip-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.offer-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #FEF3C7;
+  color: #92400E;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  letter-spacing: 0.3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.zap-icon {
+  color: #D97706;
+}
+
+.offer-text-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.offer-main-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.offer-main-title strong {
+  color: #FDE68A;
+  font-weight: 800;
+}
+
+.offer-sub-title {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.offer-strip-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.offer-guarantee-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #E2E8F0;
+  backdrop-filter: blur(4px);
+}
+
+.offer-coupon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFFFFF;
+  color: #065F46;
+  border: 1.5px dashed #A7F3D0;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.offer-coupon-btn:hover {
+  background: #F0FDF4;
+  border-color: #065F46;
+  transform: scale(1.03);
+}
+
+.offer-coupon-btn.copied {
+  background: #D1FAE5;
+  color: #065F46;
+  border-style: solid;
+  border-color: #059669;
+}
+
+.check-icon {
+  color: #059669;
+}
+
+@media (max-width: 768px) {
+  .website-offer-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+  .offer-strip-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

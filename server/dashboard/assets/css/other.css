@@ -1,0 +1,595 @@
+:root {
+    --main-clr: #005555;
+    --primary-hover: #007373;
+    --secoundry-clr: #00c9a7;
+    --accent-light: #f0fdfa;
+    --txt-clr: #ffffff;
+    --body-text: #334155;
+    --muted-text: #64748b;
+    --card-border: #e2e8f0;
+    --card-bg: #ffffff;
+    --danger-clr: #dc2626;
+    --danger-light: #fee2e2;
+}
+
+/* ==========================================================================
+   Outer Container
+   ========================================================================== */
+.other-container {
+    width: 100%;
+    background: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--card-border);
+    overflow: hidden;
+}
+
+/* ==========================================================================
+   Modern Page Header
+   ========================================================================== */
+.other-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    background: linear-gradient(135deg, var(--main-clr) 0%, #007373 100%);
+    color: #ffffff;
+}
+
+.other-header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.other-header-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #ffffff;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.other-header-text h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+}
+
+.other-header-text p {
+    font-size: 13px;
+    margin: 4px 0 0 0;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 400;
+}
+
+/* ==========================================================================
+   Navigation Features (NON-SCROLLING Wrap Bar)
+   "set option ke andar features ko scrolling me nahi karna hai"
+   ========================================================================== */
+.other-nav-container {
+    background: #f8fafc;
+    border-bottom: 1px solid var(--card-border);
+    padding: 14px 20px;
+    overflow: visible !important; /* strictly NO horizontal scroll */
+}
+
+.other-nav-pills {
+    display: flex;
+    flex-wrap: wrap; /* wraps smoothly into rows with ZERO horizontal scrolling */
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+}
+
+.other-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    background: #ffffff;
+    color: var(--body-text);
+    border: 1.5px solid #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    user-select: none;
+    white-space: nowrap;
+}
+
+.other-pill-btn i {
+    font-size: 15px;
+    color: var(--main-clr);
+    transition: color 0.2s ease;
+}
+
+.other-pill-btn:hover {
+    background: var(--accent-light);
+    color: var(--main-clr);
+    border-color: var(--main-clr);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 85, 85, 0.12);
+}
+
+.other-pill-btn.active {
+    background: var(--main-clr);
+    color: #ffffff;
+    border-color: var(--main-clr);
+    box-shadow: 0 4px 10px rgba(0, 85, 85, 0.28);
+}
+
+.other-pill-btn.active i {
+    color: #ffffff;
+}
+
+.other-pill-btn.other-pill-password {
+    margin-left: auto;
+    border-color: #cbd5e1;
+    background: #ffffff;
+}
+
+.other-pill-btn.other-pill-password:hover {
+    background: #fef2f2;
+    border-color: #ef4444;
+    color: var(--danger-clr);
+}
+
+.other-pill-btn.other-pill-password:hover i {
+    color: var(--danger-clr);
+}
+
+/* ==========================================================================
+   Main Split Layout Area (Form Left, Table Right)
+   ========================================================================== */
+.other-box {
+    display: grid;
+    grid-template-columns: minmax(360px, 1fr) 1.25fr;
+    gap: 22px;
+    padding: 22px;
+    background: #f8fafc;
+}
+
+.other-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.other-card.form-card {
+    background: #ffffff;
+}
+
+.other-card.table-card {
+    background: #ffffff;
+}
+
+/* Legacy width override compatibility */
+.left, .right {
+    width: 100% !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+/* ==========================================================================
+   Form Card Elements & Inputs
+   ========================================================================== */
+.del-charge-field h4,
+.select_field h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 16px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.input-field {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-field label,
+.select_field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.input-box,
+.input-field input,
+.input-field select,
+.select_field select,
+.p_modal input {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    font-size: 14px;
+    color: #0f172a;
+    background: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.input-box:focus,
+.input-field input:focus,
+.input-field select:focus,
+.select_field select:focus,
+.p_modal input:focus {
+    outline: none;
+    border-color: var(--main-clr);
+    box-shadow: 0 0 0 3px rgba(0, 85, 85, 0.12);
+}
+
+.input-box::placeholder,
+.p_modal input::placeholder {
+    color: #94a3b8;
+}
+
+/* Primary Action Buttons */
+.set-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 24px;
+    background: var(--main-clr);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0, 85, 85, 0.22);
+    margin-top: 18px;
+    width: fit-content;
+    min-width: 130px;
+}
+
+.set-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 85, 85, 0.28);
+}
+
+.set-btn:active {
+    transform: translateY(0);
+}
+
+/* Time Slot Inputs Layout */
+.time_slot_field {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+/* Gift Product file upload & preview */
+.giftimg {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.image-preview {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    flex-shrink: 0;
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   Table Card Header & Results Table
+   ========================================================================== */
+.other-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 14px;
+    margin-bottom: 12px;
+    border-bottom: 1.5px solid #f1f5f9;
+}
+
+.other-card-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.other-card-title-wrap i {
+    font-size: 18px;
+    color: var(--main-clr);
+}
+
+.otherResultHeader {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.other-table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+.other-modern-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 4px;
+}
+
+.other-modern-table thead th,
+.table thead th {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 12px 14px;
+    border-bottom: 2px solid var(--card-border);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.other-modern-table thead th:first-child,
+.table thead th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.other-modern-table thead th:last-child,
+.table thead th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.other-modern-table tbody tr,
+.table tbody tr {
+    transition: background-color 0.15s ease;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.other-modern-table tbody tr:hover,
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.other-modern-table tbody td,
+.table tbody td {
+    padding: 12px 14px;
+    font-size: 13.5px;
+    color: #1e293b;
+    border-bottom: 1px solid var(--card-border);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.other-modern-table tbody td.sl,
+.table tbody td.sl {
+    font-weight: 700;
+    color: var(--muted-text);
+    width: 50px;
+}
+
+.other-modern-table img,
+.table img {
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid var(--card-border);
+}
+
+/* Action Delete Buttons */
+.table button.delete,
+.delete,
+.delete_btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: var(--danger-light);
+    color: var(--danger-clr);
+    border: 1px solid #fca5a5 !important;
+    border-radius: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer !important;
+    transition: all 0.15s ease;
+    min-width: auto;
+    height: auto;
+}
+
+.table button.delete:hover,
+.delete:hover,
+.delete_btn:hover {
+    background: var(--danger-clr) !important;
+    color: #ffffff !important;
+    border-color: var(--danger-clr) !important;
+}
+
+/* ==========================================================================
+   Password Change Modal
+   ========================================================================== */
+.p_modal_overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.p_modal {
+    background: #ffffff;
+    padding: 26px;
+    border-radius: 14px;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    animation: pModalIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes pModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(-14px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.p_modal_header {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid #f1f5f9;
+}
+
+.p_modal_header i {
+    font-size: 20px;
+    color: var(--main-clr);
+}
+
+.p_modal_buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.p_modal_buttons button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.p_cancel_btn {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1 !important;
+}
+
+.p_cancel_btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.p_save_btn {
+    background: var(--main-clr);
+    color: #ffffff;
+}
+
+.p_save_btn:hover {
+    background: var(--primary-hover);
+    box-shadow: 0 3px 8px rgba(0, 85, 85, 0.25);
+}
+
+/* ==========================================================================
+   Hide number input spin buttons
+   ========================================================================== */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield !important;
+    appearance: textfield !important;
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+@media (max-width: 991px) {
+    .other-box {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 16px;
+    }
+
+    .other-pill-btn.other-pill-password {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .other-page-header {
+        padding: 16px;
+    }
+
+    .other-nav-container {
+        padding: 12px 14px;
+    }
+
+    .other-pill-btn {
+        flex: 1 1 calc(50% - 10px);
+        font-size: 12.5px;
+        padding: 8px 12px;
+        justify-content: center;
+    }
+
+    .time_slot_field {
+        grid-template-columns: 1fr;
+    }
+}

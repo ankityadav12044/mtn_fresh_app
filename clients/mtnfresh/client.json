@@ -1,0 +1,10 @@
+{
+  "slug": "mtnfresh",
+  "name": "MTN Fresh",
+  "package": "com.mtnfresh.app",
+  "domain": "fresh.mtechnova.in",
+  "apiUrl": "https://fresh.mtechnova.in/dashboard/api/app/new_api.php",
+  "dashboardUrl": "https://fresh.mtechnova.in/dashboard/",
+  "phone": "919262709660",
+  "email": "support@fresh.mtechnova.in"
+}

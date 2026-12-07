@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delivery Man Management - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+    <link rel="stylesheet" href="../assets/css/deliveryman.css?v=2.0" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox active">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+
+      <div class="main-container deliveryman-conatiner k_main_container">
+        <div class="dm-page-header">
+          <div class="dm-header-left">
+            <div class="dm-header-icon">
+              <i class="bi bi-person-rolodex"></i>
+            </div>
+            <div class="dm-header-text">
+              <h2>Delivery Man Management</h2>
+              <p>Add, onboard and monitor delivery personnel</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-container dm-form-card">
+          <form id="add-deliveryman-form" class="dm-form">
+            <div class="dm-form-top-row">
+              <div class="dm-section-heading">
+                <i class="bi bi-person-plus-fill"></i>
+                <span id="form-heading-title">Add New Delivery Man</span>
+              </div>
+              <div class="dm-avatar-preview-wrap">
+                <div class="dm-preview-circle">
+                  <img
+                    id="preview-img"
+                    src="https://placehold.co/500x500"
+                    alt="Preview"
+                  />
+                </div>
+                <div
+                  id="dm-crop-badge"
+                  class="dm-crop-badge"
+                  style="display: none"
+                ></div>
+              </div>
+            </div>
+
+            <input type="text" id="deliveryman_id" hidden />
+
+            <div class="dm-section-block">
+              <h4 class="dm-subheading">
+                <i class="bi bi-person-lines-fill"></i> Personal Information
+              </h4>
+              <div class="flex space-between gap-30 k_form_group_container">
+                <div class="form-group k_form_group">
+                  <label for="full_name"
+                    >First Name <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="full_name"
+                    placeholder="First Name"
+                    required
+                  />
+                </div>
+                <div class="form-group k_form_group">
+                  <label for="last_name"
+                    >Last Name <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="last_name"
+                    placeholder="Last Name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group k_form_group">
+                  <label for="deliveryman_image"
+                    >Deliveryman Image
+                    <span>(Ratio 1:1, Auto-Compress 20-50KB)</span>
+                    <span class="required-star">*</span></label
+                  >
+                  <div class="dm-file-input-wrapper">
+                    <input
+                      type="file"
+                      id="deliveryman_image"
+                      accept="image/*"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dm-section-block">
+              <h4 class="dm-subheading">
+                <i class="bi bi-card-text"></i> Identity Details
+              </h4>
+              <div class="flex space-between items-start imgp k_imgp">
+                <div class="imgp1 k_imgp1">
+                  <div class="form-group">
+                    <label for="identity_type"
+                      >Identity Type <span class="required-star">*</span></label
+                    >
+                    <select id="identity_type" required>
+                      <option value="0" selected disabled hidden>
+                        Select Identity Type
+                      </option>
+                      <option value="Aadhaar Card">Aadhaar Card</option>
+                      <option value="Driving License">Driving License</option>
+                      <option value="Passport">Passport</option>
+                      <option value="Voter ID">Voter ID</option>
+                      <option value="PAN Card">PAN Card</option>
+                      <option value="Ration Card">Ration Card</option>
+                      <option value="Birth Certificate">
+                        Birth Certificate
+                      </option>
+                      <option value="Employee ID Card">Employee ID Card</option>
+                      <option value="School/College ID Card">
+                        School/College ID Card
+                      </option>
+                      <option value="National Population Register Certificate">
+                        National Population Register Certificate
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="identity_number"
+                      >Identity Number
+                      <span class="required-star">*</span></label
+                    >
+                    <input
+                      type="text"
+                      placeholder="Identity Number"
+                      id="identity_number"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="imgp2 k_imgp2">
+                  <div class="identity-image-preview k_identity_image_preview">
+                    <label for="indentityImage" class="k_indentityImage">
+                      <span class="id-upload-label"
+                        >Identity Documents (Multi-Upload)</span
+                      >
+                      <div class="k_indentityImage_div">
+                        <i class="bi bi-cloud-arrow-up-fill"></i>
+                        <span>Upload Document Photos</span>
+                        <small>Images automatically compressed to ~40KB</small>
+                      </div>
+                    </label>
+                    <input
+                      hidden
+                      type="file"
+                      id="indentityImage"
+                      accept="image/*"
+                      multiple
+                    />
+                  </div>
+
+                  <div
+                    class="identityImagePreview"
+                    id="identityImagePreview"
+                  ></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dm-section-block account-infoemation">
+              <h4 class="dm-subheading">
+                <i class="bi bi-shield-lock-fill"></i> Account Credentials
+              </h4>
+              <div
+                class="flex space-between gap-30 k_form_group_container"
+                style="margin-top: 10px"
+              >
+                <div class="form-group k_form_group">
+                  <label for="email"
+                    >Email <span class="required-star">*</span></label
+                  >
+                  <input type="email" id="email" placeholder="Email" required />
+                </div>
+
+                <div class="form-group k_form_group">
+                  <label for="mobile"
+                    >Mobile Number <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="number"
+                    id="mobile"
+                    placeholder="Mobile Number"
+                    required
+                  />
+                </div>
+
+                <div class="form-group k_form_group">
+                  <label for="password"
+                    >Password <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="password"
+                    placeholder="Password"
+                    required
+                  />
+                </div>
+                <div class="form-group k_form_group">
+                  <label for="cpassword"
+                    >Confirm Password
+                    <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="cpassword"
+                    placeholder="Confirm Password"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="buttons flex flex-end gap-20">
+              <button type="button" id="reset-button">Reset</button>
+              <button type="submit" id="submit-button">Submit</button>
+              <button
+                type="button"
+                id="update-button"
+                onclick="updateDeliveryMan()"
+                style="display: none"
+              >
+                Update
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="result k_result">
+          <div class="result-header flex space-between k_header">
+            <h3>All Delivery Man Table <span id="totalData">0</span></h3>
+
+            <div class="search-container">
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search by Name, Mobile, Email..."
+              />
+              <button id="search-button">Search</button>
+            </div>
+          </div>
+          <div class="table-responsive">
+            <table class="table k_table dm-modern-table" id="result"></table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=2.0"></script>
+    <script src="../assets/js/script.js?v=3.0"></script>
+    <script src="../assets/js/deliveryman.js?v=2.0"></script>
+    <script>
+      loadDeliveryMan();
+    </script>
+  </body>
+</html>

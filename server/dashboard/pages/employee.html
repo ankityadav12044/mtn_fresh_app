@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee & Staff Management - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+    <link rel="stylesheet" href="../assets/css/employee.css?v=1.0" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar ========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="MTN Fresh Logo" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox active">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employees</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= Main Content Area ========= -->
+      <div class="main-container k_main_container">
+        <!-- Page Header -->
+        <div class="emp-page-header">
+          <div class="emp-header-left">
+            <div class="emp-header-icon">
+              <i class="bi bi-person-vcard"></i>
+            </div>
+            <div class="emp-header-text">
+              <h2>Employee & Staff Management</h2>
+              <p>Add, onboard and assign roles to store staff and operators</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add / Edit Employee Form Card -->
+        <div class="emp-form-card">
+          <form id="employee-form">
+            <input type="hidden" id="employee_id" value="" />
+
+            <div class="emp-form-top-row">
+              <div class="emp-section-heading">
+                <i class="bi bi-person-plus-fill"></i>
+                <span id="form-heading-title">Add New Employee</span>
+              </div>
+              <div class="emp-avatar-preview-wrap">
+                <div class="emp-preview-circle">
+                  <img
+                    id="preview-img"
+                    src="https://placehold.co/100x100?text=Staff"
+                    alt="Staff Preview"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Block 1: Personal Info -->
+            <div class="emp-section-block">
+              <h4 class="emp-subheading">
+                <i class="bi bi-person-lines-fill"></i> Personal Information
+              </h4>
+              <div class="emp-form-grid">
+                <div class="emp-form-group">
+                  <label for="f_name"
+                    >First Name <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="f_name"
+                    placeholder="e.g. Ramesh"
+                    required
+                  />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="l_name"
+                    >Last Name <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="l_name"
+                    placeholder="e.g. Sharma"
+                    required
+                  />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="phone"
+                    >Phone / WhatsApp Number
+                    <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="e.g. 9876543210"
+                    required
+                  />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="email">Email Address (Optional)</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="e.g. ramesh@store.com"
+                  />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="employee_image"
+                    >Profile Photo (Auto-Compressed)</label
+                  >
+                  <input type="file" id="employee_image" accept="image/*" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Block 2: Role & Compensation -->
+            <div class="emp-section-block">
+              <h4 class="emp-subheading">
+                <i class="bi bi-briefcase-fill"></i> Role & Compensation
+              </h4>
+              <div class="emp-form-grid">
+                <div class="emp-form-group">
+                  <label for="role"
+                    >Designated Role <span class="required-star">*</span></label
+                  >
+                  <select id="role" required>
+                    <option value="Cashier / POS Operator" selected>
+                      Cashier / POS Operator
+                    </option>
+                    <option value="Store Manager">Store Manager</option>
+                    <option value="Inventory / Stock Keeper">
+                      Inventory / Stock Keeper
+                    </option>
+                    <option value="Order Picker & Packer">
+                      Order Picker & Packer
+                    </option>
+                    <option value="Store Accountant">Store Accountant</option>
+                  </select>
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="salary">Monthly Salary / Stipend (₹)</label>
+                  <input type="text" id="salary" placeholder="e.g. 18000" />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="joining_date">Joining Date</label>
+                  <input type="date" id="joining_date" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Block 3: Login Credentials (For Staff Portal / POS Login) -->
+            <div class="emp-section-block">
+              <h4 class="emp-subheading">
+                <i class="bi bi-shield-lock-fill"></i> Staff Login Credentials
+                (Phone / Password)
+              </h4>
+              <div class="emp-form-grid">
+                <div class="emp-form-group">
+                  <label for="password"
+                    >Login Password / 4-Digit PIN
+                    <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password or 4-digit PIN"
+                    required
+                  />
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="cpassword"
+                    >Confirm Password / PIN
+                    <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="password"
+                    id="cpassword"
+                    placeholder="Re-enter password or PIN"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Block 3: Identity Verification -->
+            <div class="emp-section-block">
+              <h4 class="emp-subheading">
+                <i class="bi bi-card-checklist"></i> Identity Verification
+              </h4>
+              <div class="emp-form-grid">
+                <div class="emp-form-group">
+                  <label for="identity_type"
+                    >ID Proof Type <span class="required-star">*</span></label
+                  >
+                  <select id="identity_type" required>
+                    <option value="Aadhaar Card" selected>Aadhaar Card</option>
+                    <option value="PAN Card">PAN Card</option>
+                    <option value="Voter ID">Voter ID</option>
+                    <option value="Driving License">Driving License</option>
+                    <option value="Passport">Passport</option>
+                  </select>
+                </div>
+
+                <div class="emp-form-group">
+                  <label for="identity_number"
+                    >ID Proof Number <span class="required-star">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="identity_number"
+                    placeholder="e.g. XXXX-XXXX-XXXX"
+                    required
+                  />
+                </div>
+
+                <div class="emp-form-group" style="grid-column: 1 / -1">
+                  <label>ID Proof Documents (Multi-Upload)</label>
+                  <label for="identity_docs_input" class="emp-upload-box">
+                    <i class="bi bi-cloud-arrow-up-fill"></i>
+                    <span>Click to Upload ID Document Photos</span>
+                    <small>Photos automatically compressed to ~40KB each</small>
+                  </label>
+                  <input
+                    type="file"
+                    id="identity_docs_input"
+                    accept="image/*"
+                    multiple
+                    style="display: none"
+                  />
+                  <div
+                    class="emp-doc-previews"
+                    id="identityDocsPreviewContainer"
+                  ></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Form Buttons -->
+            <div class="emp-buttons-row">
+              <button
+                type="button"
+                id="cancel-edit-btn"
+                class="emp-btn-reset"
+                style="display: none"
+              >
+                Cancel Edit
+              </button>
+              <button type="button" id="reset-button" class="emp-btn-reset">
+                Reset
+              </button>
+              <button type="submit" id="submit-button" class="emp-btn-submit">
+                Save Employee
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Employee Table Card -->
+        <div class="emp-table-card">
+          <div class="emp-table-header">
+            <h3 class="emp-table-title">
+              <span>All Staff Members</span>
+              <span class="emp-count-badge" id="totalEmployeesCount">0</span>
+            </h3>
+
+            <div class="emp-search-wrap">
+              <input
+                type="text"
+                id="search-employee-input"
+                class="emp-search-input"
+                placeholder="Search by name, role, phone..."
+              />
+            </div>
+          </div>
+
+          <div style="overflow-x: auto">
+            <table class="emp-table">
+              <thead>
+                <tr>
+                  <th>SL</th>
+                  <th>Employee</th>
+                  <th>Phone</th>
+                  <th>Designated Role</th>
+                  <th>Identity Details</th>
+                  <th>Salary</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="employeeTableBody">
+                <!-- Populated dynamically via employee.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=2.0"></script>
+    <script src="../assets/js/script.js?v=3.0"></script>
+    <script src="../assets/js/employee.js?v=1.0"></script>
+    <script>
+      $(document).ready(function () {
+        loadEmployees();
+        // Set default joining date to today
+        const today = new Date().toISOString().split("T")[0];
+        $("#joining_date").val(today);
+      });
+    </script>
+  </body>
+</html>

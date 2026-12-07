@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Setup - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/other.css?v=2.2">
+</head>
+
+<body>
+
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+
+        <!-- ===== navbar========= -->
+        <div class="navbar">
+            <i class="bi bi-chevron-bar-right"></i>
+            <button>Logout</button>
+        </div>
+
+
+        <!-- ========= side bar ======== -->
+        <div class="sidebar">
+            <div class="sidebar-header flex space-between gap-10">
+                <img src="../assets/images/logo.png" alt="">
+                <i class="bi bi-chevron-bar-left"></i>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-box flex flex-start gap-10 dashBox">
+                    <i class="bi bi-house-door"></i>
+                    <p>Dashboard</p>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10 posBox">
+                            <i class="bi bi-bag"></i>
+                            <p>POS</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="posBoxNewList">New Sale</li>
+                        <li class="posBoxOrders">Orders</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-cart2"></i>
+                            <p>Orders</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="orderBoxAll">All</li>
+                        <li class="orderBoxPending">Pending</li>
+                        <li class="orderBoxConfirmed">Confirmed</li>
+                        <li class="orderBoxPackaging">Packaging</li>
+                        <li class="orderBoxDelivered">Delivered</li>
+                        <li class="orderBoxReturened">Returened</li>
+                        <li class="orderBoxCanceled">Canceled</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-boxes"></i>
+                            <p>Category Setup</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="categoryBox">Category</li>
+                        <li class="subCategoryBox">Sub Category</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 productBox">
+                    <i class="bi bi-gem"></i>
+                    <p>Product</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+                    <i class="bi bi-megaphone"></i>
+                    <p>Promotional Title</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 basketBox">
+                    <i class="bi bi-basket"></i>
+                    <p>My Basket</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 bannerBox">
+                    <i class="bi bi-image-alt"></i>
+                    <p>Banner</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 couponsBox">
+                    <i class="bi bi-gift"></i>
+                    <p>Coupons</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+                    <i class="bi bi-alarm"></i>
+                    <p>Flash Sale</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+                    <i class="bi bi-layers"></i>
+                    <p>Category Discount</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>Sales Report</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+                    <i class="bi bi-people"></i>
+                    <p>User Management</p>
+                </div>
+
+                <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+                    <i class="bi bi-card-checklist"></i>
+                    <p>Product Review</p>
+                </div> -->
+
+                <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+                    <i class="bi bi-person-rolodex"></i>
+                    <p>Delevery Man</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 employesBox">
+                    <i class="bi bi-person-vcard"></i>
+                    <p>Employes</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 active otherSetupBox">
+                    <i class="bi bi-sliders2"></i>
+                    <p>Other Setup</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+                    <i class="bi bi-bell"></i>
+                    <p>Push Notification</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+                    <i class="bi bi-whatsapp"></i>
+                    <p>WhatsApp Support</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 faqsBox">
+                    <i class="bi bi-question-circle"></i>
+                    <p>FAQs</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======= main container ========= -->
+
+        <div class="main-container k_main_container">
+
+            <div class="other-container">
+                <!-- Modern Page Header -->
+                <div class="other-page-header">
+                    <div class="other-header-left">
+                        <div class="other-header-icon">
+                            <i class="bi bi-sliders2"></i>
+                        </div>
+                        <div class="other-header-text">
+                            <h2>Store Setup & Configurations</h2>
+                            <p>Manage store delivery fees, order limits, handling charges, delivery slots, and billing details</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modern Features Nav (NON-SCROLLING Multi-Item Responsive Wrap) -->
+                <div class="other-nav-container">
+                    <div class="other-nav-pills" id="otherNavPills">
+                        <button type="button" class="other-pill-btn active" data-tab="deliveryCharge" onclick="switchOtherTab('deliveryCharge', this)">
+                            <i class="bi bi-truck"></i>
+                            <span>Delivery Charges</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="minOrderValue" onclick="switchOtherTab('minOrderValue', this)">
+                            <i class="bi bi-bag-check"></i>
+                            <span>Min Order Value</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="handlingCharge" onclick="switchOtherTab('handlingCharge', this)">
+                            <i class="bi bi-handbag"></i>
+                            <span>Bag / Handling Charge</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="giftProduct" onclick="switchOtherTab('giftProduct', this)">
+                            <i class="bi bi-gift"></i>
+                            <span>Free Gift Scheme</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="deliverySlots" onclick="switchOtherTab('deliverySlots', this)">
+                            <i class="bi bi-lightning-charge"></i>
+                            <span>Delivery Range & Slots</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="timeSlot" onclick="switchOtherTab('timeSlot', this)">
+                            <i class="bi bi-clock-history"></i>
+                            <span>Time Slots</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="billingDetails" onclick="switchOtherTab('billingDetails', this)">
+                            <i class="bi bi-receipt"></i>
+                            <span>Billing Details</span>
+                        </button>
+                        <button type="button" class="other-pill-btn" data-tab="brandsOfTheDay" onclick="switchOtherTab('brandsOfTheDay', this)">
+                            <i class="bi bi-star"></i>
+                            <span>Brands of the Day</span>
+                        </button>
+                        <button type="button" class="other-pill-btn other-pill-password" data-tab="changePassword" onclick="switchOtherTab('changePassword', this)">
+                            <i class="bi bi-shield-lock"></i>
+                            <span>Change Password</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Content Split Area -->
+                <div class="other-box k_other_box">
+                    <!-- Left Column: Form Card -->
+                    <div class="other-card form-card">
+                        <div class="left-section left k_left_section">
+                            <!-- Dynamic Form Content injected by other.js -->
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Results / Table Card -->
+                    <div class="other-card table-card">
+                        <div class="other-card-header">
+                            <div class="other-card-title-wrap">
+                                <i class="bi bi-card-checklist"></i>
+                                <h4 class="otherResultHeader">Delivery Fees</h4>
+                            </div>
+                        </div>
+
+                        <div class="otherResult k_result other-table-responsive">
+                            <table class="table k_table other-modern-table" id="otherResult">
+                                <!-- Dynamic Table Content injected by other.js -->
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Change Password Modal -->
+    <div id="passwordModal" class="p_modal_overlay">
+        <div class="p_modal">
+            <div class="p_modal_header">
+                <i class="bi bi-shield-lock-fill" style="color: var(--main-clr, #005555);"></i>
+                <span>Change Dashboard Password</span>
+            </div>
+            <div class="p_modal_body">
+                <div class="input-field" style="margin-top: 0; margin-bottom: 14px;">
+                    <label for="currentPassword">Current Password</label>
+                    <input type="password" id="currentPassword" class="input-box" placeholder="Enter current password">
+                </div>
+                <div class="input-field" style="margin-top: 0; margin-bottom: 14px;">
+                    <label for="newPassword">New Password</label>
+                    <input type="password" id="newPassword" class="input-box" placeholder="Enter new password">
+                </div>
+                <div class="input-field" style="margin-top: 0; margin-bottom: 16px;">
+                    <label for="confirmPassword">Confirm New Password</label>
+                    <input type="password" id="confirmPassword" class="input-box" placeholder="Confirm new password">
+                </div>
+            </div>
+
+            <div class="p_modal_buttons">
+                <button type="button" class="p_cancel_btn" onclick="closeModal()">Cancel</button>
+                <button type="button" class="p_save_btn" onclick="savePassword()"><i class="bi bi-check2"></i> Update Password</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/other.js?v=2.3"></script>
+
+    <script>
+        $(document).ready(function () {
+            delChargeForm();
+        });
+    </script>
+</body>
+
+</html>

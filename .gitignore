@@ -1,0 +1,35 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Secrets & Environment
+.vps_credentials.json
+*.env
+.env*
+!.env.example
+
+# Firebase Credentials (never commit these)
+firebase_credentials.json
+**/firebase_credentials.json
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# Logs & Temporary files
+*.log
+error_log
+**/*.log
+**/*error_log*
+*.tmp
+*.bak
+*.old
+
+# Node / Build Outputs
+node_modules/
+dist/
+build/
+.expo/
+.next/
+apps/mobile-app/android/
+apps/mobile-app/ios/

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Push Notification - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/push.css?v=2.6">
+</head>
+
+<body>
+
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+
+        <!-- ===== navbar========= -->
+        <div class="navbar">
+            <i class="bi bi-chevron-bar-right"></i>
+            <button>Logout</button>
+        </div>
+
+
+        <!-- ========= side bar ======== -->
+        <div class="sidebar">
+            <div class="sidebar-header flex space-between gap-10">
+                <img src="../assets/images/logo.png" alt="">
+                <i class="bi bi-chevron-bar-left"></i>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-box flex flex-start gap-10 dashBox">
+                    <i class="bi bi-house-door"></i>
+                    <p>Dashboard</p>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10 posBox">
+                            <i class="bi bi-bag"></i>
+                            <p>POS</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="posBoxNewList">New Sale</li>
+                        <li class="posBoxOrders">Orders</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-cart2"></i>
+                            <p>Orders</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="orderBoxAll">All</li>
+                        <li class="orderBoxPending">Pending</li>
+                        <li class="orderBoxConfirmed">Confirmed</li>
+                        <li class="orderBoxPackaging">Packaging</li>
+                        <li class="orderBoxDelivered">Delivered</li>
+                        <li class="orderBoxReturened">Returened</li>
+                        <li class="orderBoxCanceled">Canceled</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-boxes"></i>
+                            <p>Category Setup</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="categoryBox">Category</li>
+                        <li class="subCategoryBox">Sub Category</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 productBox">
+                    <i class="bi bi-gem"></i>
+                    <p>Product</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+                    <i class="bi bi-megaphone"></i>
+                    <p>Promotional Title</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 basketBox">
+                    <i class="bi bi-basket"></i>
+                    <p>My Basket</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 bannerBox">
+                    <i class="bi bi-image-alt"></i>
+                    <p>Banner</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 couponsBox">
+                    <i class="bi bi-gift"></i>
+                    <p>Coupons</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+                    <i class="bi bi-alarm"></i>
+                    <p>Flash Sale</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+                    <i class="bi bi-layers"></i>
+                    <p>Category Discount</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>Sales Report</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+                    <i class="bi bi-people"></i>
+                    <p>User Management</p>
+                </div>
+
+                <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+                    <i class="bi bi-card-checklist"></i>
+                    <p>Product Review</p>
+                </div> -->
+
+                <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+                    <i class="bi bi-person-rolodex"></i>
+                    <p>Delevery Man</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 employesBox">
+                    <i class="bi bi-person-vcard"></i>
+                    <p>Employes</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+                    <i class="bi bi-sliders2"></i>
+                    <p>Other Setup</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 pushNotificationBox active">
+                    <i class="bi bi-bell"></i>
+                    <p>Push Notification</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+                    <i class="bi bi-whatsapp"></i>
+                    <p>WhatsApp Support</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 faqsBox">
+                    <i class="bi bi-question-circle"></i>
+                    <p>FAQs</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======= main container ========= -->
+
+        <div class="main-container k_main_container">
+
+            <div class="push-page-container">
+                <!-- Modern Page Header -->
+                <div class="push-page-header">
+                    <div class="push-header-left">
+                        <div class="push-header-icon">
+                            <i class="bi bi-bell-fill"></i>
+                        </div>
+                        <div class="push-header-text">
+                            <h2>Push Notification Broadcast</h2>
+                            <p>Send marketing announcements, exclusive offers & instant alerts directly to customer mobile devices</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2-Column Grid: Left Composer + Right Real-Time Preview -->
+                <div class="push-layout-grid">
+                    <!-- Left: Compose Form Card -->
+                    <div class="push-card composer-card">
+                        <div class="push-card-header">
+                            <i class="bi bi-send"></i>
+                            <h3>Compose Notification</h3>
+                        </div>
+
+                        <!-- Title Input -->
+                        <div class="push-form-group">
+                            <label for="titlePush" class="push-label">
+                                <i class="bi bi-chat-square-quote"></i> Notification Title <span class="required-star">*</span>
+                            </label>
+                            <input type="text" id="titlePush" class="push-input" placeholder="e.g. ⚡ Weekend Special: Flat 20% OFF on Fresh Fruits!" required>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div class="push-form-group">
+                            <label for="message" class="push-label">
+                                <i class="bi bi-chat-left-text"></i> Message Content <span class="required-star">*</span>
+                            </label>
+                            <textarea id="message" rows="4" class="push-textarea" placeholder="Write an engaging message for your customers..." required></textarea>
+                            <span class="push-hint"><i class="bi bi-info-circle"></i> Keep it short & clear for best open rates on lock screens.</span>
+                        </div>
+
+                        <!-- Banner Image Upload (Dropzone Style) -->
+                        <div class="push-form-group">
+                            <label for="imageUpload" class="push-label">
+                                <i class="bi bi-image"></i> Notification Banner (Optional)
+                            </label>
+                            <div class="push-dropzone-wrapper" id="dropzoneWrapper">
+                                <input type="file" id="imageUpload" class="push-dropzone-input" accept="image/*">
+                                <div class="push-dropzone-content" id="dropzoneContent">
+                                    <i class="bi bi-cloud-arrow-up push-dropzone-icon"></i>
+                                    <p class="push-dropzone-text">Click or drag banner image here</p>
+                                    <p class="push-dropzone-subtext">JPG, PNG, or WebP (Recommended: 2:1 Landscape)</p>
+                                </div>
+                                <div class="push-dropzone-preview" id="dropzonePreview">
+                                    <div class="push-preview-thumb-wrap">
+                                        <img id="uploadPreviewThumb" class="push-preview-thumb" src="" alt="Thumbnail">
+                                        <div class="push-preview-fileinfo">
+                                            <p class="push-preview-filename" id="uploadFileName">image.jpg</p>
+                                            <p class="push-preview-filesize" id="uploadFileSize">0 KB</p>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="push-remove-img-btn" id="removeImgBtn">
+                                        <i class="bi bi-trash3"></i> Remove
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="button" class="btn-send-push" onclick="sendNotification()">
+                            <i class="bi bi-send-fill"></i> Send Broadcast Notification
+                        </button>
+
+                        <!-- Notification delivery notice -->
+                        <div class="push-info-box">
+                            <i class="bi bi-shield-check"></i>
+                            <span>Notifications are delivered instantly to all registered customer devices that have enabled push notifications.</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Live Smartphone Lockscreen Preview -->
+                    <div class="push-card preview-card">
+                        <div class="push-card-header">
+                            <i class="bi bi-phone"></i>
+                            <h3>Live Mobile Preview</h3>
+                        </div>
+
+                        <div class="push-preview-container">
+                            <!-- Smartphone Mockup -->
+                            <div class="phone-mockup">
+                                <div class="phone-screen">
+                                    <div class="phone-dynamic-island"></div>
+                                    <!-- Phone Top Status Bar -->
+                                    <div class="phone-status-bar">
+                                        <span id="phoneClock">9:41</span>
+                                        <div class="phone-status-icons">
+                                            <i class="bi bi-reception-4"></i>
+                                            <i class="bi bi-wifi"></i>
+                                            <i class="bi bi-battery-full"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Phone Clock Display -->
+                                    <div class="phone-time-display">
+                                        <div class="time-main" id="phoneLockTime">09:41</div>
+                                        <div class="time-date" id="phoneLockDate">Thursday, November 5</div>
+                                    </div>
+
+                                    <!-- Floating Push Notification Banner -->
+                                    <div class="phone-notification-card">
+                                        <div class="phone-notif-app-header">
+                                            <div class="phone-notif-app-info">
+                                                <div class="phone-notif-app-icon">
+                                                    <i class="bi bi-bag-heart-fill"></i>
+                                                </div>
+                                                <span class="phone-notif-app-name">My App</span>
+                                            </div>
+                                            <span class="phone-notif-time">now</span>
+                                        </div>
+
+                                        <p class="phone-notif-title" id="previewPushTitle">⚡ Weekend Special: Flat 20% OFF!</p>
+                                        <p class="phone-notif-body" id="previewPushMessage">Order fresh farm fruits & vegetables delivered at lightning fast speed to your doorstep.</p>
+
+                                        <div class="phone-notif-image-wrap" id="previewPushImageWrap" style="display: none;">
+                                            <img id="previewPushImage" src="" alt="Notification Banner">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="phone-preview-caption">
+                                <i class="bi bi-eye"></i> Real-time preview of how customers see this alert on their lock screen
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Firebase Configuration Setup Section -->
+                <div class="push-firebase-setup-container" id="firebaseSetupSection">
+                    <div class="push-card firebase-setup-card">
+                        <div class="push-card-header">
+                            <i class="bi bi-fire"></i>
+                            <h3>Firebase Configuration</h3>
+                            <span class="firebase-status-badge" id="firebaseStatusBadge">
+                                <i class="bi bi-arrow-repeat" style="animation: spin 1s linear infinite;"></i> Checking...
+                            </span>
+                        </div>
+
+                        <div id="firebaseConfiguredInfo" style="display:none;" class="firebase-info-box">
+                            <div class="firebase-info-row">
+                                <span class="firebase-info-label"><i class="bi bi-diagram-3"></i> Project ID</span>
+                                <span class="firebase-info-value" id="fbProjectId">—</span>
+                            </div>
+                            <div class="firebase-info-row">
+                                <span class="firebase-info-label"><i class="bi bi-envelope"></i> Service Account</span>
+                                <span class="firebase-info-value" id="fbClientEmail">—</span>
+                            </div>
+                            <div class="firebase-info-row">
+                                <span class="firebase-info-label"><i class="bi bi-phone"></i> google-services.json</span>
+                                <span class="firebase-info-value" id="fbGsStatus">—</span>
+                            </div>
+                            <div class="firebase-info-row">
+                                <span class="firebase-info-label"><i class="bi bi-clock"></i> Last Updated</span>
+                                <span class="firebase-info-value" id="fbUpdatedAt">—</span>
+                            </div>
+                            <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap;">
+                                <button class="btn-firebase-secondary" onclick="downloadGoogleServices()">
+                                    <i class="bi bi-download"></i> Download google-services.json
+                                </button>
+                                <button class="btn-firebase-secondary" onclick="showFirebaseUploadForm()">
+                                    <i class="bi bi-arrow-repeat"></i> Update Credentials
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="firebaseUploadForm">
+                            <p class="firebase-upload-desc">
+                                <i class="bi bi-info-circle"></i>
+                                Upload your Firebase Service Account JSON and optionally google-services.json. Both must be from the <strong>same Firebase project</strong>.
+                            </p>
+
+                            <div class="firebase-upload-grid">
+                                <!-- Service Account JSON -->
+                                <div class="firebase-upload-box" id="credDropzone">
+                                    <div class="firebase-upload-icon"><i class="bi bi-key-fill"></i></div>
+                                    <div class="firebase-upload-label">Service Account JSON <span class="required-star">*</span></div>
+                                    <div class="firebase-upload-hint">Firebase Console → Project Settings → Service Accounts → Generate new private key</div>
+                                    <input type="file" id="credFileInput" accept=".json,application/json" style="display:none">
+                                    <button class="btn-firebase-upload" onclick="document.getElementById('credFileInput').click()">
+                                        <i class="bi bi-cloud-upload"></i> Choose File
+                                    </button>
+                                    <div class="firebase-file-status" id="credFileStatus"></div>
+                                </div>
+
+                                <!-- google-services.json -->
+                                <div class="firebase-upload-box" id="gsDropzone">
+                                    <div class="firebase-upload-icon"><i class="bi bi-android2"></i></div>
+                                    <div class="firebase-upload-label">google-services.json <span style="color:#888;font-size:12px;">(Optional)</span></div>
+                                    <div class="firebase-upload-hint">Firebase Console → Project Settings → General → Your Apps → Download google-services.json</div>
+                                    <input type="file" id="gsFileInput" accept=".json,application/json" style="display:none">
+                                    <button class="btn-firebase-upload" onclick="document.getElementById('gsFileInput').click()">
+                                        <i class="bi bi-cloud-upload"></i> Choose File
+                                    </button>
+                                    <div class="firebase-file-status" id="gsFileStatus"></div>
+                                </div>
+                            </div>
+
+                            <button class="btn-send-push" style="margin-top:16px;" onclick="saveFirebaseConfig()">
+                                <i class="bi bi-save2-fill"></i> Save Firebase Configuration
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Broadcast Notification History Section -->
+                <div class="push-history-container">
+                    <div class="push-card history-card">
+                        <div class="push-card-header push-history-header">
+                            <div class="push-history-title-wrap">
+                                <i class="bi bi-clock-history"></i>
+                                <h3>Broadcast History & Delivery Reports</h3>
+                                <span class="push-history-count-badge" id="historyCountBadge">0 Broadcasts</span>
+                            </div>
+                            <button type="button" class="btn-refresh-history" onclick="loadNotificationHistory()" title="Refresh History List">
+                                <i class="bi bi-arrow-clockwise"></i> Refresh
+                            </button>
+                        </div>
+
+                        <div class="push-history-table-responsive">
+                            <table class="push-history-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 60px;">SL</th>
+                                        <th style="width: 140px;">Date & Time</th>
+                                        <th>Notification Details</th>
+                                        <th style="width: 110px;">Banner</th>
+                                        <th style="width: 190px;">Delivery Status</th>
+                                        <th style="width: 70px; text-align: center;">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="pushHistoryTbody">
+                                    <tr>
+                                        <td colspan="6" class="push-history-empty">
+                                            <i class="bi bi-arrow-repeat push-empty-icon" style="animation: spin 1s linear infinite;"></i>
+                                            <p>Loading broadcast history...</p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <style>
+        .firebase-setup-card { margin-bottom: 0; }
+        .firebase-status-badge { margin-left:auto; font-size:13px; padding:4px 12px; border-radius:20px; background:#f1f5f9; color:#64748b; display:flex; align-items:center; gap:6px; }
+        .firebase-status-badge.ok { background:#dcfce7; color:#15803d; }
+        .firebase-status-badge.fail { background:#fee2e2; color:#dc2626; }
+        .firebase-info-box { background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:16px; margin-bottom:12px; }
+        .firebase-info-row { display:flex; align-items:center; gap:10px; padding:7px 0; border-bottom:1px solid #f1f5f9; font-size:14px; }
+        .firebase-info-row:last-child { border-bottom:none; }
+        .firebase-info-label { color:#64748b; min-width:170px; display:flex; align-items:center; gap:6px; }
+        .firebase-info-value { color:#1e293b; font-weight:500; word-break:break-all; }
+        .firebase-upload-desc { font-size:13px; color:#64748b; margin-bottom:16px; display:flex; align-items:flex-start; gap:8px; line-height:1.6; }
+        .firebase-upload-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+        @media(max-width:640px){ .firebase-upload-grid { grid-template-columns:1fr; } }
+        .firebase-upload-box { border:2px dashed #cbd5e1; border-radius:12px; padding:20px 16px; text-align:center; transition:border-color .2s; }
+        .firebase-upload-box.has-file { border-color:#22c55e; background:#f0fdf4; }
+        .firebase-upload-icon { font-size:28px; color:#94a3b8; margin-bottom:8px; }
+        .firebase-upload-box.has-file .firebase-upload-icon { color:#22c55e; }
+        .firebase-upload-label { font-weight:600; font-size:14px; color:#1e293b; margin-bottom:4px; }
+        .firebase-upload-hint { font-size:11px; color:#94a3b8; margin-bottom:12px; line-height:1.5; }
+        .btn-firebase-upload { background:#f1f5f9; border:1px solid #cbd5e1; color:#475569; padding:7px 16px; border-radius:8px; font-size:13px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; }
+        .btn-firebase-upload:hover { background:#e2e8f0; }
+        .firebase-file-status { margin-top:8px; font-size:12px; font-weight:500; min-height:18px; }
+        .firebase-file-status.ok { color:#16a34a; }
+        .firebase-file-status.err { color:#dc2626; }
+        .btn-firebase-secondary { background:#f8fafc; border:1px solid #e2e8f0; color:#334155; padding:8px 16px; border-radius:8px; font-size:13px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; }
+        .btn-firebase-secondary:hover { background:#f1f5f9; }
+        .push-firebase-setup-container { margin-bottom: 20px; }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../assets/js/script.js?v=2.6"></script>
+    <script src="../assets/js/push.js?v=2.6"></script>
+
+    <!-- Real-Time Live Preview Sync Script -->
+    <script>
+        $(document).ready(function () {
+            // Live clock on phone mockup
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            const dateStr = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+            $('#phoneClock, #phoneLockTime').text(timeStr);
+            $('#phoneLockDate').text(dateStr);
+
+            // Sync Title Input with Preview
+            $('#titlePush').on('input', function () {
+                const text = $(this).val().trim();
+                $('#previewPushTitle').text(text || '⚡ Weekend Special: Flat 20% OFF!');
+            });
+
+            // Sync Message Textarea with Preview
+            $('#message').on('input', function () {
+                const text = $(this).val().trim();
+                $('#previewPushMessage').text(text || 'Order fresh farm fruits & vegetables delivered at lightning fast speed to your doorstep.');
+            });
+
+            // Sync Image Upload with Preview & Dropzone
+            $('#imageUpload').on('change', function () {
+                const file = this.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function (e) {
+                        $('#previewPushImage').attr('src', e.target.result);
+                        $('#previewPushImageWrap').slideDown(200);
+
+                        $('#uploadPreviewThumb').attr('src', e.target.result);
+                        $('#uploadFileName').text(file.name);
+                        $('#uploadFileSize').text((file.size / 1024).toFixed(1) + ' KB');
+
+                        $('#dropzoneContent').hide();
+                        $('#dropzonePreview').css('display', 'flex');
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+
+            // Remove Image Button
+            $('#removeImgBtn').on('click', function (e) {
+                e.stopPropagation();
+                $('#imageUpload').val('');
+                $('#previewPushImage').attr('src', '');
+                $('#previewPushImageWrap').hide();
+                $('#dropzoneContent').show();
+                $('#dropzonePreview').hide();
+            });
+
+            // ── Firebase Config Logic ────────────────────────────────────────
+            let credJsonContent = null;
+            let gsJsonContent   = null;
+
+            // Load file, validate JSON, show status
+            function bindFileInput(inputId, statusId, boxId, onLoad) {
+                $('#' + inputId).on('change', function () {
+                    const file = this.files[0];
+                    if (!file) return;
+                    const reader = new FileReader();
+                    reader.onload = function (e) {
+                        try {
+                            const parsed = JSON.parse(e.target.result);
+                            $('#' + statusId).text('✔ ' + file.name).attr('class', 'firebase-file-status ok');
+                            $('#' + boxId).addClass('has-file');
+                            onLoad(e.target.result, parsed);
+                        } catch {
+                            $('#' + statusId).text('✖ Invalid JSON file').attr('class', 'firebase-file-status err');
+                            $('#' + boxId).removeClass('has-file');
+                        }
+                    };
+                    reader.readAsText(file);
+                });
+            }
+
+            bindFileInput('credFileInput', 'credFileStatus', 'credDropzone', function (raw) {
+                credJsonContent = raw;
+            });
+            bindFileInput('gsFileInput', 'gsFileStatus', 'gsDropzone', function (raw) {
+                gsJsonContent = raw;
+            });
+
+            window.saveFirebaseConfig = function () {
+                if (!credJsonContent) {
+                    Swal.fire('Required', 'Please select a Service Account JSON file first.', 'warning');
+                    return;
+                }
+                Swal.fire({ title: 'Saving...', allowOutsideClick: false, didOpen: () => Swal.showLoading() });
+                $.post(getTargetApiUrl(), {
+                    type: 'saveFirebaseConfig',
+                    credentials_json: credJsonContent,
+                    google_services_json: gsJsonContent || ''
+                }, function (res) {
+                    Swal.close();
+                    if (res.success) {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Firebase Configured! 🔥',
+                            html: `<b>Project:</b> ${res.project_id}<br>${res.has_google_services ? '✅ google-services.json also saved' : 'ℹ️ google-services.json not uploaded (optional)'}`,
+                        });
+                        loadFirebaseStatus();
+                        credJsonContent = null;
+                        gsJsonContent = null;
+                    } else {
+                        Swal.fire('Error', res.message, 'error');
+                    }
+                }, 'json').fail(function () {
+                    Swal.close();
+                    Swal.fire('Error', 'Network error. Please try again.', 'error');
+                });
+            };
+
+            window.loadFirebaseStatus = function () {
+                $.post(getTargetApiUrl(), { type: 'getFirebaseConfig' }, function (res) {
+                    const badge = $('#firebaseStatusBadge');
+                    if (res.configured) {
+                        badge.html('<i class="bi bi-check-circle-fill"></i> Configured').attr('class', 'firebase-status-badge ok');
+                        $('#fbProjectId').text(res.project_id);
+                        $('#fbClientEmail').text(res.client_email);
+                        $('#fbGsStatus').html(res.has_google_services
+                            ? '<span style="color:#16a34a">✅ Uploaded</span>'
+                            : '<span style="color:#ea580c">⚠️ Not uploaded (notifications still work)</span>');
+                        $('#fbUpdatedAt').text(res.updated_at);
+                        $('#firebaseConfiguredInfo').show();
+                        $('#firebaseUploadForm').hide();
+                    } else {
+                        badge.html('<i class="bi bi-exclamation-circle-fill"></i> Not Configured').attr('class', 'firebase-status-badge fail');
+                        $('#firebaseConfiguredInfo').hide();
+                        $('#firebaseUploadForm').show();
+                    }
+                }, 'json');
+            };
+
+            window.showFirebaseUploadForm = function () {
+                $('#firebaseConfiguredInfo').hide();
+                $('#firebaseUploadForm').show();
+            };
+
+            window.downloadGoogleServices = function () {
+                window.open(getTargetApiUrl() + '?type=getGoogleServicesJson', '_blank');
+            };
+
+            // Load status on page open
+            loadFirebaseStatus();
+            // ── End Firebase Config Logic ────────────────────────────────────
+
+            // Global reset function called after sendNotification()
+            window.resetPushLivePreview = function () {
+                $('#titlePush').val('');
+                $('#message').val('');
+                $('#imageUpload').val('');
+                $('#previewPushTitle').text('⚡ Weekend Special: Flat 20% OFF!');
+                $('#previewPushMessage').text('Order fresh farm fruits & vegetables delivered at lightning fast speed to your doorstep.');
+                $('#previewPushImage').attr('src', '');
+                $('#previewPushImageWrap').hide();
+                $('#dropzoneContent').show();
+                $('#dropzonePreview').hide();
+            };
+        });
+    </script>
+</body>
+
+</html>

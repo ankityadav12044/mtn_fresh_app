@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Statistics</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 600px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .tabs button {
+            background: none;
+            border: 1px solid #007bff;
+            color: #007bff;
+            border-radius: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tabs button.active {
+            background: #007bff;
+            color: #fff;
+        }
+
+        .tabs button:not(:last-child) {
+            margin-right: 5px;
+        }
+
+        canvas {
+            width: 100%;
+            height: 300px;
+            max-height: 300px;
+        }
+
+        .donut-container {
+            width: 80%;
+            max-width: 400px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .donut-header {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .donut-legend {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 14px;
+        }
+
+        .legend-color {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Order Statistics</h2>
+            <div class="tabs">
+                <button class="active" id="thisYear">This Year</button>
+                <button id="thisMonth">This Month</button>
+                <button id="thisWeek">This Week</button>
+            </div>
+        </div>
+        <canvas id="orderChart"></canvas>
+    </div>
+
+    <div class="donut-container">
+        <div class="donut-header">Order Status Statistics</div>
+        <canvas id="donutChart"></canvas>
+        <div class="donut-legend">
+            <div class="legend-item"><div class="legend-color" style="background-color: #6366F1;"></div> Pending (24)</div>
+            <div class="legend-item"><div class="legend-color" style="background-color: #10B981;"></div> Delivered (40)</div>
+            <div class="legend-item"><div class="legend-color" style="background-color: #3B82F6;"></div> Ongoing (21)</div>
+            <div class="legend-item"><div class="legend-color" style="background-color: #EF4444;"></div> Canceled (9)</div>
+            <div class="legend-item"><div class="legend-color" style="background-color: #8B5CF6;"></div> Returned (1)</div>
+            <div class="legend-item"><div class="legend-color" style="background-color: #F43F5E;"></div> Failed (2)</div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('orderChart').getContext('2d');
+        const orderChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                datasets: [{
+                    label: 'Orders',
+                    data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                    borderColor: '#007bff',
+                    borderWidth: 2,
+                    fill: false,
+                    pointRadius: 3,
+                    pointBackgroundColor: '#007bff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 4,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        const buttons = document.querySelectorAll('.tabs button');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                buttons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                if (button.id === 'thisYear') {
+                    orderChart.data.labels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+                    orderChart.data.datasets[0].data = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+                } else if (button.id === 'thisMonth') {
+                    orderChart.data.labels = Array.from({ length: 31 }, (_, i) => (i + 1).toString());
+                    orderChart.data.datasets[0].data = [1, 2, 1, 3, 0, 1, 2, 0, 1, 1, 2, 3, 1, 2, 1, 3, 0, 1, 2, 0, 1, 1, 2, 3, 1, 2, 1, 3, 0, 1, 2];
+                } else if (button.id === 'thisWeek') {
+                    orderChart.data.labels = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+                    orderChart.data.datasets[0].data = [0, 1, 2, 1, 1, 2, 0];
+                }
+
+                orderChart.update();
+            });
+        });
+
+        const donutCtx = document.getElementById('donutChart').getContext('2d');
+        const donutChart = new Chart(donutCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Pending', 'Ongoing', 'Delivered', 'Canceled', 'Returned', 'Failed'],
+                datasets: [{
+                    data: [24, 21, 40, 9, 1, 2],
+                    backgroundColor: [
+                        '#6366F1', '#3B82F6', '#10B981', '#EF4444', '#8B5CF6', '#F43F5E'
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                cutout: '70%'
+            }
+        });
+    </script>
+</body>
+</html>

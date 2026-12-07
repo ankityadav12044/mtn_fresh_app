@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Report - Dashboard</title>
+    <!-- DataTables CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link rel="stylesheet" href="../assets/css/sales_report.css?v=2.1" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox active">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+      <div class="main-container k_main_container">
+        <!-- Page Header -->
+        <div class="sales-page-header">
+          <div class="sales-page-title-wrap">
+            <div class="sales-page-icon">
+              <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            <div>
+              <h2 class="sales-page-title">Sales Report</h2>
+              <p class="sales-page-subtitle">
+                Track revenue, orders, item volume, and sales trends
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Summary Cards -->
+        <div class="sales-summary-grid">
+          <div class="sales-kpi-card">
+            <div class="sales-kpi-icon orders">
+              <i class="bi bi-receipt-cutoff"></i>
+            </div>
+            <div class="sales-kpi-info">
+              <span class="sales-kpi-label">Total Orders</span>
+              <h2 class="sales-kpi-value total_orders">0</h2>
+              <span class="sales-kpi-badge">Unique Orders</span>
+            </div>
+          </div>
+
+          <div class="sales-kpi-card">
+            <div class="sales-kpi-icon items">
+              <i class="bi bi-box-seam-fill"></i>
+            </div>
+            <div class="sales-kpi-info">
+              <span class="sales-kpi-label">Total Items Sold</span>
+              <h2 class="sales-kpi-value total_item_qty">0</h2>
+              <span class="sales-kpi-badge">Units Dispatched</span>
+            </div>
+          </div>
+
+          <div class="sales-kpi-card">
+            <div class="sales-kpi-icon revenue">
+              <i class="bi bi-wallet2"></i>
+            </div>
+            <div class="sales-kpi-info">
+              <span class="sales-kpi-label">Total Sales Revenue</span>
+              <h2 class="sales-kpi-value total_amount">₹ 0.00</h2>
+              <span class="sales-kpi-badge">Gross Amount</span>
+            </div>
+          </div>
+
+          <div class="sales-kpi-card" id="aovCard">
+            <div class="sales-kpi-icon aov">
+              <i class="bi bi-graph-up-arrow"></i>
+            </div>
+            <div class="sales-kpi-info">
+              <span class="sales-kpi-label">Avg. Order Value (AOV)</span>
+              <h2 class="sales-kpi-value avg_order_value">₹ 0.00</h2>
+              <span class="sales-kpi-badge">Average / Order</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sales Filter Toolbar -->
+        <div class="sales-filter-card">
+          <div class="sales-filter-row-top">
+            <div class="sales-date-pickers">
+              <div class="sales-date-field">
+                <label for="startDate"
+                  ><i class="bi bi-calendar-event"></i> From Date</label
+                >
+                <input type="date" id="startDate" />
+              </div>
+              <div class="sales-date-field">
+                <label for="endDate"
+                  ><i class="bi bi-calendar-check"></i> To Date</label
+                >
+                <input type="date" id="endDate" />
+              </div>
+              <div class="sales-date-actions">
+                <button
+                  type="button"
+                  class="sales-btn-filter-apply"
+                  onclick="renderSalesReport()"
+                >
+                  <i class="bi bi-funnel-fill"></i> Apply Filter
+                </button>
+                <button
+                  type="button"
+                  class="sales-btn-filter-reset"
+                  onclick="clearSalesReport()"
+                >
+                  <i class="bi bi-arrow-counterclockwise"></i> Reset
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sales-filter-row-bottom">
+            <div class="sales-preset-pills">
+              <span class="sales-preset-label"
+                ><i class="bi bi-lightning-charge-fill"></i> Quick:</span
+              >
+              <button
+                type="button"
+                class="filter_btn active"
+                data-range="all"
+                onclick="renderSalesReport('all')"
+              >
+                All Time
+              </button>
+              <button
+                type="button"
+                class="filter_btn"
+                data-range="today"
+                onclick="renderSalesReport('today')"
+              >
+                Today
+              </button>
+              <button
+                type="button"
+                class="filter_btn"
+                data-range="yesterday"
+                onclick="renderSalesReport('yesterday')"
+              >
+                Yesterday
+              </button>
+              <button
+                type="button"
+                class="filter_btn"
+                data-range="this_week"
+                onclick="renderSalesReport('this_week')"
+              >
+                This Week
+              </button>
+              <button
+                type="button"
+                class="filter_btn"
+                data-range="this_month"
+                onclick="renderSalesReport('this_month')"
+              >
+                This Month
+              </button>
+              <button
+                type="button"
+                class="filter_btn"
+                data-range="last_30_days"
+                onclick="renderSalesReport('last_30_days')"
+              >
+                Last 30 Days
+              </button>
+            </div>
+
+            <div class="sales-status-filter-wrap">
+              <label for="orderStatusFilter"
+                ><i class="bi bi-check2-circle"></i> Status:</label
+              >
+              <select id="orderStatusFilter" class="sales-status-select">
+                <option value="">All Order Statuses</option>
+                <option value="pending">Pending</option>
+                <option value="processing">Processing</option>
+                <option value="shipped">Shipped</option>
+                <option value="delivered">Delivered</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table Card -->
+        <div class="result sales-table-card">
+          <div class="sales-table-header">
+            <div class="sales-table-title-wrap">
+              <h3 class="sales-table-title">
+                <i class="bi bi-table"></i> Sales Transaction Records
+              </h3>
+              <span class="sales-count-badge" id="salesRecordCount"
+                >0 Records</span
+              >
+            </div>
+          </div>
+
+          <table
+            id="salesTable"
+            class="display nowrap sales-modern-table"
+            style="width: 100%"
+          >
+            <thead>
+              <tr>
+                <th>SL</th>
+                <th>Product Info</th>
+                <th>Variant</th>
+                <th>Qty Sold</th>
+                <th>Date</th>
+                <th>Total Amount</th>
+              </tr>
+            </thead>
+            <tbody class="sales_report_data"></tbody>
+            <tfoot>
+              <tr class="sales-table-footer-row">
+                <th colspan="2" style="text-align: right">Total Summary:</th>
+                <th id="footerTotalOrders">0 Orders</th>
+                <th id="footerTotalQty">0 Qty</th>
+                <th>-</th>
+                <th id="footerTotalAmount">₹ 0.00</th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <!-- DataTables + Buttons + PDF/Excel/Print -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.print.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/salesreport.js?v=2.1"></script>
+    <script>
+      loadSalesReport();
+    </script>
+  </body>
+</html>

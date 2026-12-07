@@ -1,0 +1,2859 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Basket - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link rel="stylesheet" href="../assets/css/edit-modal.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+    <style>
+      .basket-preview-img {
+        width: 140px;
+        height: 79px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1.5px dashed #cbd5e1;
+        background: #f8fafc;
+        transition: all 0.2s ease;
+      }
+      .basket-preview-img.has-image {
+        border: 2px solid #059669;
+        box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+      }
+      .table img {
+        width: 64px;
+        height: 36px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      .badge-occasion {
+        display: inline-block;
+        padding: 4px 10px;
+        background: #ecfdf5;
+        color: #065f46;
+        border: 1px solid #a7f3d0;
+        border-radius: 12px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      /* Product Picker Styles */
+      .basket-item-picker-card {
+        background: #f8fafc;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 10px;
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+      }
+      .picker-search-bar {
+        position: relative;
+        width: 100%;
+      }
+      .picker-search-icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #059669;
+        font-size: 14px;
+        pointer-events: none;
+      }
+      .picker-search-input {
+        width: 100% !important;
+        padding: 9px 36px 9px 34px !important;
+        border: 1.5px solid #059669 !important;
+        border-radius: 7px !important;
+        font-size: 13px !important;
+        background: #ffffff !important;
+        outline: none;
+        transition: all 0.2s ease;
+        box-sizing: border-box !important;
+      }
+      .picker-search-input:focus {
+        border-color: #047857 !important;
+        box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15) !important;
+      }
+      .picker-clear-btn {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: #e2e8f0;
+        border: none;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        line-height: 18px;
+        font-size: 14px;
+        color: #475569;
+        cursor: pointer;
+        padding: 0;
+        text-align: center;
+      }
+      .picker-dropdown-results {
+        position: absolute;
+        top: calc(100% + 4px);
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        box-shadow:
+          0 10px 25px -5px rgba(0, 0, 0, 0.15),
+          0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        max-height: 240px;
+        overflow-y: auto;
+        z-index: 1050;
+        padding: 4px;
+      }
+      .picker-dropdown-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 7px 10px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.15s ease;
+        border-bottom: 1px solid #f1f5f9;
+      }
+      .picker-dropdown-item:last-child {
+        border-bottom: none;
+      }
+      .picker-dropdown-item:hover {
+        background: #ecfdf5;
+      }
+      .picker-item-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+        flex: 1;
+      }
+      .picker-item-thumb {
+        width: 34px;
+        height: 34px;
+        border-radius: 6px;
+        object-fit: cover;
+        background: #f1f5f9;
+        border: 1px solid #e2e8f0;
+        flex-shrink: 0;
+      }
+      .picker-item-info {
+        min-width: 0;
+      }
+      .picker-item-title {
+        font-size: 13px;
+        font-weight: 600;
+        color: #1e293b;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .picker-item-sub {
+        font-size: 11px;
+        color: #64748b;
+      }
+      .picker-item-add-btn {
+        background: #065f46;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        padding: 4px 10px;
+        font-size: 11.5px;
+        font-weight: 700;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+      .picker-item-add-btn:hover {
+        background: #047857;
+      }
+      .selected-items-wrapper {
+        margin-top: 10px;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 7px;
+        padding: 8px;
+        max-height: 190px;
+        overflow-y: auto;
+      }
+      .selected-items-list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .selected-item-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        padding: 6px 10px;
+        gap: 10px;
+      }
+      .selected-item-name {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: #1e293b;
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .selected-item-qty-input {
+        width: 85px !important;
+        padding: 4px 8px !important;
+        font-size: 12px !important;
+        border: 1px solid #cbd5e1 !important;
+        border-radius: 4px !important;
+        text-align: center;
+        background: #ffffff !important;
+        font-weight: 600;
+        color: #065f46;
+        box-sizing: border-box !important;
+      }
+      .selected-item-qty-input:focus {
+        border-color: #059669 !important;
+        outline: none;
+      }
+      .selected-item-remove-btn {
+        background: none;
+        border: none;
+        color: #ef4444;
+        font-size: 16px;
+        cursor: pointer;
+        padding: 2px 6px;
+        border-radius: 4px;
+        transition: background 0.15s;
+        line-height: 1;
+      }
+      .selected-item-remove-btn:hover {
+        background: #fee2e2;
+      }
+      .empty-items-notice {
+        text-align: center;
+        padding: 16px 10px;
+        font-size: 12px;
+        color: #64748b;
+      }
+
+      /* ================= Edit Basket Modal (Exact match to Product Edit Modal) ================= */
+      #editBasketModal.model {
+        width: 60%;
+        max-width: 850px;
+        max-height: 85vh;
+        height: auto;
+        top: 50%;
+        left: 50%;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.25);
+        padding: 24px;
+        position: fixed;
+        z-index: -1000;
+        overflow-y: auto;
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.95);
+        transition: all 0.3s ease-in-out;
+        box-sizing: border-box;
+        display: block;
+      }
+
+      #editBasketModal.model.active {
+        z-index: 1000;
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      .wrapper-overlay {
+        transition: all 0.3s ease-in-out;
+      }
+
+      .wrapper-overlay.active {
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: #000;
+        opacity: 0.5;
+        overflow: hidden;
+        z-index: 999;
+      }
+
+      #editBasketModal .model-result {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      #editBasketModal .edit-field {
+        width: 100%;
+        margin-bottom: 12px;
+      }
+
+      #editBasketModal .edit-field .flex {
+        display: flex;
+        width: 100%;
+      }
+
+      #editBasketModal .edit-field .space-between {
+        justify-content: space-between;
+      }
+
+      #editBasketModal .edit-field .gap-20 {
+        gap: 20px;
+      }
+
+      #editBasketModal .edit-field .form-group {
+        width: 50%;
+        margin-bottom: 0;
+      }
+
+      #editBasketModal .edit-field label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: #334155;
+        margin-bottom: 5px;
+      }
+
+      #editBasketModal .edit-field label span {
+        font-size: 11px;
+        color: #64748b;
+        font-weight: 400;
+      }
+
+      #editBasketModal .edit-field input[type="text"],
+      #editBasketModal .edit-field input[type="number"],
+      #editBasketModal .edit-field input[type="file"],
+      #editBasketModal .edit-field select,
+      #editBasketModal .edit-field textarea {
+        width: 100%;
+        padding: 9px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 13px;
+        color: #0f172a;
+        background: #ffffff;
+        outline: none;
+        box-sizing: border-box;
+        font-family: inherit;
+      }
+
+      #editBasketModal .edit-field input:focus,
+      #editBasketModal .edit-field select:focus,
+      #editBasketModal .edit-field textarea:focus {
+        border-color: #059669;
+        box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+      }
+
+      #editBasketModal .edit-btn-section {
+        width: 100%;
+        display: flex;
+      }
+
+      #editBasketModal .edit-btn-section button {
+        padding: 10px 24px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        background: #065f46;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        transition: background 0.2s;
+      }
+
+      /* Ensure Selling Price and MRP number inputs match text and select inputs perfectly */
+      .form-group input[type="text"],
+      .form-group input[type="number"],
+      .form-group select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-family: inherit;
+      }
+
+      /* Table Pagination & Entries Select */
+      .table-pagination-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 18px;
+        padding: 10px 4px 4px 4px;
+        flex-wrap: wrap;
+        gap: 12px;
+        border-top: 1px solid #f1f5f9;
+      }
+      .pagination-info {
+        font-size: 13px;
+        color: #64748b;
+        font-weight: 500;
+      }
+      .pagination-info strong {
+        color: #1e293b;
+      }
+      .pagination {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+      }
+      .page-btn {
+        padding: 6px 12px;
+        border: 1px solid #d1d5db;
+        background-color: #ffffff;
+        color: #374151;
+        cursor: pointer;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+        min-width: 34px;
+        height: 34px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .page-btn:hover:not(:disabled):not(.active) {
+        background-color: #f1f5f9;
+        border-color: #94a3b8;
+        color: #0f172a;
+      }
+      .page-btn.active {
+        background-color: var(--main-clr, #005555) !important;
+        color: #fff !important;
+        border-color: var(--main-clr, #005555) !important;
+      }
+      .page-btn:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        background: #f8fafc;
+        border-color: #e2e8f0;
+      }
+      .ellipsis {
+        padding: 5px 8px;
+        color: #64748b;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="logo" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox active">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+      <div class="main-container k_main_container">
+        <h3>My Basket (Gift Baskets & Hampers)</h3>
+
+        <div class="form-container">
+          <form id="basket-form" class="form">
+            <div
+              class="flex space-between items-start flex-wrap"
+              style="align-items: center; margin-bottom: 10px"
+            >
+              <h3 style="margin: 0">Add Gift Basket</h3>
+              <div
+                class="image-preview flex gap-10"
+                style="align-items: center"
+              >
+                <div style="text-align: right">
+                  <span
+                    style="
+                      display: block;
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                    "
+                    >Basket Photo</span
+                  >
+                  <span
+                    style="display: block; font-size: 10.5px; color: #94a3b8"
+                    >16:9 Ratio</span
+                  >
+                </div>
+                <img
+                  id="preview-img"
+                  class="basket-preview-img"
+                  src="data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22320%22%20height%3D%22180%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20180%22%3E%3Crect%20fill%3D%22%23F8FAFC%22%20stroke%3D%22%23CBD5E1%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%224%203%22%20width%3D%22316%22%20height%3D%22176%22%20x%3D%222%22%20y%3D%222%22%20rx%3D%228%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2394A3B8%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20transform%3D%22translate(142%2C%2046)%22%3E%3Crect%20x%3D%220%22%20y%3D%2210%22%20width%3D%2236%22%20height%3D%2226%22%20rx%3D%224%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2220%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M4%2032l9-8%206%205%208-7%205%204%22%2F%3E%3Cpath%20d%3D%22M10%2010V6a4%204%200%200%201%204-4h8a4%204%200%200%201%204%204v4%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22160%22%20y%3D%22115%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%23475569%22%20text-anchor%3D%22middle%22%3E16%3A9%20Photo%20Preview%3C%2Ftext%3E%3Ctext%20x%3D%22160%22%20y%3D%22136%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22500%22%20fill%3D%22%2394A3B8%22%20text-anchor%3D%22middle%22%3ENo%20Image%20Selected%3C%2Ftext%3E%3C%2Fsvg%3E"
+                  alt="Basket Photo Preview"
+                />
+              </div>
+            </div>
+
+            <div class="flex space-between k_category_header gap-20 flex-wrap">
+              <div class="form-group" style="flex: 1; min-width: 220px">
+                <label for="basket_name">Basket / Hamper Name</label>
+                <input
+                  type="text"
+                  id="basket_name"
+                  placeholder="e.g. Daily Kitchen Essentials Veggie Basket"
+                  required
+                />
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 180px">
+                <label for="basket_occasion">Occasion / Category</label>
+                <select id="basket_occasion" required>
+                  <option value="All">All (All Categories / Products)</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 130px">
+                <label for="basket_selling_price">Selling Price (₹)</label>
+                <input
+                  type="number"
+                  id="basket_selling_price"
+                  placeholder="e.g. 199"
+                  required
+                />
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 130px">
+                <label for="basket_mrp">MRP / Cut Price (₹)</label>
+                <input
+                  type="number"
+                  id="basket_mrp"
+                  placeholder="e.g. 260"
+                  title="Must be greater than Selling Price to show discount to customers"
+                  required
+                />
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 180px">
+                <label for="basket_weight">Weight / Package Size</label>
+                <input
+                  type="text"
+                  id="basket_weight"
+                  placeholder="e.g. 3.5 kg Box"
+                  required
+                />
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 220px">
+                <label for="basket-image"
+                  >Basket Photo
+                  <span
+                    style="font-size: 11px; color: #047857; font-weight: 600"
+                    >(Ratio 16:9, 20–50 KB)</span
+                  ></label
+                >
+                <input type="file" id="basket-image" accept="image/*" />
+                <div
+                  id="add-basket-crop-badge"
+                  style="
+                    font-size: 11.5px;
+                    color: #047857;
+                    font-weight: 700;
+                    margin-top: 5px;
+                    display: none;
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div
+              class="flex space-between k_category_header gap-20 flex-wrap"
+              style="margin-top: 15px"
+            >
+              <div class="form-group" style="flex: 2; min-width: 360px">
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 6px;
+                  "
+                >
+                  <label
+                    style="font-weight: 700; color: #1e293b; margin-bottom: 0"
+                  >
+                    📦 Included Products / Items
+                    <span
+                      id="add_basket_item_count"
+                      style="
+                        background: #065f46;
+                        color: #fff;
+                        font-size: 11px;
+                        padding: 2px 8px;
+                        border-radius: 12px;
+                        margin-left: 6px;
+                        font-weight: 700;
+                      "
+                      >0 items</span
+                    >
+                  </label>
+                  <button
+                    type="button"
+                    id="add_mode_toggle_btn"
+                    onclick="toggleInputMode('add')"
+                    style="
+                      background: none;
+                      border: none;
+                      color: #0284c7;
+                      font-size: 11.5px;
+                      font-weight: 600;
+                      cursor: pointer;
+                      text-decoration: underline;
+                    "
+                  >
+                    Switch to Text / Paste Mode
+                  </button>
+                </div>
+
+                <!-- Live Search & Select Container -->
+                <div
+                  id="add_search_picker_container"
+                  class="basket-item-picker-card"
+                >
+                  <div class="picker-search-bar">
+                    <i class="bi bi-search picker-search-icon"></i>
+                    <input
+                      type="text"
+                      id="add_item_search_input"
+                      placeholder="🔍 Type product name (e.g. Potato, Apple, Onion)..."
+                      autocomplete="off"
+                      class="picker-search-input"
+                    />
+                    <button
+                      type="button"
+                      id="add_clear_search_btn"
+                      style="display: none"
+                      class="picker-clear-btn"
+                      onclick="clearSearchInput('add')"
+                    >
+                      &times;
+                    </button>
+
+                    <!-- Dropdown Results -->
+                    <div
+                      id="add_item_search_dropdown"
+                      class="picker-dropdown-results"
+                      style="display: none"
+                    ></div>
+                  </div>
+
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      align-items: center;
+                      margin-top: 8px;
+                    "
+                  >
+                    <span style="font-size: 11px; color: #64748b"
+                      >Click product in search results to add</span
+                    >
+                    <button
+                      type="button"
+                      onclick="promptAddCustomItem('add')"
+                      style="
+                        font-size: 11.5px;
+                        background: #ffffff;
+                        border: 1px dashed #94a3b8;
+                        color: #334155;
+                        padding: 4px 10px;
+                        border-radius: 6px;
+                        cursor: pointer;
+                        font-weight: 600;
+                      "
+                    >
+                      <i class="bi bi-plus-circle"></i> + Add Custom Item
+                    </button>
+                  </div>
+
+                  <div
+                    id="add_auto_calc_summary"
+                    style="display: none; margin-top: 8px"
+                  ></div>
+
+                  <!-- Selected Products List -->
+                  <div
+                    id="add_selected_items_container"
+                    class="selected-items-wrapper"
+                  >
+                    <div class="empty-items-notice" id="add_empty_notice">
+                      <i
+                        class="bi bi-bag-plus"
+                        style="
+                          font-size: 20px;
+                          color: #94a3b8;
+                          display: block;
+                          margin-bottom: 4px;
+                        "
+                      ></i>
+                      Search and click products above to add them to this
+                      basket.
+                    </div>
+                    <div
+                      id="add_selected_items_list"
+                      class="selected-items-list"
+                      style="display: none"
+                    ></div>
+                  </div>
+                </div>
+
+                <!-- Text Mode Container (Hidden by default) -->
+                <div id="add_text_mode_container" style="display: none">
+                  <textarea
+                    id="basket_items"
+                    rows="4"
+                    placeholder="One item per line (e.g. Farm Fresh Potatoes - 1 kg)&#10;Ripe Hybrid Tomatoes - 500 g"
+                    style="
+                      width: 100%;
+                      padding: 8px 12px;
+                      border: 1px solid #ddd;
+                      border-radius: 6px;
+                      font-family: inherit;
+                      font-size: 13px;
+                    "
+                  ></textarea>
+                  <span style="font-size: 11px; color: #64748b"
+                    >Format: Product Name - Quantity</span
+                  >
+                </div>
+              </div>
+
+              <div class="form-group" style="flex: 1; min-width: 260px">
+                <label for="basket_desc">Description / Highlights</label>
+                <textarea
+                  id="basket_desc"
+                  rows="4"
+                  placeholder="e.g. Fresh farm harvested daily veggies for everyday cooking. 100% Quality checked."
+                  style="
+                    width: 100%;
+                    padding: 8px 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 6px;
+                    font-family: inherit;
+                    font-size: 13px;
+                  "
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- Admin Option: Allow User Customization -->
+            <div
+              style="
+                margin-top: 12px;
+                padding: 12px 14px;
+                background: #f0fdf4;
+                border: 1.5px solid #86efac;
+                border-radius: 8px;
+              "
+            >
+              <label
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  cursor: pointer;
+                  font-weight: 700;
+                  color: #166534;
+                  font-size: 13.5px;
+                "
+              >
+                <input
+                  type="checkbox"
+                  id="basket_allow_customization"
+                  style="
+                    width: 19px;
+                    height: 19px;
+                    accent-color: #059669;
+                    cursor: pointer;
+                  "
+                />
+                <span
+                  >Allow User Customization (Users can edit/adjust item
+                  quantities or swap items in this basket)</span
+                >
+              </label>
+              <p
+                style="
+                  font-size: 11.5px;
+                  color: #15803d;
+                  margin-top: 4px;
+                  margin-left: 29px;
+                  line-height: 16px;
+                "
+              >
+                <strong>Checked:</strong> Users can customize item quantities or
+                swap items on the app & website.
+                <strong>Unchecked:</strong> Basket remains 100% fixed and cannot
+                be edited.
+              </p>
+            </div>
+
+            <div class="buttons flex flex-end gap-20" style="margin-top: 15px">
+              <button type="button" id="reset-button">Reset</button>
+              <button type="submit" id="submit-button">Submit</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="result k_result">
+          <div
+            class="result-header flex space-between k_result_header"
+            style="
+              align-items: center;
+              margin-bottom: 15px;
+              flex-wrap: wrap;
+              gap: 15px;
+            "
+          >
+            <h3 style="margin: 0">
+              Curated Basket List <span id="totalData">0</span>
+            </h3>
+
+            <div class="flex gap-10 items-center flex-wrap">
+              <select
+                id="basket_pagesize"
+                style="
+                  height: 38px;
+                  padding: 0 10px;
+                  border: 1px solid #ccc;
+                  border-radius: 4px;
+                  font-size: 13.5px;
+                  font-weight: 700;
+                  color: #334155;
+                  background: #ffffff;
+                  cursor: pointer;
+                  outline: none;
+                  min-width: 65px;
+                "
+                title="Items per page"
+              >
+                <option value="10" selected>10</option>
+                <option value="25">25</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+
+              <div class="search-container" style="margin-bottom: 0">
+                <input
+                  type="text"
+                  id="search-input"
+                  placeholder="Search Basket by Name..."
+                />
+                <button id="search-button">Search</button>
+              </div>
+            </div>
+          </div>
+
+          <table class="table k_table" id="result">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Basket Name</th>
+                <th>Occasion</th>
+                <th>Selling Price</th>
+                <th>MRP</th>
+                <th>Weight</th>
+                <th>Items Included</th>
+                <th>User Can Edit?</th>
+                <th>Active Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="basket-tbody">
+              <!-- Filled by JS -->
+            </tbody>
+          </table>
+          <div id="basket-pagination-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edit Basket Modal (Same Horizontal Layout as Product Edit Modal) -->
+    <div class="model" id="editBasketModal">
+      <div class="model-result">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 10px;
+          "
+        >
+          <h2
+            style="margin: 0; font-size: 20px; font-weight: 700; color: #1e293b"
+          >
+            Edit Basket
+          </h2>
+          <button
+            type="button"
+            onclick="closeBasketModal()"
+            style="
+              background: #f1f5f9;
+              border: none;
+              width: 34px;
+              height: 34px;
+              border-radius: 50%;
+              cursor: pointer;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 16px;
+              color: #475569;
+              font-weight: 700;
+            "
+          >
+            ✕
+          </button>
+        </div>
+
+        <input type="hidden" id="edit_basket_id" />
+
+        <!-- Row 1: Basket Name & Occasion -->
+        <div class="edit-field">
+          <div class="flex space-between gap-20">
+            <div class="form-group">
+              <label for="edit_basket_name">Basket Name</label>
+              <input
+                type="text"
+                id="edit_basket_name"
+                placeholder="Basket Name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="edit_basket_occasion">Occasion / Category</label>
+              <select id="edit_basket_occasion">
+                <option value="All">All (All Categories / Products)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Weight / Quantity & Selling Price -->
+        <div class="edit-field">
+          <div class="flex space-between gap-20">
+            <div class="form-group">
+              <label for="edit_basket_weight">Weight / Quantity</label>
+              <input
+                type="text"
+                id="edit_basket_weight"
+                placeholder="e.g. 3.5 kg Box"
+              />
+            </div>
+            <div class="form-group">
+              <label for="edit_basket_price">Selling Price (₹)</label>
+              <input
+                type="number"
+                id="edit_basket_price"
+                placeholder="Selling Price"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: MRP & Image Upload with Preview -->
+        <div class="edit-field">
+          <div class="flex space-between gap-20">
+            <div class="form-group">
+              <label for="edit_basket_mrp">MRP (₹)</label>
+              <input type="number" id="edit_basket_mrp" placeholder="MRP" />
+            </div>
+            <div class="form-group">
+              <label for="edit_basket_image"
+                >Update Photo <span>(Ratio 16:9, 20–50 KB)</span></label
+              >
+              <div style="display: flex; gap: 12px; align-items: center">
+                <input
+                  type="file"
+                  id="edit_basket_image"
+                  accept="image/*"
+                  style="flex: 1"
+                />
+                <img
+                  id="edit_image_preview"
+                  src=""
+                  alt="Preview"
+                  style="
+                    width: 72px;
+                    height: 42px;
+                    object-fit: cover;
+                    border-radius: 6px;
+                    border: 1px solid #cbd5e1;
+                    flex-shrink: 0;
+                  "
+                />
+              </div>
+              <div
+                id="edit-basket-crop-badge"
+                style="
+                  font-size: 11.5px;
+                  color: #047857;
+                  font-weight: 700;
+                  margin-top: 5px;
+                  display: none;
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 4: Included Products / Items (Full width) -->
+        <div class="edit-field">
+          <div class="form-group" style="width: 100%">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 6px;
+              "
+            >
+              <label style="font-weight: 700; color: #1e293b; margin-bottom: 0">
+                📦 Included Products / Items
+                <span
+                  id="edit_basket_item_count"
+                  style="
+                    background: #065f46;
+                    color: #fff;
+                    font-size: 11px;
+                    padding: 2px 8px;
+                    border-radius: 12px;
+                    margin-left: 6px;
+                    font-weight: 700;
+                  "
+                  >0 items</span
+                >
+              </label>
+              <button
+                type="button"
+                id="edit_mode_toggle_btn"
+                onclick="toggleInputMode('edit')"
+                style="
+                  background: none;
+                  border: none;
+                  color: #0284c7;
+                  font-size: 11.5px;
+                  font-weight: 600;
+                  cursor: pointer;
+                  text-decoration: underline;
+                "
+              >
+                Switch to Text / Paste Mode
+              </button>
+            </div>
+
+            <!-- Live Search & Select Container for Edit -->
+            <div
+              id="edit_search_picker_container"
+              class="basket-item-picker-card"
+            >
+              <div class="picker-search-bar">
+                <i class="bi bi-search picker-search-icon"></i>
+                <input
+                  type="text"
+                  id="edit_item_search_input"
+                  placeholder="🔍 Type product name (e.g. Potato, Apple, Onion)..."
+                  autocomplete="off"
+                  class="picker-search-input"
+                />
+                <button
+                  type="button"
+                  id="edit_clear_search_btn"
+                  style="display: none"
+                  class="picker-clear-btn"
+                  onclick="clearSearchInput('edit')"
+                >
+                  &times;
+                </button>
+
+                <!-- Dropdown Results -->
+                <div
+                  id="edit_item_search_dropdown"
+                  class="picker-dropdown-results"
+                  style="display: none"
+                ></div>
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  margin-top: 8px;
+                "
+              >
+                <span style="font-size: 11px; color: #64748b"
+                  >Click product in search results to add</span
+                >
+                <button
+                  type="button"
+                  onclick="promptAddCustomItem('edit')"
+                  style="
+                    font-size: 11.5px;
+                    background: #ffffff;
+                    border: 1px dashed #94a3b8;
+                    color: #334155;
+                    padding: 4px 10px;
+                    border-radius: 6px;
+                    cursor: pointer;
+                    font-weight: 600;
+                  "
+                >
+                  <i class="bi bi-plus-circle"></i> + Add Custom Item
+                </button>
+              </div>
+
+              <div
+                id="edit_auto_calc_summary"
+                style="display: none; margin-top: 8px"
+              ></div>
+
+              <!-- Selected Products List for Edit -->
+              <div
+                id="edit_selected_items_container"
+                class="selected-items-wrapper"
+              >
+                <div class="empty-items-notice" id="edit_empty_notice">
+                  <i
+                    class="bi bi-bag-plus"
+                    style="
+                      font-size: 20px;
+                      color: #94a3b8;
+                      display: block;
+                      margin-bottom: 4px;
+                    "
+                  ></i>
+                  No items in this basket. Search above to add products.
+                </div>
+                <div
+                  id="edit_selected_items_list"
+                  class="selected-items-list"
+                  style="display: none"
+                ></div>
+              </div>
+            </div>
+
+            <!-- Text Mode Container for Edit (Hidden by default) -->
+            <div id="edit_text_mode_container" style="display: none">
+              <textarea
+                id="edit_basket_items"
+                rows="4"
+                style="
+                  margin-bottom: 4px;
+                  padding: 8px;
+                  width: 100%;
+                  border: 1px solid #ddd;
+                  border-radius: 5px;
+                  font-family: inherit;
+                  font-size: 13px;
+                "
+              ></textarea>
+              <span style="font-size: 11px; color: #64748b"
+                >Format: Product Name - Quantity</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 5: Description (Full width) -->
+        <div class="edit-field">
+          <div class="form-group" style="width: 100%">
+            <label for="edit_basket_desc">Description</label>
+            <textarea
+              id="edit_basket_desc"
+              rows="2"
+              placeholder="Description of the basket..."
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Row 6: Allow User Customization Checkbox (Full width) -->
+        <div class="edit-field">
+          <div
+            style="
+              width: 100%;
+              padding: 10px 14px;
+              background: #f0fdf4;
+              border: 1px solid #86efac;
+              border-radius: 8px;
+              box-sizing: border-box;
+            "
+          >
+            <label
+              style="
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                cursor: pointer;
+                font-weight: 700;
+                color: #166534;
+                font-size: 13px;
+                margin: 0;
+              "
+            >
+              <input
+                type="checkbox"
+                id="edit_basket_allow_customization"
+                style="
+                  width: 18px;
+                  height: 18px;
+                  accent-color: #059669;
+                  cursor: pointer;
+                "
+              />
+              <span
+                >Allow User Customization (Users can edit/adjust item quantities
+                or swap items in this basket)</span
+              >
+            </label>
+            <p
+              style="
+                font-size: 11px;
+                color: #15803d;
+                margin-top: 4px;
+                margin-left: 28px;
+                line-height: 15px;
+                margin-bottom: 0;
+              "
+            >
+              <strong>Checked:</strong> Users can customize item quantities or
+              swap items on the app & website.
+              <strong>Unchecked:</strong> Basket remains 100% fixed and cannot
+              be edited.
+            </p>
+          </div>
+        </div>
+
+        <!-- Row 7: Action Button Section (Same as Product Edit) -->
+        <div
+          class="edit-btn-section flex"
+          style="justify-content: flex-end; margin-top: 15px; margin-bottom: 0"
+        >
+          <button
+            type="button"
+            onclick="saveBasketChanges()"
+            style="
+              padding: 10px 24px;
+              border: none;
+              border-radius: 6px;
+              cursor: pointer;
+              background: #065f46;
+              color: #fff;
+              font-size: 14px;
+              font-weight: 700;
+            "
+          >
+            Update Basket
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=1.1"></script>
+    <script src="../assets/js/script.js"></script>
+    <script>
+      const BASKET_PLACEHOLDER_IMAGE =
+        "data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22320%22%20height%3D%22180%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20180%22%3E%3Crect%20fill%3D%22%23F8FAFC%22%20stroke%3D%22%23CBD5E1%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%224%203%22%20width%3D%22316%22%20height%3D%22176%22%20x%3D%222%22%20y%3D%222%22%20rx%3D%228%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2394A3B8%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20transform%3D%22translate(142%2C%2046)%22%3E%3Crect%20x%3D%220%22%20y%3D%2210%22%20width%3D%2236%22%20height%3D%2226%22%20rx%3D%224%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2220%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M4%2032l9-8%206%205%208-7%205%204%22%2F%3E%3Cpath%20d%3D%22M10%2010V6a4%204%200%200%201%204-4h8a4%204%200%200%201%204%204v4%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22160%22%20y%3D%22115%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%23475569%22%20text-anchor%3D%22middle%22%3E16%3A9%20Photo%20Preview%3C%2Ftext%3E%3Ctext%20x%3D%22160%22%20y%3D%22136%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20Segoe%20UI%2C%20Roboto%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22500%22%20fill%3D%22%2394A3B8%22%20text-anchor%3D%22middle%22%3ENo%20Image%20Selected%3C%2Ftext%3E%3C%2Fsvg%3E";
+      let basketList = [];
+      let currentBasketFilteredList = [];
+      let currentBasketPage = 1;
+      let currentBasketPageSize = 10;
+      let addSelectedItems = [];
+      let editSelectedItems = [];
+      let basketAddCompressedData = null;
+      let basketEditCompressedData = null;
+      let isTextModeAdd = false;
+      let isTextModeEdit = false;
+      let searchDebounceTimerAdd = null;
+      let searchDebounceTimerEdit = null;
+
+      function parseItemsInput(text) {
+        if (!text || !text.trim()) return [];
+        const lines = text.split(/\r?\n/);
+        const items = [];
+        lines.forEach((l) => {
+          const trimmed = l.trim();
+          if (!trimmed) return;
+          let parts = trimmed.split(/[-–:]/);
+          if (parts.length >= 2) {
+            items.push({
+              name: parts[0].trim(),
+              quantity: parts.slice(1).join("-").trim(),
+            });
+          } else {
+            items.push({ name: trimmed, quantity: "1 pack" });
+          }
+        });
+        return items;
+      }
+
+      function formatItemsForTextarea(items) {
+        if (!items || !Array.isArray(items)) return "";
+        return items
+          .map((it) => `${it.name}${it.quantity ? " - " + it.quantity : ""}`)
+          .join("\n");
+      }
+      // Smart helper to parse weight strings into grams with product-aware fallback
+      function parseWeightInGrams(qtyStr, baseItem = null) {
+        const isPieceBase =
+          baseItem &&
+          (baseItem.is_piece ||
+            (baseItem.base_unit &&
+              ["piece", "pc", "bunch", "pack", "dozen", "tray"].includes(
+                baseItem.base_unit.toLowerCase(),
+              )));
+        const baseCount =
+          baseItem && baseItem.base_qty_count > 0
+            ? Number(baseItem.base_qty_count)
+            : 1;
+        const gramsPerPiece = 175; // Standard realistic fruit/veggie piece weight (e.g. Apple, Orange, Tomato ~175g)
+        const defaultBaseGrams =
+          baseItem && baseItem.base_qty_grams > 0
+            ? Number(baseItem.base_qty_grams)
+            : isPieceBase
+              ? baseCount * gramsPerPiece
+              : 1000;
+        const defaultBaseUnit =
+          baseItem && baseItem.base_unit
+            ? String(baseItem.base_unit).toLowerCase().trim()
+            : isPieceBase
+              ? "piece"
+              : defaultBaseGrams >= 1000
+                ? "kg"
+                : "gm";
+
+        if (!qtyStr || String(qtyStr).trim() === "") {
+          return {
+            grams: defaultBaseGrams,
+            count: baseCount,
+            isPiece: isPieceBase,
+            isFallback: true,
+            unit: defaultBaseUnit,
+          };
+        }
+        const str = String(qtyStr).toLowerCase().trim();
+
+        // 1. Check for kg (e.g. 2 kg, 1.5 kg, 0.5kg)
+        const kgMatch = str.match(/([\d\.]+)\s*kg/i);
+        if (kgMatch) {
+          const val = parseFloat(kgMatch[1]) || 1;
+          return { grams: val * 1000, count: 0, isPiece: false, unit: "kg" };
+        }
+
+        // 2. Check for gm / g / gram (e.g. 250 gm, 500 g, 100 gram)
+        const gmMatch = str.match(/([\d\.]+)\s*(gm|g|gram)/i);
+        if (gmMatch) {
+          const val = parseFloat(gmMatch[1]) || defaultBaseGrams;
+          return { grams: val, count: 0, isPiece: false, unit: "gm" };
+        }
+
+        // 3. Check for piece / pc / bunch / pack / dozen / tray
+        const pcMatch = str.match(
+          /([\d\.]+)\s*(pc|piece|bunch|pack|dozen|tray|bottle|box|bundle)/i,
+        );
+        if (pcMatch) {
+          const num = parseFloat(pcMatch[1]) || baseCount;
+          const totalPieceGrams = Math.round(num * gramsPerPiece);
+          return {
+            grams: totalPieceGrams,
+            count: num,
+            isPiece: true,
+            unit: pcMatch[2],
+          };
+        }
+
+        // 4. Pure numbers without unit (e.g. admin typed "4", "500", "250", "2", "1.5")
+        const numMatch = str.match(/([\d\.]+)/);
+        if (numMatch) {
+          const val = parseFloat(numMatch[1]);
+          if (!isNaN(val) && val > 0) {
+            if (isPieceBase) {
+              const totalPieceGrams = Math.round(val * gramsPerPiece);
+              return {
+                grams: totalPieceGrams,
+                count: val,
+                isPiece: true,
+                unit: "piece",
+              };
+            }
+            if (val >= 25) {
+              return { grams: val, count: 0, isPiece: false, unit: "gm" };
+            }
+            return { grams: val * 1000, count: 0, isPiece: false, unit: "kg" };
+          }
+        }
+
+        // 5. Text without numbers:
+        // Fall back cleanly to the product's actual catalog base weight, NEVER an arbitrary number!
+        return {
+          grams: defaultBaseGrams,
+          count: baseCount,
+          isPiece: isPieceBase,
+          isFallback: true,
+          unit: defaultBaseUnit,
+        };
+      }
+
+      // Auto-calculates total weight, MRP, and Selling Price
+      function recalculateBasketTotals(mode, updateInputs = true) {
+        const isAdd = mode === "add";
+        const items = isAdd ? addSelectedItems : editSelectedItems;
+        const $summaryBadge = $(
+          isAdd ? "#add_auto_calc_summary" : "#edit_auto_calc_summary",
+        );
+
+        if (!items || items.length === 0) {
+          if ($summaryBadge.length) $summaryBadge.hide();
+          return;
+        }
+
+        let totalGrams = 0;
+        let totalSellingPrice = 0;
+        let totalMrp = 0;
+        let hasValidPrices = false;
+
+        items.forEach((it) => {
+          const qtyStr = it.quantity || it.default_qty || "1 kg";
+          const parsed = parseWeightInGrams(qtyStr, it);
+          totalGrams += parsed.grams;
+
+          const itemSp = Number(it.selling_price) || 0;
+          const itemMrp = Number(it.mrp) || itemSp;
+
+          if (itemSp > 0 || itemMrp > 0) {
+            hasValidPrices = true;
+            let multiplier = 1;
+            if (parsed.isPiece && it.base_qty_count > 0 && parsed.count > 0) {
+              // Ratio for piece items: e.g. 4 pieces / 4 pieces = 1.0
+              multiplier = parsed.count / it.base_qty_count;
+            } else {
+              const baseGrams = it.base_qty_grams || 1000;
+              if (baseGrams > 0 && parsed.grams > 0) {
+                multiplier = parsed.grams / baseGrams;
+              }
+            }
+            totalSellingPrice += itemSp * multiplier;
+            totalMrp += itemMrp * multiplier;
+          }
+        });
+
+        // Format Weight String (e.g. 2.75 kg Box or 500 gm Box)
+        let weightString = "";
+        if (totalGrams > 0) {
+          if (totalGrams >= 1000) {
+            const kg = totalGrams / 1000;
+            const kgFormatted =
+              kg % 1 === 0
+                ? kg.toFixed(0)
+                : kg % 0.1 === 0
+                  ? kg.toFixed(1)
+                  : kg.toFixed(2);
+            weightString = `${kgFormatted} kg Box`;
+          } else {
+            weightString = `${Math.round(totalGrams)} gm Box`;
+          }
+        }
+
+        const calculatedSp = Math.round(totalSellingPrice);
+        const calculatedMrp = Math.round(totalMrp);
+
+        // Apply to form inputs if updateInputs is true
+        const $weightInput = $(
+          isAdd ? "#basket_weight" : "#edit_basket_weight",
+        );
+        const $mrpInput = $(isAdd ? "#basket_mrp" : "#edit_basket_mrp");
+        const $spInput = $(
+          isAdd ? "#basket_selling_price" : "#edit_basket_price",
+        );
+
+        if (updateInputs) {
+          if (weightString) {
+            $weightInput.val(weightString);
+          }
+          if (hasValidPrices && calculatedMrp > 0) {
+            const finalMrp = Math.max(calculatedMrp, calculatedSp);
+            $mrpInput.val(finalMrp);
+            $spInput.val(calculatedSp);
+          }
+        }
+
+        // Update live summary badge
+        if ($summaryBadge.length) {
+          const priceBadgeText = hasValidPrices
+            ? `<span>•</span> <span><b>MRP:</b> ₹${calculatedMrp}</span> <span>•</span> <span><b>Selling Price:</b> ₹${calculatedSp}</span>`
+            : "";
+          $summaryBadge
+            .html(
+              `
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 11.5px; background: #ecfdf5; border: 1.5px solid #a7f3d0; color: #065f46; padding: 6px 12px; border-radius: 8px; font-weight: 600;">
+                        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                            <span style="color: #047857; font-weight: 800;">⚡ Auto-Total:</span>
+                            <span><b>Weight:</b> ${weightString || "0 kg"}</span>
+                            ${priceBadgeText}
+                        </div>
+                        <span style="font-size: 10.5px; color: #059669; font-weight: 500;">(Manual edit supported in fields)</span>
+                    </div>
+                `,
+            )
+            .show();
+        }
+      }
+
+      function renderSelectedItems(mode) {
+        const isAdd = mode === "add";
+        const items = isAdd ? addSelectedItems : editSelectedItems;
+        const $notice = isAdd
+          ? $("#add_empty_notice")
+          : $("#edit_empty_notice");
+        const $list = isAdd
+          ? $("#add_selected_items_list")
+          : $("#edit_selected_items_list");
+        const $badge = isAdd
+          ? $("#add_basket_item_count")
+          : $("#edit_basket_item_count");
+
+        $badge.text(`${items.length} item${items.length === 1 ? "" : "s"}`);
+
+        if (items.length === 0) {
+          $notice.show();
+          $list.hide().empty();
+          return;
+        }
+
+        $notice.hide();
+        $list.show().empty();
+
+        items.forEach((item, index) => {
+          const rowHtml = `
+                    <div class="selected-item-row" data-index="${index}">
+                        <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0;">
+                            <span style="font-size: 11px; font-weight: 700; color: #94a3b8; width: 18px;">#${index + 1}</span>
+                            ${item.image ? `<img src="${item.image}" alt="" onerror="this.style.display='none'" style="width: 26px; height: 26px; border-radius: 4px; object-fit: cover;">` : ""}
+                            <div class="selected-item-name" title="${item.name}">${item.name}</div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 6px;">
+                            <input type="text" class="selected-item-qty-input" value="${item.quantity || "1 kg"}" placeholder="Qty (e.g. 1 kg, 500 gm)" oninput="updateItemQty('${mode}', ${index}, this.value)" onchange="updateItemQty('${mode}', ${index}, this.value)" onblur="formatItemQtyOnBlur('${mode}', ${index}, this)">
+                            <button type="button" class="selected-item-remove-btn" onclick="removeItemFromBasket('${mode}', ${index})" title="Remove item">&times;</button>
+                        </div>
+                    </div>
+                `;
+          $list.append(rowHtml);
+        });
+      }
+
+      function updateItemQty(mode, index, newQty) {
+        const isAdd = mode === "add";
+        const targetArr = isAdd ? addSelectedItems : editSelectedItems;
+        if (targetArr[index]) {
+          targetArr[index].quantity = (newQty || "").trim();
+          recalculateBasketTotals(mode, true);
+        }
+      }
+
+      // On blur: format input cleanly so incomplete text (like just "gm") or pure numbers become clean formatted strings
+      function formatItemQtyOnBlur(mode, index, inputElem) {
+        const isAdd = mode === "add";
+        const targetArr = isAdd ? addSelectedItems : editSelectedItems;
+        const it = targetArr[index];
+        if (!it) return;
+
+        const rawVal = (inputElem.value || "").trim();
+        const parsed = parseWeightInGrams(rawVal, it);
+
+        let cleanFormatted = "";
+        if (parsed.isFallback || !rawVal) {
+          // If empty or no number (like just "gm"), restore clean original base
+          cleanFormatted =
+            it.default_qty ||
+            (it.base_qty_grams >= 1000
+              ? `${it.base_qty_grams / 1000} kg`
+              : `${it.base_qty_grams} gm`);
+        } else if (parsed.isPiece) {
+          cleanFormatted = `${parsed.count} ${parsed.unit || "pc"}`;
+        } else if (parsed.grams >= 1000) {
+          const kg = parsed.grams / 1000;
+          const kgStr =
+            kg % 1 === 0
+              ? kg.toFixed(0)
+              : kg % 0.1 === 0
+                ? kg.toFixed(1)
+                : kg.toFixed(2);
+          cleanFormatted = `${kgStr} kg`;
+        } else {
+          cleanFormatted = `${Math.round(parsed.grams)} gm`;
+        }
+
+        inputElem.value = cleanFormatted;
+        it.quantity = cleanFormatted;
+        recalculateBasketTotals(mode, true);
+      }
+
+      function removeItemFromBasket(mode, index) {
+        const isAdd = mode === "add";
+        const targetArr = isAdd ? addSelectedItems : editSelectedItems;
+        targetArr.splice(index, 1);
+        renderSelectedItems(mode);
+        recalculateBasketTotals(mode, true);
+      }
+
+      function addItemToBasket(mode, itemObj) {
+        const isAdd = mode === "add";
+        const targetArr = isAdd ? addSelectedItems : editSelectedItems;
+
+        // Check if already in basket
+        const exists = targetArr.some(
+          (it) =>
+            it.name.trim().toLowerCase() === itemObj.name.trim().toLowerCase(),
+        );
+        if (exists) {
+          Swal.fire({
+            icon: "info",
+            title: "Already in Basket",
+            text: `"${itemObj.name}" is already in this basket. You can adjust its quantity directly in the list.`,
+            toast: true,
+            position: "top-end",
+            showConfirmButton: false,
+            timer: 2000,
+          });
+          return;
+        }
+
+        const initialQty = itemObj.default_qty || itemObj.quantity || "1 kg";
+        const isPieceItem =
+          (itemObj.unit &&
+            ["piece", "pc", "bunch", "pack", "dozen", "tray"].includes(
+              String(itemObj.unit).toLowerCase().trim(),
+            )) ||
+          /pc|piece|bunch|pack|dozen/i.test(initialQty);
+        const baseCount =
+          parseFloat(itemObj.catalog_qty) || parseFloat(initialQty) || 1;
+        const parsedBaseWeight = parseWeightInGrams(initialQty, {
+          is_piece: isPieceItem,
+          base_qty_count: baseCount,
+          base_unit: itemObj.unit || "piece",
+        });
+
+        targetArr.push({
+          name: itemObj.name,
+          quantity: initialQty,
+          image: itemObj.image || "",
+          p_id: itemObj.p_id || null,
+          selling_price: Number(itemObj.selling_price) || 0,
+          mrp: Number(itemObj.mrp) || Number(itemObj.selling_price) || 0,
+          base_qty_grams: parsedBaseWeight.grams || 1000,
+          base_qty_count: baseCount,
+          base_unit:
+            itemObj.unit ||
+            (parsedBaseWeight.isPiece
+              ? "piece"
+              : parsedBaseWeight.grams >= 1000
+                ? "kg"
+                : "gm"),
+          default_qty: initialQty,
+          is_piece: isPieceItem,
+        });
+
+        renderSelectedItems(mode);
+        recalculateBasketTotals(mode, true);
+
+        Swal.fire({
+          icon: "success",
+          title: "Item Added",
+          text: `${itemObj.name} (${initialQty}) added! Totals auto-updated.`,
+          toast: true,
+          position: "top-end",
+          showConfirmButton: false,
+          timer: 1600,
+        });
+      }
+
+      // Live Search Handler
+      function handleProductSearch(mode) {
+        const isAdd = mode === "add";
+        const query = $(
+          isAdd ? "#add_item_search_input" : "#edit_item_search_input",
+        )
+          .val()
+          .trim();
+        const category =
+          $(isAdd ? "#basket_occasion" : "#edit_basket_occasion").val() ||
+          "All";
+        const $dropdown = isAdd
+          ? $("#add_item_search_dropdown")
+          : $("#edit_item_search_dropdown");
+        const $clearBtn = isAdd
+          ? $("#add_clear_search_btn")
+          : $("#edit_clear_search_btn");
+
+        if (query.length > 0) {
+          $clearBtn.show();
+        } else {
+          $clearBtn.hide();
+        }
+
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: {
+            type: "search_products_for_basket",
+            q: query,
+            category: category,
+          },
+          dataType: "json",
+          success: function (res) {
+            if (res && res.success && res.data && res.data.length > 0) {
+              const catLabel =
+                category && category !== "All"
+                  ? `Category: ${category}`
+                  : "All Products";
+              let html = `
+                            <div style="padding: 7px 12px; font-size: 11.5px; background: #ecfdf5; color: #065f46; border-bottom: 1px solid #d1fae5; font-weight: 700; display: flex; justify-content: space-between; align-items: center;">
+                                <span>📁 ${catLabel}</span>
+                                <span style="font-weight: 600; color: #047857; font-size: 11px;">${res.data.length} products available</span>
+                            </div>
+                        `;
+              res.data.forEach((p) => {
+                const pJson = JSON.stringify(p).replace(/"/g, "&quot;");
+                html += `
+                                <div class="picker-dropdown-item" onclick="selectProductFromDropdown('${mode}', ${pJson})">
+                                    <div class="picker-item-left">
+                                        <img src="${p.image}" alt="${p.name}" onerror="this.src='https://images.unsplash.com/photo-1540420773420-3366772f4999?w=100'" class="picker-item-thumb">
+                                        <div class="picker-item-info">
+                                            <div class="picker-item-title">${p.name}</div>
+                                            <div class="picker-item-sub">Default: ${p.default_qty || "1 kg"} • ₹${p.selling_price || 0} • <span style="color:#059669; font-weight:600;">${p.category_name || ""}</span></div>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="picker-item-add-btn">+ Add</button>
+                                </div>
+                            `;
+              });
+              $dropdown.html(html).show();
+            } else {
+              const catMsg =
+                category && category !== "All"
+                  ? ` in category "${category}"`
+                  : "";
+              $dropdown
+                .html(
+                  `
+                            <div style="padding: 14px; text-align: center; color: #64748b; font-size: 12px;">
+                                No products found${catMsg} for "${query}".<br>
+                                <button type="button" onclick="promptAddCustomItem('${mode}')" style="margin-top: 6px; font-size: 11.5px; background: #065F46; color: #fff; border: none; padding: 4px 10px; border-radius: 5px; cursor: pointer;">
+                                    + Add "${query}" as Custom Item
+                                </button>
+                            </div>
+                        `,
+                )
+                .show();
+            }
+          },
+          error: function () {
+            $dropdown
+              .html(
+                '<div style="padding: 10px; text-align: center; color: #dc2626; font-size: 12px;">Error loading products</div>',
+              )
+              .show();
+          },
+        });
+      }
+
+      function selectProductFromDropdown(mode, prod) {
+        addItemToBasket(mode, prod);
+        const isAdd = mode === "add";
+        const $dropdown = isAdd
+          ? $("#add_item_search_dropdown")
+          : $("#edit_item_search_dropdown");
+        $dropdown.hide();
+      }
+
+      function clearSearchInput(mode) {
+        const isAdd = mode === "add";
+        const $input = isAdd
+          ? "#add_item_search_input"
+          : "#edit_item_search_input";
+        const $dropdown = isAdd
+          ? $("#add_item_search_dropdown")
+          : $("#edit_item_search_dropdown");
+        const $clearBtn = isAdd
+          ? "#add_clear_search_btn"
+          : "#edit_clear_search_btn";
+
+        $($input).val("").focus();
+        $($dropdown).hide();
+        $($clearBtn).hide();
+      }
+
+      // Custom Item Modal Prompt
+      function promptAddCustomItem(mode) {
+        const isAdd = mode === "add";
+        const currentSearch = $(
+          isAdd ? "#add_item_search_input" : "#edit_item_search_input",
+        )
+          .val()
+          .trim();
+
+        Swal.fire({
+          title: "Add Custom Item",
+          html: `
+                    <div style="text-align: left; font-size: 13px;">
+                        <label style="font-weight: 600; display: block; margin-bottom: 5px; color: #334155;">Product / Item Name:</label>
+                        <input id="swal_custom_name" class="swal2-input" style="margin: 0 0 14px 0; width: 100%; box-sizing: border-box; font-size: 13.5px;" placeholder="e.g. Premium Gift Tray, Dhaniya Patta" value="${currentSearch}">
+                        
+                        <label style="font-weight: 600; display: block; margin-bottom: 5px; color: #334155;">Quantity / Package Size:</label>
+                        <input id="swal_custom_qty" class="swal2-input" style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13.5px;" placeholder="e.g. 1 kg, 500 gm, 1 piece" value="1 kg">
+                    </div>
+                `,
+          showCancelButton: true,
+          confirmButtonText: "Add to Basket",
+          confirmButtonColor: "#065F46",
+          cancelButtonColor: "#94a3b8",
+          focusConfirm: false,
+          preConfirm: () => {
+            const name = $("#swal_custom_name").val().trim();
+            const qty = $("#swal_custom_qty").val().trim();
+            if (!name) {
+              Swal.showValidationMessage("Please enter an item name");
+              return false;
+            }
+            return { name: name, default_qty: qty || "1 pack" };
+          },
+        }).then((result) => {
+          if (result.isConfirmed && result.value) {
+            addItemToBasket(mode, result.value);
+            if (isAdd) {
+              $("#add_item_search_dropdown").hide();
+            } else {
+              $("#edit_item_search_dropdown").hide();
+            }
+          }
+        });
+      }
+
+      // Toggle Text / Paste Mode
+      function toggleInputMode(mode) {
+        const isAdd = mode === "add";
+        if (isAdd) {
+          isTextModeAdd = !isTextModeAdd;
+          if (isTextModeAdd) {
+            $("#basket_items").val(formatItemsForTextarea(addSelectedItems));
+            $("#add_search_picker_container").hide();
+            $("#add_text_mode_container").show();
+            $("#add_mode_toggle_btn").text("Switch to Live Search & Picker");
+          } else {
+            addSelectedItems = parseItemsInput($("#basket_items").val());
+            renderSelectedItems("add");
+            $("#add_text_mode_container").hide();
+            $("#add_search_picker_container").show();
+            $("#add_mode_toggle_btn").text("Switch to Text / Paste Mode");
+          }
+        } else {
+          isTextModeEdit = !isTextModeEdit;
+          if (isTextModeEdit) {
+            $("#edit_basket_items").val(
+              formatItemsForTextarea(editSelectedItems),
+            );
+            $("#edit_search_picker_container").hide();
+            $("#edit_text_mode_container").show();
+            $("#edit_mode_toggle_btn").text("Switch to Live Search & Picker");
+          } else {
+            editSelectedItems = parseItemsInput($("#edit_basket_items").val());
+            renderSelectedItems("edit");
+            $("#edit_text_mode_container").hide();
+            $("#edit_search_picker_container").show();
+            $("#edit_mode_toggle_btn").text("Switch to Text / Paste Mode");
+          }
+        }
+      }
+
+      function loadBaskets() {
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: { type: "fetch_all_baskets" },
+          dataType: "json",
+          success: function (res) {
+            if (res && res.success) {
+              basketList = res.data || [];
+              applySearch();
+            } else {
+              $("#basket-tbody").html(
+                '<tr><td colspan="11" style="text-align:center; padding:20px;">Failed to load baskets</td></tr>',
+              );
+              $("#basket-pagination-container").html("");
+            }
+          },
+          error: function (err) {
+            console.error("Error fetching baskets:", err);
+            $("#basket-tbody").html(
+              '<tr><td colspan="11" style="text-align:center; padding:20px; color:red;">Network error loading baskets</td></tr>',
+            );
+            $("#basket-pagination-container").html("");
+          },
+        });
+      }
+
+      function renderBaskets(page = currentBasketPage) {
+        currentBasketPage = page;
+        const query = ($("#search-input").val() || "").trim();
+        const dataToRender = query ? currentBasketFilteredList : basketList;
+
+        const totalItems = dataToRender.length;
+        $("#totalData").text(totalItems);
+
+        const pageSize = currentBasketPageSize;
+        const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
+        if (currentBasketPage > totalPages) {
+          currentBasketPage = totalPages;
+        }
+        if (currentBasketPage < 1) {
+          currentBasketPage = 1;
+        }
+
+        const startIndex = (currentBasketPage - 1) * pageSize;
+        const endIndex = Math.min(startIndex + pageSize, totalItems);
+        const paginatedItems = dataToRender.slice(startIndex, endIndex);
+
+        let tbody = "";
+        if (!dataToRender || dataToRender.length === 0) {
+          tbody = `<tr><td colspan="11" style="text-align: center; padding: 25px; color: #64748b;">No baskets found</td></tr>`;
+        } else {
+          paginatedItems.forEach((item, index) => {
+            const actualIndex = startIndex + index + 1;
+            const itemsArr = Array.isArray(item.items) ? item.items : [];
+            const itemsCount = itemsArr.length;
+            const itemsPreview =
+              itemsArr
+                .slice(0, 3)
+                .map((it) => it.name)
+                .join(", ") +
+              (itemsCount > 3 ? ` +${itemsCount - 3} more` : "");
+            const isChecked =
+              item.status == 1 || item.status === true || item.status === "1"
+                ? "checked"
+                : "";
+            const isCustomizable =
+              item.allow_customization == 1 ||
+              item.allow_customization === true ||
+              item.allow_customization === "1";
+
+            tbody += `
+                        <tr>
+                            <td style="font-weight: 700; color: #475569;">${item.id}</td>
+                            <td><img src="${item.image}" alt="${item.name}" onerror="this.src=BASKET_PLACEHOLDER_IMAGE;"></td>
+                            <td style="font-weight: 600; text-align: left;">
+                                ${item.name}
+                                ${item.description ? `<div style="font-size: 11px; color: #64748b; font-weight: normal; margin-top: 3px;">${item.description.substring(0, 60)}...</div>` : ""}
+                            </td>
+                            <td><span class="badge-occasion">${item.occasion || "General"}</span></td>
+                            <td style="font-weight: 700; color: #047857;">₹${Number(item.selling_price).toFixed(0)}</td>
+                            <td style="color: #6b7280; text-decoration: line-through;">₹${Number(item.mrp).toFixed(0)}</td>
+                            <td>${item.weight || "-"}</td>
+                            <td style="text-align: left; max-width: 170px;">
+                                <span style="font-weight: 700; color: #065F46; font-size: 11px; background: #F0FDF4; padding: 2px 6px; border-radius: 4px; border: 1px solid #A7F3D0;">${itemsCount} items</span>
+                                <div style="font-size: 11px; color: #475569; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${itemsPreview}">${itemsPreview || "No items"}</div>
+                            </td>
+                            <td>
+                                <label class="switch">
+                                    <input type="checkbox" ${isCustomizable ? "checked" : ""} onchange="toggleBasketCustomization('${item.id}', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <div style="font-size: 10px; margin-top: 3px; font-weight: 700; color: ${isCustomizable ? "#047857" : "#64748B"};">
+                                    ${isCustomizable ? "✨ Yes (Can Edit)" : "🔒 No (Fixed)"}
+                                </div>
+                            </td>
+                            <td>
+                                <label class="switch">
+                                    <input type="checkbox" ${isChecked} onchange="toggleBasketStatus('${item.id}', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <div style="font-size: 10px; margin-top: 3px; font-weight: 600; color: ${isChecked ? "#059669" : "#94A3B8"};">
+                                    ${isChecked ? "Active" : "Hidden"}
+                                </div>
+                            </td>
+                            <td>
+                                <div class="action-btn flex gap-10" style="justify-content: center;">
+                                    <button type="button" class="edit-btn" onclick="openEditBasket('${item.id}')" title="Edit Basket" style="background: none; border: none; cursor: pointer; color: #2563eb; font-size: 16px;">
+                                        <i class="bi bi-pencil-square"></i>
+                                    </button>
+                                    <button type="button" class="delete-btn" onclick="deleteBasket('${item.id}')" title="Delete Basket" style="background: none; border: none; cursor: pointer; color: #dc2626; font-size: 16px;">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+          });
+        }
+        $("#basket-tbody").html(tbody);
+        renderBasketPagination(
+          totalItems,
+          totalPages,
+          currentBasketPage,
+          pageSize,
+        );
+      }
+
+      function renderBasketPagination(totalItems, totalPages, page, pageSize) {
+        if (totalItems === 0) {
+          $("#basket-pagination-container").html("");
+          return;
+        }
+
+        const startItem = (page - 1) * pageSize + 1;
+        const endItem = Math.min(page * pageSize, totalItems);
+
+        let html = `
+                <div class="table-pagination-footer">
+                    <div class="pagination-info">
+                        Showing <strong>${startItem}</strong> to <strong>${endItem}</strong> of <strong>${totalItems}</strong> baskets
+                    </div>
+                    <div class="pagination">
+            `;
+
+        // Previous Button
+        html += `<button type="button" class="page-btn" ${page <= 1 ? "disabled" : ""} onclick="renderBaskets(${page - 1})" title="Previous Page"><i class="bi bi-chevron-double-left"></i></button>`;
+
+        // Page Numbers with Ellipsis
+        let startPage = Math.max(1, page - 1);
+        let endPage = Math.min(totalPages, page + 1);
+
+        if (startPage > 1) {
+          html += `<button type="button" class="page-btn" onclick="renderBaskets(1)">1</button>`;
+          if (startPage > 2) {
+            html += `<span class="ellipsis">...</span>`;
+          }
+        }
+
+        for (let i = startPage; i <= endPage; i++) {
+          html += `<button type="button" class="page-btn ${i === page ? "active" : ""}" onclick="renderBaskets(${i})">${i}</button>`;
+        }
+
+        if (endPage < totalPages) {
+          if (endPage < totalPages - 1) {
+            html += `<span class="ellipsis">...</span>`;
+          }
+          html += `<button type="button" class="page-btn" onclick="renderBaskets(${totalPages})">${totalPages}</button>`;
+        }
+
+        // Next Button
+        html += `<button type="button" class="page-btn" ${page >= totalPages ? "disabled" : ""} onclick="renderBaskets(${page + 1})" title="Next Page"><i class="bi bi-chevron-double-right"></i></button>`;
+
+        html += `
+                    </div>
+                </div>
+            `;
+
+        $("#basket-pagination-container").html(html);
+      }
+
+      // Toggle Status
+      function toggleBasketStatus(id, newStatus) {
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: {
+            type: "toggle_basket_status",
+            id: id,
+            status: newStatus ? 1 : 0,
+          },
+          dataType: "json",
+          success: function (res) {
+            if (res && res.success) {
+              Swal.fire({
+                icon: "success",
+                title: "Status Updated",
+                toast: true,
+                position: "top-end",
+                showConfirmButton: false,
+                timer: 2000,
+              });
+            }
+          },
+        });
+      }
+
+      // Toggle Customization Allowed
+      function toggleBasketCustomization(id, isAllowed) {
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: {
+            type: "toggle_basket_customization",
+            id: id,
+            allow_customization: isAllowed ? 1 : 0,
+          },
+          dataType: "json",
+          success: function (res) {
+            if (res && res.success) {
+              Swal.fire({
+                icon: "success",
+                title: isAllowed
+                  ? "Customization Allowed"
+                  : "Customization Locked",
+                text: isAllowed
+                  ? "Users can now adjust items in this basket."
+                  : "This basket is now a fixed locked combo.",
+                toast: true,
+                position: "top-end",
+                showConfirmButton: false,
+                timer: 2000,
+              });
+              loadBaskets();
+            } else {
+              Swal.fire("Error", res.message || "Failed to update", "error");
+              loadBaskets();
+            }
+          },
+          error: function () {
+            Swal.fire("Error", "Network error updating customization", "error");
+            loadBaskets();
+          },
+        });
+      }
+
+      // Image Cropper & Compressor on file select (Add Form) - 16:9 Horizontal
+      $("#basket-image").change(function () {
+        const file = this.files[0];
+        if (file) {
+          if (typeof ImageCropperModal !== "undefined") {
+            ImageCropperModal.open({
+              file: file,
+              targetRatio: 16 / 9,
+              autoCropArea: 1, // 100% full image coverage
+              minKB: 20,
+              maxKB: 50,
+              title: "Crop Basket Cover Photo (16:9 Horizontal)",
+              onSave: function (result) {
+                basketAddCompressedData = result;
+                $("#preview-img")
+                  .attr("src", result.base64)
+                  .addClass("has-image");
+                $("#add-basket-crop-badge")
+                  .html(
+                    `✨ <b>16:9 Cropped & Compressed:</b> ${result.sizeKB} KB (Ready)`,
+                  )
+                  .show();
+              },
+              onCancel: function () {
+                if (!basketAddCompressedData) {
+                  $("#basket-image").val("");
+                  $("#preview-img")
+                    .attr("src", BASKET_PLACEHOLDER_IMAGE)
+                    .removeClass("has-image");
+                  $("#add-basket-crop-badge").hide().text("");
+                }
+              },
+            });
+          } else {
+            const reader = new FileReader();
+            reader.onload = function (event) {
+              $("#preview-img")
+                .attr("src", event.target.result)
+                .addClass("has-image");
+            };
+            reader.readAsDataURL(file);
+          }
+        }
+      });
+
+      // Add Basket Form Submit
+      $("#basket-form").submit(function (e) {
+        e.preventDefault();
+        const name = $("#basket_name").val().trim();
+        const occasion = $("#basket_occasion").val();
+        const selling_price = $("#basket_selling_price").val();
+        const mrp = $("#basket_mrp").val();
+        const weight = $("#basket_weight").val().trim();
+        const description = $("#basket_desc").val().trim();
+
+        if (
+          Number(mrp) > 0 &&
+          Number(selling_price) > 0 &&
+          Number(mrp) < Number(selling_price)
+        ) {
+          Swal.fire({
+            icon: "warning",
+            title: "MRP is less than Selling Price",
+            text: `MRP (₹${mrp}) Selling Price (₹${selling_price}) se kam nahi ho sakti. MRP hamesha Selling Price se zyada honi chahiye taaki website/app par cut price (MRP) aur discount display ho sake.`,
+            confirmButtonColor: "#065F46",
+          });
+          return;
+        }
+
+        let items = [];
+        if (isTextModeAdd) {
+          items = parseItemsInput($("#basket_items").val().trim());
+        } else {
+          items = addSelectedItems.map((it) => ({
+            name: it.name,
+            quantity: it.quantity || "1 pack",
+            image: it.image || "",
+            p_id: it.p_id || null,
+          }));
+        }
+
+        if (items.length === 0) {
+          Swal.fire({
+            icon: "warning",
+            title: "No Items Added",
+            text: "Please search and add at least one product or item to this basket.",
+            confirmButtonColor: "#065F46",
+          });
+          return;
+        }
+
+        const allow_customization = $("#basket_allow_customization").is(
+          ":checked",
+        )
+          ? 1
+          : 0;
+
+        const formData = new FormData();
+        formData.append("type", "add_basket");
+        formData.append("name", name);
+        formData.append("occasion", occasion);
+        formData.append("selling_price", selling_price);
+        formData.append("mrp", mrp);
+        formData.append("weight", weight);
+        formData.append("description", description);
+        formData.append("items", JSON.stringify(items));
+        formData.append("allow_customization", allow_customization);
+
+        if (basketAddCompressedData && basketAddCompressedData.base64) {
+          formData.append("image_base64", basketAddCompressedData.base64);
+        } else {
+          const fileInput = document.getElementById("basket-image");
+          if (fileInput.files.length > 0) {
+            formData.append("image", fileInput.files[0]);
+          }
+        }
+
+        $("#submit-button").prop("disabled", true).text("Saving...");
+
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: formData,
+          contentType: false,
+          processData: false,
+          dataType: "json",
+          success: function (res) {
+            $("#submit-button").prop("disabled", false).text("Submit");
+            if (res && res.success) {
+              Swal.fire({
+                icon: "success",
+                title: "Basket Added!",
+                text: "Curated Basket added successfully and is now live on Website & App.",
+                confirmButtonColor: "#065F46",
+              });
+              $("#basket-form")[0].reset();
+              addSelectedItems = [];
+              renderSelectedItems("add");
+              basketAddCompressedData = null;
+              $("#add-basket-crop-badge").hide().text("");
+              $("#add_auto_calc_summary").hide();
+              $("#preview-img")
+                .attr("src", BASKET_PLACEHOLDER_IMAGE)
+                .removeClass("has-image");
+              loadBaskets();
+            } else {
+              Swal.fire(
+                "Error",
+                res.message || "Failed to add basket",
+                "error",
+              );
+            }
+          },
+          error: function (err) {
+            $("#submit-button").prop("disabled", false).text("Submit");
+            Swal.fire("Error", "Network or server error", "error");
+          },
+        });
+      });
+
+      $("#reset-button").click(function () {
+        $("#basket-form")[0].reset();
+        addSelectedItems = [];
+        renderSelectedItems("add");
+        basketAddCompressedData = null;
+        $("#add-basket-crop-badge").hide().text("");
+        $("#add_auto_calc_summary").hide();
+        $("#preview-img")
+          .attr("src", BASKET_PLACEHOLDER_IMAGE)
+          .removeClass("has-image");
+      });
+
+      // Search Filter & Page Size for Table
+      function applySearch() {
+        const query = ($("#search-input").val() || "").trim().toLowerCase();
+        if (!query) {
+          currentBasketFilteredList = basketList;
+        } else {
+          currentBasketFilteredList = basketList.filter(
+            (b) =>
+              (b.name || "").toLowerCase().includes(query) ||
+              (b.occasion || "").toLowerCase().includes(query) ||
+              (b.description || "").toLowerCase().includes(query),
+          );
+        }
+        currentBasketPage = 1;
+        renderBaskets(1);
+      }
+
+      $("#search-button").click(applySearch);
+      $("#search-input").on("input keyup", applySearch);
+
+      $(document).on("change", "#basket_pagesize", function () {
+        currentBasketPageSize = parseInt($(this).val()) || 10;
+        currentBasketPage = 1;
+        renderBaskets(1);
+      });
+
+      // Edit Modal Handlers
+      function openEditBasket(id) {
+        const item = basketList.find((b) => String(b.id) === String(id));
+        if (!item) return;
+        $("#edit_basket_id").val(item.id);
+        $("#edit_basket_name").val(item.name);
+        if (
+          item.occasion &&
+          $("#edit_basket_occasion option[value='" + item.occasion + "']")
+            .length === 0
+        ) {
+          $("#edit_basket_occasion").append(
+            new Option(item.occasion, item.occasion, true, true),
+          );
+        } else {
+          $("#edit_basket_occasion").val(item.occasion || "All");
+        }
+        $("#edit_basket_price").val(item.selling_price);
+        $("#edit_basket_mrp").val(item.mrp);
+        $("#edit_basket_weight").val(item.weight || "");
+        $("#edit_basket_desc").val(item.description || "");
+
+        // Populate items
+        if (Array.isArray(item.items)) {
+          editSelectedItems = JSON.parse(JSON.stringify(item.items));
+        } else {
+          editSelectedItems = parseItemsInput(item.items || "");
+        }
+        editSelectedItems.forEach((it) => {
+          const isPiece =
+            (it.base_unit &&
+              ["piece", "pc", "bunch", "pack", "dozen", "tray"].includes(
+                String(it.base_unit).toLowerCase().trim(),
+              )) ||
+            /pc|piece|bunch|pack|dozen/i.test(it.quantity || "");
+          it.is_piece = isPiece;
+          if (!it.base_qty_count && isPiece) {
+            const match = String(it.quantity || "").match(/([\d\.]+)/);
+            it.base_qty_count = match ? parseFloat(match[1]) : 1;
+          }
+          if (!it.base_qty_grams) {
+            const parsed = parseWeightInGrams(it.quantity || "1 kg", it);
+            it.base_qty_grams =
+              parsed.grams || (isPiece ? it.base_qty_count * 175 : 1000);
+            it.base_unit =
+              it.base_unit ||
+              (isPiece ? "piece" : it.base_qty_grams >= 1000 ? "kg" : "gm");
+            it.default_qty =
+              it.quantity ||
+              (isPiece
+                ? `${it.base_qty_count} piece`
+                : it.base_qty_grams >= 1000
+                  ? `${it.base_qty_grams / 1000} kg`
+                  : `${it.base_qty_grams} gm`);
+          }
+        });
+        renderSelectedItems("edit");
+        recalculateBasketTotals("edit", false);
+        $("#edit_basket_items").val(formatItemsForTextarea(editSelectedItems));
+
+        $("#edit_basket_allow_customization").prop(
+          "checked",
+          item.allow_customization == 1,
+        );
+        $("#edit_image_preview").attr("src", item.image);
+        $("#edit_basket_image").val("");
+        basketEditCompressedData = null;
+        $("#edit-basket-crop-badge").hide().text("");
+
+        // Activate modal and overlay
+        $(".wrapper-overlay").addClass("active");
+        $("#editBasketModal").addClass("active");
+        $("body").css("overflow", "hidden");
+      }
+
+      function closeBasketModal() {
+        $(".wrapper-overlay").removeClass("active");
+        $("#editBasketModal").removeClass("active");
+        $("body").css("overflow", "auto");
+        $("#edit_item_search_dropdown").hide();
+        $("#edit_auto_calc_summary").hide();
+        basketEditCompressedData = null;
+        $("#edit-basket-crop-badge").hide().text("");
+      }
+
+      $(".wrapper-overlay").click(closeBasketModal);
+
+      // Image Cropper & Compressor on file select (Edit Form) - 16:9 Horizontal
+      $("#edit_basket_image").change(function () {
+        const file = this.files[0];
+        if (file) {
+          if (typeof ImageCropperModal !== "undefined") {
+            ImageCropperModal.open({
+              file: file,
+              targetRatio: 16 / 9,
+              autoCropArea: 1, // 100% full image coverage
+              minKB: 20,
+              maxKB: 50,
+              title: "Crop Basket Cover Photo (16:9 Horizontal)",
+              onSave: function (result) {
+                basketEditCompressedData = result;
+                $("#edit_image_preview").attr("src", result.base64);
+                $("#edit-basket-crop-badge")
+                  .html(
+                    `✨ <b>16:9 Cropped & Compressed:</b> ${result.sizeKB} KB (Ready)`,
+                  )
+                  .show();
+              },
+              onCancel: function () {
+                if (!basketEditCompressedData) {
+                  $("#edit_basket_image").val("");
+                  $("#edit-basket-crop-badge").hide().text("");
+                }
+              },
+            });
+          } else {
+            const reader = new FileReader();
+            reader.onload = function (event) {
+              $("#edit_image_preview").attr("src", event.target.result);
+            };
+            reader.readAsDataURL(file);
+          }
+        }
+      });
+
+      function saveBasketChanges() {
+        const id = $("#edit_basket_id").val();
+        if (!id) return;
+
+        const name = $("#edit_basket_name").val().trim();
+        const occasion = $("#edit_basket_occasion").val();
+        const selling_price = $("#edit_basket_price").val();
+        const mrp = $("#edit_basket_mrp").val();
+        const weight = $("#edit_basket_weight").val().trim();
+        const description = $("#edit_basket_desc").val().trim();
+
+        if (
+          Number(mrp) > 0 &&
+          Number(selling_price) > 0 &&
+          Number(mrp) < Number(selling_price)
+        ) {
+          Swal.fire({
+            icon: "warning",
+            title: "MRP is less than Selling Price",
+            text: `MRP (₹${mrp}) Selling Price (₹${selling_price}) se kam nahi ho sakti. MRP hamesha Selling Price se zyada honi chahiye taaki website/app par cut price (MRP) aur discount display ho sake.`,
+            confirmButtonColor: "#065F46",
+          });
+          return;
+        }
+
+        let items = [];
+        if (isTextModeEdit) {
+          items = parseItemsInput($("#edit_basket_items").val().trim());
+        } else {
+          items = editSelectedItems.map((it) => ({
+            name: it.name,
+            quantity: it.quantity || "1 pack",
+            image: it.image || "",
+            p_id: it.p_id || null,
+          }));
+        }
+
+        if (items.length === 0) {
+          Swal.fire({
+            icon: "warning",
+            title: "No Items Added",
+            text: "Basket must contain at least one product or item.",
+            confirmButtonColor: "#065F46",
+          });
+          return;
+        }
+
+        const allow_customization = $("#edit_basket_allow_customization").is(
+          ":checked",
+        )
+          ? 1
+          : 0;
+
+        const formData = new FormData();
+        formData.append("type", "update_basket");
+        formData.append("id", id);
+        formData.append("name", name);
+        formData.append("occasion", occasion);
+        formData.append("selling_price", selling_price);
+        formData.append("mrp", mrp);
+        formData.append("weight", weight);
+        formData.append("description", description);
+        formData.append("items", JSON.stringify(items));
+        formData.append("allow_customization", allow_customization);
+
+        if (basketEditCompressedData && basketEditCompressedData.base64) {
+          formData.append("image_base64", basketEditCompressedData.base64);
+        } else {
+          const fileInput = document.getElementById("edit_basket_image");
+          if (fileInput.files.length > 0) {
+            formData.append("image", fileInput.files[0]);
+          }
+        }
+
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: formData,
+          contentType: false,
+          processData: false,
+          dataType: "json",
+          success: function (res) {
+            if (res && res.success) {
+              closeBasketModal();
+              Swal.fire({
+                icon: "success",
+                title: "Basket Updated",
+                toast: true,
+                position: "top-end",
+                showConfirmButton: false,
+                timer: 2000,
+              });
+              loadBaskets();
+            } else {
+              Swal.fire(
+                "Error",
+                res.message || "Failed to update basket",
+                "error",
+              );
+            }
+          },
+          error: function () {
+            Swal.fire(
+              "Error",
+              "Network or server error updating basket",
+              "error",
+            );
+          },
+        });
+      }
+
+      // Delete Handler
+      function deleteBasket(id) {
+        Swal.fire({
+          title: "Are you sure?",
+          text: "You want to delete this curated basket?",
+          icon: "warning",
+          showCancelButton: true,
+          confirmButtonColor: "#065F46",
+          cancelButtonColor: "#d33",
+          confirmButtonText: "Yes, delete it!",
+        }).then((result) => {
+          if (result.isConfirmed) {
+            $.ajax({
+              type: "POST",
+              url: apiurl,
+              data: {
+                type: "delete_basket",
+                id: id,
+              },
+              dataType: "json",
+              success: function (res) {
+                if (res && res.success) {
+                  Swal.fire({
+                    icon: "success",
+                    title: "Deleted!",
+                    text: "Basket has been removed.",
+                    timer: 2000,
+                    showConfirmButton: false,
+                  });
+                  loadBaskets();
+                } else {
+                  Swal.fire(
+                    "Error",
+                    res.message || "Failed to delete",
+                    "error",
+                  );
+                }
+              },
+            });
+          }
+        });
+      }
+
+      function loadCategoriesForOccasion() {
+        $.ajax({
+          type: "POST",
+          url: apiurl,
+          data: { type: "loadCategory" },
+          dataType: "json",
+          success: function (cats) {
+            if (Array.isArray(cats) && cats.length > 0) {
+              const activeCats = cats.filter(
+                (c) =>
+                  c.status === "true" ||
+                  c.status === true ||
+                  c.status === "1" ||
+                  c.status === 1,
+              );
+
+              let optionsHtml =
+                '<option value="All">🌟 All (All Categories / Products)</option>';
+              activeCats.forEach((c) => {
+                optionsHtml += `<option value="${c.name.trim()}">${c.name.trim()}</option>`;
+              });
+
+              const currentAddVal = $("#basket_occasion").val() || "All";
+              $("#basket_occasion").html(optionsHtml);
+              if (currentAddVal) $("#basket_occasion").val(currentAddVal);
+
+              const currentEditVal = $("#edit_basket_occasion").val() || "All";
+              $("#edit_basket_occasion").html(optionsHtml);
+              if (currentEditVal)
+                $("#edit_basket_occasion").val(currentEditVal);
+            }
+          },
+        });
+      }
+
+      $(document).ready(function () {
+        loadBaskets();
+        loadCategoriesForOccasion();
+        renderSelectedItems("add");
+
+        // Category change filters live search
+        $("#basket_occasion").on("change", function () {
+          const cat = $(this).val();
+          const placeholder =
+            cat === "All"
+              ? "🔍 Search all products (e.g. Potato, Apple, Onion)..."
+              : `🔍 Search in ${cat}...`;
+          $("#add_item_search_input").attr("placeholder", placeholder);
+          if (
+            $("#add_item_search_dropdown").is(":visible") ||
+            $("#add_item_search_input").is(":focus")
+          ) {
+            handleProductSearch("add");
+          }
+        });
+
+        $("#edit_basket_occasion").on("change", function () {
+          const cat = $(this).val();
+          const placeholder =
+            cat === "All"
+              ? "🔍 Search all products (e.g. Potato, Apple, Onion)..."
+              : `🔍 Search in ${cat}...`;
+          $("#edit_item_search_input").attr("placeholder", placeholder);
+          if (
+            $("#edit_item_search_dropdown").is(":visible") ||
+            $("#edit_item_search_input").is(":focus")
+          ) {
+            handleProductSearch("edit");
+          }
+        });
+
+        // Search Inputs live typing with debouncing
+        $("#add_item_search_input").on("input focus", function () {
+          clearTimeout(searchDebounceTimerAdd);
+          searchDebounceTimerAdd = setTimeout(() => {
+            handleProductSearch("add");
+          }, 220);
+        });
+
+        $("#edit_item_search_input").on("input focus", function () {
+          clearTimeout(searchDebounceTimerEdit);
+          searchDebounceTimerEdit = setTimeout(() => {
+            handleProductSearch("edit");
+          }, 220);
+        });
+
+        // Close dropdowns when clicking outside
+        $(document).on("click", function (e) {
+          if (
+            !$(e.target).closest(
+              "#add_search_picker_container .picker-search-bar",
+            ).length
+          ) {
+            $("#add_item_search_dropdown").hide();
+          }
+          if (
+            !$(e.target).closest(
+              "#edit_search_picker_container .picker-search-bar",
+            ).length
+          ) {
+            $("#edit_item_search_dropdown").hide();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

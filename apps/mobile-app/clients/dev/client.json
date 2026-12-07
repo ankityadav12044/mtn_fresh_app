@@ -1,0 +1,10 @@
+{
+  "slug": "dev",
+  "name": "Dev Staging",
+  "package": "com.devstaging.app",
+  "domain": "dev.fresh.mtechnova.in",
+  "apiUrl": "https://dev.fresh.mtechnova.in/dashboard/api/app/new_api.php",
+  "dashboardUrl": "https://dev.fresh.mtechnova.in/dashboard/",
+  "phone": "919262709660",
+  "email": "dev@fresh.mtechnova.in"
+}

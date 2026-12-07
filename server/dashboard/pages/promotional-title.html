@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promotional Titles - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.9" />
+    <link rel="stylesheet" href="../assets/css/product.css?v=6.1" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar ========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="Logo" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div
+            class="sidebar-box flex flex-start gap-10 promotionalTitleBox active"
+          >
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+      <div class="main-container k_main_container pb-5">
+        <!-- Page Header -->
+        <div class="prod-page-header">
+          <div class="prod-page-title-wrap">
+            <div class="prod-page-icon">
+              <i class="bi bi-megaphone-fill"></i>
+            </div>
+            <div>
+              <h2 class="prod-page-title">
+                Promotional Titles & Featured Collections
+              </h2>
+              <p class="prod-page-subtitle">
+                Manage home screen promotional title banners and assign products
+                to Bestsellers, Top Picks, and New Finds.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Category Tabs (Pills) -->
+        <div class="promo-tab-group">
+          <button
+            type="button"
+            class="promo-tab-pill active"
+            data-category="best_selling"
+            data-prefix="btitle"
+            onclick="switchPromoCategory('best_selling', 'btitle', this)"
+          >
+            <i class="bi bi-trophy-fill"></i> Bestseller Items
+          </button>
+          <button
+            type="button"
+            class="promo-tab-pill"
+            data-category="top_product"
+            data-prefix="title"
+            onclick="switchPromoCategory('top_product', 'title', this)"
+          >
+            <i class="bi bi-stars"></i> Top Product Collections
+          </button>
+          <button
+            type="button"
+            class="promo-tab-pill"
+            data-category="new_finds"
+            data-prefix="dtitle"
+            onclick="switchPromoCategory('new_finds', 'dtitle', this)"
+          >
+            <i class="bi bi-compass-fill"></i> Discover New Finds
+          </button>
+        </div>
+
+        <!-- Sleek Compact Section Banner Bar (Choice 1 - Recommended) -->
+        <div class="promo-sleek-bar" id="promo-sleek-bar">
+          <div class="promo-sleek-left">
+            <div class="promo-sleek-icon-badge">
+              <i class="bi bi-megaphone-fill"></i>
+            </div>
+            <div class="promo-sleek-text">
+              <span class="promo-sleek-tag" id="promo-sec-tag-text"
+                >Bestseller Items Section</span
+              >
+              <strong class="promo-sleek-title" id="promo-sec-heading-text"
+                >Best Selling Items</strong
+              >
+              <span class="promo-sleek-sep">&bull;</span>
+              <span class="promo-sleek-sub" id="promo-sec-subtitle-text"
+                >Most loved essentials & daily customer favorites</span
+              >
+            </div>
+          </div>
+          <div class="promo-sleek-actions">
+            <button
+              type="button"
+              class="promo-sleek-btn primary"
+              onclick="openEditMainSectionModal()"
+              title="Edit Section Heading & Subtitle"
+            >
+              <i class="bi bi-pencil-square"></i>
+              <span>Edit Heading</span>
+            </button>
+            <button
+              type="button"
+              class="promo-sleek-btn secondary"
+              onclick="openAllSectionsModal()"
+              title="View & customize all home screen section banners"
+            >
+              <i class="bi bi-sliders"></i>
+              <span>All Section Headings</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Slot Cards Section (6 slots for active category) -->
+        <div class="promo-slots-section">
+          <div class="promo-slots-header">
+            <h4>
+              <i class="bi bi-grid-fill" style="color: var(--prod-brand)"></i>
+              Available Title Slots (Click to manage products)
+            </h4>
+            <span style="font-size: 12px; color: #64748b"
+              >Slot 1 to 6 configured for store home screen</span
+            >
+          </div>
+          <div class="promo-slots-grid" id="promo-slots-container">
+            <div
+              class="promo-slot-card active"
+              id="promo-slot-card-1"
+              onclick="selectSlot(1)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 1</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Bestseller Items">
+                Bestseller Items
+              </div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(1, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+            <div
+              class="promo-slot-card"
+              id="promo-slot-card-2"
+              onclick="selectSlot(2)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 2</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Top Favorites">
+                Top Favorites
+              </div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(2, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+            <div
+              class="promo-slot-card"
+              id="promo-slot-card-3"
+              onclick="selectSlot(3)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 3</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Most Popular">
+                Most Popular
+              </div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(3, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+            <div
+              class="promo-slot-card"
+              id="promo-slot-card-4"
+              onclick="selectSlot(4)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 4</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Customer Choice">
+                Customer Choice
+              </div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(4, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+            <div
+              class="promo-slot-card"
+              id="promo-slot-card-5"
+              onclick="selectSlot(5)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 5</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Daily Hits">Daily Hits</div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(5, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+            <div
+              class="promo-slot-card"
+              id="promo-slot-card-6"
+              onclick="selectSlot(6)"
+            >
+              <div class="promo-slot-num">
+                <span>Slot 6</span>
+                <span class="promo-slot-active-tag">Active</span>
+              </div>
+              <div class="promo-slot-title" title="Hot Sellers">
+                Hot Sellers
+              </div>
+              <div class="promo-slot-footer">
+                <span class="promo-slot-badge"
+                  ><i class="bi bi-box-seam"></i> 0 Items</span
+                >
+                <button
+                  type="button"
+                  class="promo-btn-edit-title"
+                  onclick="openEditTitleModal(6, event)"
+                  title="Edit Title Name"
+                >
+                  <i class="bi bi-pencil"></i> Edit
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assigned Products Management Panel -->
+        <div class="promo-panel">
+          <div class="promo-panel-header">
+            <div class="promo-panel-title-wrap">
+              <h3 id="panel-collection-heading">
+                <i
+                  class="bi bi-layers-fill"
+                  style="color: var(--prod-brand)"
+                ></i>
+                <span id="active-collection-title">Collection Products</span>
+                <span
+                  class="prod-pv-discount-pill"
+                  id="active-collection-count-pill"
+                  style="font-size: 11px; padding: 2px 8px"
+                  >0 Products</span
+                >
+              </h3>
+              <p class="promo-panel-subtitle" id="panel-collection-subtitle">
+                Products currently assigned to this promotional slot. Toggle
+                switch to activate/deactivate.
+              </p>
+            </div>
+
+            <div class="promo-panel-actions">
+              <div class="promo-search-box">
+                <i class="bi bi-search"></i>
+                <input
+                  type="text"
+                  id="assigned-search-input"
+                  class="promo-search-input"
+                  placeholder="Search in collection..."
+                  onkeyup="filterAssignedTable()"
+                />
+              </div>
+              <button
+                type="button"
+                class="promo-btn-assign"
+                id="btn-open-assign-modal"
+                onclick="openAssignModal()"
+              >
+                <i class="bi bi-plus-lg"></i> Assign Products
+              </button>
+            </div>
+          </div>
+
+          <!-- Empty State View (Shown when 0 products) -->
+          <div
+            class="promo-empty-box"
+            id="promo-empty-box"
+            style="display: none"
+          >
+            <i class="bi bi-inbox-fill"></i>
+            <h4>No Products Assigned Yet</h4>
+            <p>
+              Click "Assign Products" to browse store inventory and add products
+              to this collection.
+            </p>
+            <button
+              type="button"
+              class="promo-btn-assign"
+              onclick="openAssignModal()"
+            >
+              <i class="bi bi-plus-lg"></i> Add First Product
+            </button>
+          </div>
+
+          <!-- Table for Assigned Products -->
+          <div class="prod-table-responsive" id="assigned-table-container">
+            <table class="table k_table" id="assigned-products-table">
+              <thead>
+                <tr>
+                  <th>SL</th>
+                  <th>Image</th>
+                  <th>Product Name</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>In Collection</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="assigned-products-tbody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 1: Quick Assign Products from Inventory -->
+    <div
+      id="assign-products-modal"
+      class="promo-modal-overlay"
+      style="display: none"
+    >
+      <div class="promo-modal-card">
+        <div class="promo-modal-header">
+          <h3>
+            <i class="bi bi-box-seam-fill"></i>
+            <span
+              >Assign Products to:
+              <b id="modal-target-title-name" style="color: var(--prod-brand)"
+                >Title</b
+              ></span
+            >
+          </h3>
+          <button
+            type="button"
+            class="promo-modal-close-btn"
+            onclick="closeAssignModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <div class="promo-modal-filter-bar">
+          <input
+            type="text"
+            id="modal-search-input"
+            placeholder="Search by product name..."
+            style="flex: 1; min-width: 180px"
+            onkeyup="filterModalProducts()"
+          />
+          <select
+            id="modal-category-filter"
+            onchange="filterModalProducts()"
+            style="min-width: 160px"
+          >
+            <option value="">All Categories</option>
+          </select>
+          <label
+            style="
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              font-size: 12.5px;
+              cursor: pointer;
+              user-select: none;
+            "
+          >
+            <input
+              type="checkbox"
+              id="modal-only-unassigned"
+              onchange="filterModalProducts()"
+            />
+            <span>Show unassigned only</span>
+          </label>
+        </div>
+
+        <div class="promo-modal-body">
+          <table class="promo-modal-table">
+            <thead>
+              <tr>
+                <th style="width: 40px; text-align: center">
+                  <input
+                    type="checkbox"
+                    id="modal-select-all"
+                    onchange="toggleSelectAllModal(this)"
+                    title="Select all visible"
+                  />
+                </th>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="modal-products-tbody">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="promo-modal-footer">
+          <div class="promo-modal-footer-stats">
+            <span id="modal-selected-count">0 items selected</span>
+          </div>
+          <div class="promo-modal-footer-actions">
+            <button
+              type="button"
+              class="promo-btn-modal-cancel"
+              onclick="closeAssignModal()"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              class="promo-btn-modal-save"
+              id="btn-save-modal-assignments"
+              onclick="saveModalAssignments()"
+            >
+              <i class="bi bi-check2"></i> Save Assignments
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: Rename Slot Title -->
+    <div
+      id="edit-title-modal"
+      class="promo-modal-overlay"
+      style="display: none"
+    >
+      <div class="promo-modal-card" style="max-width: 480px">
+        <div class="promo-modal-header">
+          <h3>
+            <i class="bi bi-pencil-square"></i>
+            <span
+              >Edit Collection Title (<span id="edit-slot-indicator"
+                >Slot 1</span
+              >)</span
+            >
+          </h3>
+          <button
+            type="button"
+            class="promo-modal-close-btn"
+            onclick="closeEditTitleModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <div style="padding: 20px">
+          <div style="margin-bottom: 14px">
+            <label
+              for="edit-title-name-input"
+              style="
+                display: block;
+                font-size: 13px;
+                font-weight: 600;
+                color: #334155;
+                margin-bottom: 6px;
+              "
+            >
+              Title Name <span class="req" style="color: #ef4444">*</span>
+            </label>
+            <input
+              type="text"
+              id="edit-title-name-input"
+              class="promo-search-input"
+              style="width: 100%; box-sizing: border-box"
+              placeholder="e.g. Summer Specials, Super Deals"
+            />
+          </div>
+
+          <div style="margin-bottom: 8px">
+            <label
+              for="edit-title-subtitle-input"
+              style="
+                display: block;
+                font-size: 13px;
+                font-weight: 600;
+                color: #334155;
+                margin-bottom: 6px;
+              "
+            >
+              Subtitle / Description
+              <span style="font-size: 11px; color: #94a3b8">(Optional)</span>
+            </label>
+            <input
+              type="text"
+              id="edit-title-subtitle-input"
+              class="promo-search-input"
+              style="width: 100%; box-sizing: border-box"
+              placeholder="e.g. Fresh farm collections & daily customer favorites"
+            />
+          </div>
+        </div>
+
+        <div class="promo-modal-footer">
+          <div></div>
+          <div class="promo-modal-footer-actions">
+            <button
+              type="button"
+              class="promo-btn-modal-cancel"
+              onclick="closeEditTitleModal()"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              class="promo-btn-modal-save"
+              onclick="saveSlotTitle()"
+            >
+              <i class="bi bi-check2"></i> Save Title
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: Edit Main Section Heading & Subtitle -->
+    <div
+      id="edit-main-section-modal"
+      class="promo-modal-overlay"
+      style="display: none"
+    >
+      <div class="promo-modal-card" style="max-width: 540px">
+        <div class="promo-modal-header">
+          <h3>
+            <i
+              class="bi bi-layout-text-window-reverse"
+              style="color: var(--prod-brand)"
+            ></i>
+            <span
+              >Edit Section Heading (<span id="edit-main-sec-name-badge"
+                >Bestseller Items</span
+              >)</span
+            >
+          </h3>
+          <button
+            type="button"
+            class="promo-modal-close-btn"
+            onclick="closeEditMainSectionModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <div style="padding: 22px">
+          <input type="hidden" id="edit-main-sec-key" value="best_selling" />
+
+          <div style="margin-bottom: 16px">
+            <label
+              for="edit-main-sec-title-input"
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                font-size: 13px;
+                font-weight: 700;
+                color: #1e293b;
+                margin-bottom: 6px;
+              "
+            >
+              <span
+                >Main Section Title / Heading
+                <span style="color: #ef4444">*</span></span
+              >
+              <span style="font-size: 11px; color: #94a3b8; font-weight: normal"
+                >Displayed prominently in store</span
+              >
+            </label>
+            <input
+              type="text"
+              id="edit-main-sec-title-input"
+              class="promo-search-input"
+              style="
+                width: 100%;
+                box-sizing: border-box;
+                font-size: 14px;
+                font-weight: 600;
+              "
+              placeholder="e.g. Bestseller Items, Discover New Finds"
+              oninput="updateMainSectionPreview()"
+            />
+          </div>
+
+          <div style="margin-bottom: 12px">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 6px;
+              "
+            >
+              <label
+                for="edit-main-sec-subtitle-input"
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #1e293b;
+                  margin: 0;
+                "
+              >
+                Subtitle / Description
+                <span
+                  style="font-size: 11px; color: #94a3b8; font-weight: normal"
+                  >(Optional)</span
+                >
+              </label>
+              <div style="display: flex; gap: 8px">
+                <button
+                  type="button"
+                  class="promo-helper-btn danger"
+                  onclick="clearMainSectionSubtitle()"
+                  title="Clear subtitle to hide it on store"
+                >
+                  <i class="bi bi-eraser-fill"></i> Clear / Hide
+                </button>
+                <button
+                  type="button"
+                  class="promo-helper-btn"
+                  onclick="restoreMainSectionSubtitle()"
+                  title="Restore default description"
+                >
+                  <i class="bi bi-arrow-counterclockwise"></i> Default
+                </button>
+              </div>
+            </div>
+            <textarea
+              id="edit-main-sec-subtitle-input"
+              rows="2"
+              class="promo-search-input"
+              style="
+                width: 100%;
+                box-sizing: border-box;
+                resize: vertical;
+                min-height: 56px;
+                font-size: 13px;
+              "
+              placeholder="e.g. Most loved essentials & daily customer favorites"
+              oninput="updateMainSectionPreview()"
+            ></textarea>
+          </div>
+
+          <!-- Live Preview Box -->
+          <div class="promo-live-preview-box">
+            <span class="preview-tag"
+              ><i class="bi bi-eye"></i> Store Live Preview</span
+            >
+            <div class="preview-content">
+              <h4 id="preview-heading-text">Bestseller Items</h4>
+              <p id="preview-subtitle-text">
+                Most loved essentials & daily customer favorites
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="promo-modal-footer">
+          <span style="font-size: 11.5px; color: #94a3b8">
+            <i class="bi bi-info-circle"></i> Updates Web-Store & Mobile App in
+            real-time
+          </span>
+          <div class="promo-modal-footer-actions">
+            <button
+              type="button"
+              class="promo-btn-modal-cancel"
+              onclick="closeEditMainSectionModal()"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              class="promo-btn-modal-save"
+              id="btn-save-main-section-header"
+              onclick="saveMainSectionHeader()"
+            >
+              <i class="bi bi-check2"></i> Save Section Heading
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 4: Manage All Home Screen Section Headings -->
+    <div
+      id="all-sections-modal"
+      class="promo-modal-overlay"
+      style="display: none"
+    >
+      <div
+        class="promo-modal-card"
+        style="
+          max-width: 860px;
+          max-height: 88vh;
+          display: flex;
+          flex-direction: column;
+        "
+      >
+        <div class="promo-modal-header">
+          <div>
+            <h3>
+              <i class="bi bi-sliders2" style="color: var(--prod-brand)"></i>
+              <span>All Home Screen Section Headings</span>
+            </h3>
+            <p style="margin: 2px 0 0 0; font-size: 12px; color: #64748b">
+              Customize titles and subtitles for all promotional sections,
+              banners, deals, and recommendation shelves.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="promo-modal-close-btn"
+            onclick="closeAllSectionsModal()"
+            title="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <div
+          style="padding: 16px 20px; overflow-y: auto; flex: 1"
+          id="all-sections-list-container"
+        >
+          <!-- Dynamically populated rows via promotional-title.js -->
+        </div>
+
+        <div class="promo-modal-footer">
+          <span style="font-size: 12px; color: #64748b; font-weight: 600">
+            <i class="bi bi-shield-check"></i> Changes synchronize across
+            Web-Store and Mobile App
+          </span>
+          <button
+            type="button"
+            class="promo-btn-modal-cancel"
+            onclick="closeAllSectionsModal()"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js?v=3.2"></script>
+    <script src="../assets/js/promotional-title.js?v=2.1"></script>
+  </body>
+</html>

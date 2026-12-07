@@ -1,0 +1,10 @@
+{
+  "slug": "vegmarket",
+  "name": "VEG Market",
+  "package": "com.vegmarket.app",
+  "domain": "vegmarket.fresh.mtechnova.in",
+  "apiUrl": "https://vegmarket.fresh.mtechnova.in/dashboard/api/app/new_api.php",
+  "dashboardUrl": "https://vegmarket.fresh.mtechnova.in/dashboard/",
+  "phone": "919262709660",
+  "email": "contact@vegmarket.fresh.mtechnova.in"
+}

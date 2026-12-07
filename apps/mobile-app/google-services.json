@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "884659054488",
+    "project_id": "mtn-fresh-48b67",
+    "storage_bucket": "mtn-fresh-48b67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884659054488:android:5fa01967fc9863a722eded",
+        "android_client_info": {
+          "package_name": "com.fruitmandi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHp90bbo8-E4gSMeBfzSFK6ZAM7GlaTrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884659054488:android:5fa01967fc9863a722eded",
+        "android_client_info": {
+          "package_name": "com.devstaging.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHp90bbo8-E4gSMeBfzSFK6ZAM7GlaTrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884659054488:android:5fa01967fc9863a722eded",
+        "android_client_info": {
+          "package_name": "com.vegmarket.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHp90bbo8-E4gSMeBfzSFK6ZAM7GlaTrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884659054488:android:5fa01967fc9863a722eded",
+        "android_client_info": {
+          "package_name": "com.mtnfresh.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHp90bbo8-E4gSMeBfzSFK6ZAM7GlaTrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884659054488:android:5fa01967fc9863a722eded",
+        "android_client_info": {
+          "package_name": "com.dbifresh.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHp90bbo8-E4gSMeBfzSFK6ZAM7GlaTrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coupons - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link rel="stylesheet" href="../assets/css/coupon.css?v=2.3" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returned</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox active">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delivery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employees</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+      <div class="main-container k_main_container">
+        <!-- Page Header -->
+        <div class="coupon-page-header">
+          <div class="coupon-page-title-wrap">
+            <div class="coupon-page-icon">
+              <i class="bi bi-gift-fill"></i>
+            </div>
+            <div>
+              <h2 class="coupon-page-title">Coupon Management</h2>
+              <p class="coupon-page-subtitle">
+                Create, configure, and manage promotional discount vouchers and
+                promo codes
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="coupon-main-add-btn"
+            id="btn-toggle-add-coupon"
+            onclick="toggleCouponForm()"
+            title="Add New Coupon"
+          >
+            <i class="bi bi-plus-circle-fill" id="btn-cpn-toggle-icon"></i>
+            <span id="btn-cpn-toggle-text">Add New Coupon</span>
+          </button>
+        </div>
+
+        <!-- Coupon Form Card (Collapsible) -->
+        <div
+          class="form-container coupon-form-card"
+          id="coupon-form-card"
+          style="display: none"
+        >
+          <input type="text" id="coupon-id" hidden />
+          <form id="coupon-form" class="form coupon-form">
+            <div class="coupon-card-header">
+              <h3 class="coupon-card-title">
+                <i class="bi bi-plus-circle-fill"></i> Add / Edit Coupon
+              </h3>
+              <p class="coupon-card-sub">
+                Configure voucher code, discount values, minimum spend, and
+                validity period
+              </p>
+            </div>
+
+            <div class="coupon-form-grid">
+              <div class="form-group coupon-input-group">
+                <label for="coupon-type"
+                  >Coupon Type <span class="req">*</span></label
+                >
+                <select id="coupon-type" required>
+                  <option value="default">Default</option>
+                </select>
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="coupon-title"
+                  >Coupon Title <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="coupon-title"
+                  placeholder="e.g. Festival Special"
+                  required
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="coupon-desc"
+                  >Coupon Description <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="coupon-desc"
+                  placeholder="e.g. Flat discount on your purchase"
+                  required
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="coupon-code"
+                  >Coupon Code <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="coupon-code"
+                  placeholder="e.g. FRESH100"
+                  required
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="coupon-limit"
+                  >Limit Per User
+                  <span class="coupon-hint-badge">Max uses</span></label
+                >
+                <input
+                  type="number"
+                  id="coupon-limit"
+                  placeholder="1"
+                  value="1"
+                  min="1"
+                  required
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="discount-type"
+                  >Discount Type <span class="req">*</span></label
+                >
+                <select id="discount-type" required>
+                  <option value="amount">Amount (₹)</option>
+                </select>
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="discount-amount"
+                  >Discount Amount (₹) <span class="req">*</span></label
+                >
+                <input
+                  type="number"
+                  id="discount-amount"
+                  placeholder="0"
+                  required
+                  min="1"
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="minimum-purchase"
+                  >Minimum Purchase (₹) <span class="req">*</span></label
+                >
+                <input
+                  type="number"
+                  id="minimum-purchase"
+                  placeholder="0"
+                  required
+                  min="0"
+                />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="start-date"
+                  >Start Date <span class="req">*</span></label
+                >
+                <input type="date" id="start-date" required />
+              </div>
+
+              <div class="form-group coupon-input-group">
+                <label for="end-date"
+                  >End Date <span class="req">*</span></label
+                >
+                <input type="date" id="end-date" required />
+              </div>
+            </div>
+
+            <div class="buttons coupon-form-actions">
+              <button type="button" id="reset-button" class="coupon-btn-reset">
+                <i class="bi bi-arrow-counterclockwise"></i> Reset
+              </button>
+              <button
+                type="submit"
+                id="submit-button"
+                class="coupon-btn-submit"
+              >
+                <i class="bi bi-cloud-arrow-up-fill"></i> Submit Coupon
+              </button>
+              <button
+                type="button"
+                id="update-button"
+                class="coupon-btn-update"
+              >
+                <i class="bi bi-arrow-repeat"></i> Update Coupon
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Coupon Table Card -->
+        <div class="result k_result coupon-table-card">
+          <div class="result-header k_result_header coupon-table-header">
+            <div class="coupon-table-title-wrap">
+              <h3 class="coupon-table-title">Coupon Table</h3>
+              <span class="tableCount coupon-count-badge">0</span>
+            </div>
+
+            <div class="search-container coupon-search-box">
+              <i class="bi bi-search coupon-search-icon"></i>
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search by title, code or type..."
+              />
+              <button id="search-button" type="button">Search</button>
+            </div>
+          </div>
+
+          <div class="coupon-table-responsive">
+            <table class="table k_table coupon-modern-table" id="result">
+              <thead>
+                <tr>
+                  <th>SL</th>
+                  <th>Coupon</th>
+                  <th>Coupon Type</th>
+                  <th>Discount</th>
+                  <th>Duration</th>
+                  <th>User Limit</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Populated by coupon.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coupon Voucher View Modal -->
+      <div class="coupon-card" id="couponCard">
+        <div class="coupon-left">
+          <div class="coupon-voucher-tag">
+            <i class="bi bi-ticket-perforated"></i> Discount Voucher
+          </div>
+          <div class="coupon-title">First Order</div>
+          <div class="coupon-code-wrap">
+            <span class="coupon-label">Code:</span>
+            <span class="couponCode">FRESH100</span>
+          </div>
+          <div class="coupon-desc">First Order discount</div>
+          <div class="coupon-meta-list">
+            <div class="coupon-details minPurchase">
+              <i class="bi bi-bag-check"></i> Minimum Purchase: <b>₹ 100.00</b>
+            </div>
+            <div class="coupon-details startDate">
+              <i class="bi bi-calendar-event"></i> Start Date: 25th Mar 2023
+            </div>
+            <div class="coupon-details endDate">
+              <i class="bi bi-calendar-x"></i> Expiry Date: 30th Sep 2024
+            </div>
+          </div>
+        </div>
+        <div class="coupon-right">
+          <div class="coupon-tear-line"></div>
+          <div class="coupon-amount">
+            <p>₹ 100<br /><span>OFF</span></p>
+          </div>
+          <button
+            class="close-btn"
+            onclick="closeCoupon()"
+            title="Close Voucher"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/coupon.js?v=2.3"></script>
+    <script>
+      loadCoupon();
+    </script>
+  </body>
+</html>

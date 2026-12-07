@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support, Address & Social Media - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .wa-container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .wa-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        .wa-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #f1f5f9;
+            padding-bottom: 14px;
+            margin-bottom: 20px;
+        }
+
+        .wa-card-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .wa-card-title i {
+            color: #10B981;
+            font-size: 22px;
+        }
+
+        .wa-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 6px;
+        }
+
+        .form-group .form-hint {
+            font-size: 11.5px;
+            color: #94a3b8;
+            margin-top: 4px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 13.5px;
+            color: #0f172a;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            box-sizing: border-box;
+        }
+
+        .form-control:focus {
+            border-color: #10B981;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 85px;
+        }
+
+        .faq-item-card {
+            background: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 18px;
+            margin-bottom: 16px;
+            position: relative;
+            transition: all 0.2s ease;
+        }
+
+        .faq-item-card:hover {
+            border-color: #cbd5e1;
+            background: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+
+        .faq-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .faq-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ecfdf5;
+            color: #065f46;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .delete-faq-btn {
+            background: #fee2e2;
+            color: #ef4444;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: background 0.2s;
+        }
+
+        .delete-faq-btn:hover {
+            background: #fecaca;
+        }
+
+        .add-faq-btn {
+            background: #f0fdf4;
+            color: #16a34a;
+            border: 1.5px dashed #86efac;
+            padding: 13px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 700;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .add-faq-btn:hover {
+            background: #dcfce7;
+            border-color: #4ade80;
+        }
+
+        /* Sleek Button Styles */
+        .wa-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 38px;
+            padding: 0 18px;
+            border-radius: 9px;
+            font-size: 13.5px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-sizing: border-box;
+            white-space: nowrap;
+        }
+
+        .wa-btn-primary {
+            background: #10B981;
+            color: #ffffff;
+            border: 1px solid #059669;
+            box-shadow: 0 3px 10px rgba(16, 185, 129, 0.25);
+        }
+
+        .wa-btn-primary:hover {
+            background: #059669;
+            box-shadow: 0 5px 14px rgba(16, 185, 129, 0.35);
+            transform: translateY(-1px);
+            color: #ffffff;
+        }
+
+        .wa-btn-outline {
+            background: #ffffff;
+            color: #065F46;
+            border: 1.5px solid #A7F3D0;
+        }
+
+        .wa-btn-outline:hover {
+            background: #ECFDF5;
+            border-color: #10B981;
+            color: #047857;
+        }
+
+        /* Top Header Action Row */
+        .wa-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            width: 100%;
+        }
+
+        /* Bottom Compact Bar */
+        .wa-bottom-bar {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 24px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+        }
+
+        .wa-bottom-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .wa-bottom-info i {
+            color: #10b981;
+            font-size: 17px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+
+        <!-- ===== navbar========= -->
+        <div class="navbar">
+            <i class="bi bi-chevron-bar-right"></i>
+            <div>
+                <button onclick="localStorage.removeItem('admin_login_status'); location.href='../index.html';">Logout</button>
+            </div>
+        </div>
+
+        <!-- ========= side bar ======== -->
+        <div class="sidebar">
+            <div class="sidebar-header flex space-between gap-10">
+                <img src="../assets/images/logo.png" alt="Logo">
+                <i class="bi bi-chevron-bar-left"></i>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-box flex flex-start gap-10 dashBox">
+                    <i class="bi bi-house-door"></i>
+                    <p>Dashboard</p>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10 posBox">
+                            <i class="bi bi-bag"></i>
+                            <p>POS</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="posBoxNewList">New Sale</li>
+                        <li class="posBoxOrders">Orders</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-cart2"></i>
+                            <p>Orders</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="orderBoxAll">All</li>
+                        <li class="orderBoxPending">Pending</li>
+                        <li class="orderBoxConfirmed">Confirmed</li>
+                        <li class="orderBoxPackaging">Packaging</li>
+                        <li class="orderBoxDelivered">Delivered</li>
+                        <li class="orderBoxReturened">Returened</li>
+                        <li class="orderBoxCanceled">Canceled</li>
+                    </div>
+                </div>
+
+                <div class="sidebar-box gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-boxes"></i>
+                            <p>Category Setup</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="categoryBox">Category</li>
+                        <li class="subCategoryBox">Sub Category</li>
+                    </div>
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 productBox">
+                    <i class="bi bi-gem"></i>
+                    <p>Product</p>
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+                    <i class="bi bi-megaphone"></i>
+                    <p>Promotional Title</p>
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 basketBox">
+                    <i class="bi bi-basket"></i>
+                    <p>My Basket</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 bannerBox">
+                    <i class="bi bi-image-alt"></i>
+                    <p>Banner</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 couponsBox">
+                    <i class="bi bi-gift"></i>
+                    <p>Coupons</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+                    <i class="bi bi-alarm"></i>
+                    <p>Flash Sale</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+                    <i class="bi bi-layers"></i>
+                    <p>Category Discount</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>Sales Report</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+                  <i class="bi bi-people"></i>
+                  <p>User Management</p>
+                </div>
+
+                <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+                    <i class="bi bi-card-checklist"></i>
+                    <p>Product Review</p>
+                </div> -->
+
+                <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+                    <i class="bi bi-person-rolodex"></i>
+                    <p>Delevery Man</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 employesBox">
+                    <i class="bi bi-person-vcard"></i>
+                    <p>Employes</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+                    <i class="bi bi-sliders2"></i>
+                    <p>Other Setup</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+                    <i class="bi bi-bell"></i>
+                    <p>Push Notification</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+                    <i class="bi bi-whatsapp"></i>
+                    <p>WhatsApp Support</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 faqsBox active">
+                    <i class="bi bi-question-circle"></i>
+                    <p>FAQs</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= main container ========= -->
+        <div class="main-container k_main_container">
+            <div class="d-title">
+                <div class="wa-header-row">
+                    <h3 style="display: flex; align-items: center; gap: 10px; margin: 0;">
+                        <i class="bi bi-gear-wide-connected" style="color: #10B981; font-size: 26px;"></i>
+                        Customer Support, Address & Social Media
+                    </h3>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <a id="previewSupportLinkTop" href="tel:+919262709660" class="wa-btn wa-btn-outline">
+                            <i class="bi bi-telephone"></i> Test Contact
+                        </a>
+                        <button type="button" class="wa-btn wa-btn-primary" onclick="saveSupportFaqsSettings()">
+                            <i class="bi bi-check2-circle"></i> Save Settings
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wa-container">
+
+                <!-- 1. Contact Us & Email Support Card -->
+                <div class="wa-card">
+                    <div class="wa-card-header">
+                        <div class="wa-card-title">
+                            <i class="bi bi-headset"></i>
+                            Direct Contact & Email Support
+                        </div>
+                    </div>
+                    <div class="wa-grid">
+                        <div class="form-group">
+                            <label for="support_phone_number">Call Support Number (Display)</label>
+                            <input type="text" id="support_phone_number" class="form-control" value="+91 92627 09660" placeholder="e.g. +91 92627 09660">
+                            <div class="form-hint">Shown on mobile app "Call Us" card.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="support_phone_raw">Call Dial Number (No spaces)</label>
+                            <input type="text" id="support_phone_raw" class="form-control" value="919262709660" placeholder="e.g. 919262709660">
+                            <div class="form-hint">Used by phone dialer when user taps "Call Us".</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="support_phone_timing">Call Support Timings</label>
+                            <input type="text" id="support_phone_timing" class="form-control" value="7 Days a Week (6 AM - 11 PM)" placeholder="e.g. 7 Days a Week (6 AM - 11 PM)">
+                            <div class="form-hint">Subtext displayed under "Call Us".</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="support_email_address">Support Email Address</label>
+                            <input type="email" id="support_email_address" class="form-control" value="support@fresh.mtechnova.in" placeholder="e.g. support@fresh.mtechnova.in">
+                            <div class="form-hint">Opens user's email client when tapped.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="support_email_timing">Email Response Time</label>
+                            <input type="text" id="support_email_timing" class="form-control" value="Avg response ~15 mins" placeholder="e.g. Avg response ~15 mins">
+                            <div class="form-hint">Subtext displayed under "Email Support".</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Store & Registered Office Address Card -->
+                <div class="wa-card">
+                    <div class="wa-card-header">
+                        <div class="wa-card-title">
+                            <i class="bi bi-geo-alt-fill" style="color: #059669;"></i>
+                            Store & Registered Office Address
+                        </div>
+                    </div>
+                    <p style="font-size: 13px; color: #64748b; margin-top: -10px; margin-bottom: 18px;">
+                        This address is displayed dynamically in your website footer under the brand section.
+                    </p>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="store_address">Registered Office / Warehouse Address</label>
+                        <textarea id="store_address" class="form-control" rows="2" placeholder="e.g. MTN Fresh Technologies, Near City Mall, Kankarbagh Main Road, Patna, Bihar - 800020" style="min-height: 70px;"></textarea>
+                        <div class="form-hint">Physical store, hub or registered office address for customer trust.</div>
+                    </div>
+                </div>
+
+                <!-- 3. Official Social Media Profiles Card -->
+                <div class="wa-card">
+                    <div class="wa-card-header">
+                        <div class="wa-card-title">
+                            <i class="bi bi-share-fill" style="color: #2563eb;"></i>
+                            Official Social Media Links
+                        </div>
+                    </div>
+                    <p style="font-size: 13px; color: #64748b; margin-top: -10px; margin-bottom: 18px;">
+                        Add your social media URLs. Icons will automatically appear in your website footer. Leave blank to hide.
+                    </p>
+                    <div class="wa-grid">
+                        <div class="form-group">
+                            <label for="social_instagram">
+                                <i class="bi bi-instagram" style="color: #E1306C; margin-right: 4px;"></i> Instagram URL
+                            </label>
+                            <input type="url" id="social_instagram" class="form-control" placeholder="https://instagram.com/mtnfresh">
+                            <div class="form-hint">Official Instagram page link.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="social_facebook">
+                                <i class="bi bi-facebook" style="color: #1877F2; margin-right: 4px;"></i> Facebook URL
+                            </label>
+                            <input type="url" id="social_facebook" class="form-control" placeholder="https://facebook.com/mtnfresh">
+                            <div class="form-hint">Official Facebook page link.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="social_twitter">
+                                <i class="bi bi-twitter-x" style="color: #0f172a; margin-right: 4px;"></i> Twitter / X URL
+                            </label>
+                            <input type="url" id="social_twitter" class="form-control" placeholder="https://x.com/mtnfresh">
+                            <div class="form-hint">Official Twitter / X profile link.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="social_youtube">
+                                <i class="bi bi-youtube" style="color: #FF0000; margin-right: 4px;"></i> YouTube URL
+                            </label>
+                            <input type="url" id="social_youtube" class="form-control" placeholder="https://youtube.com/@mtnfresh">
+                            <div class="form-hint">Official YouTube channel link.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Frequently Asked Questions (FAQs) -->
+                <div class="wa-card">
+                    <div class="wa-card-header">
+                        <div class="wa-card-title">
+                            <i class="bi bi-chat-left-text"></i>
+                            Frequently Asked Questions (FAQs)
+                        </div>
+                    </div>
+                    <p style="font-size: 13px; color: #64748b; margin-top: -10px; margin-bottom: 18px;">
+                        Add, edit or remove questions and answers. These will appear dynamically in the mobile app's "Help & 7 Days Customer Support" screen.
+                    </p>
+
+                    <div id="faqs_container">
+                        <!-- Dynamic FAQ items injected here -->
+                    </div>
+
+                    <button type="button" class="add-faq-btn" onclick="addNewFaq()">
+                        <i class="bi bi-plus-circle"></i> Add New FAQ Question
+                    </button>
+                </div>
+
+                <!-- 3. Bottom Compact Action Bar -->
+                <div class="wa-bottom-bar">
+                    <div class="wa-bottom-info">
+                        <i class="bi bi-shield-check"></i>
+                        <span>Changes are dynamically updated in the mobile app's Customer Support screen.</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <a id="previewSupportLink" href="tel:+919262709660" class="wa-btn wa-btn-outline">
+                            <i class="bi bi-telephone"></i> Test Call
+                        </a>
+                        <button type="button" class="wa-btn wa-btn-primary" onclick="saveSupportFaqsSettings()">
+                            <i class="bi bi-check2-circle"></i> Save Settings
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js?v=2.1"></script>
+    <script src="../assets/js/faqs.js?v=2.1"></script>
+</body>
+
+</html>

@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Management - Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link rel="stylesheet" href="../assets/css/user.css?v=2.0" />
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div
+            class="sidebar-box flex flex-start gap-10 userManagementBox active"
+          >
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+      <div class="main-container k_main_container">
+        <!-- Page Header -->
+        <div class="user-page-header">
+          <div class="user-page-title-wrap">
+            <div class="user-page-icon">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <div>
+              <h2 class="user-page-title">Customer Management</h2>
+              <p class="user-page-subtitle">
+                Manage registered customer profiles, wallet balances, and
+                account status
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Summary Cards -->
+        <div class="user-summary-grid">
+          <div class="user-kpi-card">
+            <div class="user-kpi-icon customers">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <div class="user-kpi-info">
+              <span class="user-kpi-label">Total Customers</span>
+              <h2 class="user-kpi-value total_user_count">0</h2>
+              <span class="user-kpi-badge">Registered Accounts</span>
+            </div>
+          </div>
+
+          <div class="user-kpi-card">
+            <div class="user-kpi-icon active-users">
+              <i class="bi bi-person-check-fill"></i>
+            </div>
+            <div class="user-kpi-info">
+              <span class="user-kpi-label">Active Customers</span>
+              <h2 class="user-kpi-value active_user_count">0</h2>
+              <span class="user-kpi-badge">Verified & Active</span>
+            </div>
+          </div>
+
+          <div class="user-kpi-card">
+            <div class="user-kpi-icon wallet">
+              <i class="bi bi-wallet2"></i>
+            </div>
+            <div class="user-kpi-info">
+              <span class="user-kpi-label">Total Wallet Balance</span>
+              <h2 class="user-kpi-value total_wallet_balance">₹ 0.00</h2>
+              <span class="user-kpi-badge">In Customer Wallets</span>
+            </div>
+          </div>
+
+          <div class="user-kpi-card">
+            <div class="user-kpi-icon referrals">
+              <i class="bi bi-ticket-perforated-fill"></i>
+            </div>
+            <div class="user-kpi-info">
+              <span class="user-kpi-label">Referral Users</span>
+              <h2 class="user-kpi-value referral_user_count">0</h2>
+              <span class="user-kpi-badge">Joined via Referrals</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- User Section Segment Tabs -->
+        <div class="user-tabs-bar">
+          <button
+            type="button"
+            class="user-tab-btn active"
+            data-tab="list"
+            onclick="switchUserTab('list')"
+          >
+            <i class="bi bi-people"></i> <span>Customer List</span>
+          </button>
+          <button
+            type="button"
+            class="user-tab-btn"
+            data-tab="wallet"
+            onclick="switchUserTab('wallet')"
+          >
+            <i class="bi bi-wallet2"></i> <span>Customer Wallet</span>
+          </button>
+          <button
+            type="button"
+            class="user-tab-btn"
+            data-tab="fund"
+            onclick="switchUserTab('fund')"
+          >
+            <i class="bi bi-plus-circle-fill"></i> <span>Add Fund</span>
+          </button>
+          <button
+            type="button"
+            id="fruitMandiReferralTabBtn"
+            class="user-tab-btn"
+            data-tab="referral"
+            style="display: none;"
+            onclick="switchUserTab('referral')"
+          >
+            <i class="bi bi-gift-fill"></i> <span>Referral Rewards</span>
+          </button>
+        </div>
+
+        <!-- View 1: Customer Table View (List & Wallet) -->
+        <div id="userTableView" class="user-tab-view">
+          <div class="result k_result user-table-card">
+            <div class="result-header k_header user-table-header">
+              <div class="user-table-title-wrap">
+                <h3 class="user-table-title" id="userTableHeading">
+                  <i class="bi bi-people-fill"></i> Customer Records Table
+                </h3>
+                <span class="user_count user-count-badge">0 Customers</span>
+              </div>
+
+              <div class="user-table-actions">
+                <button
+                  type="button"
+                  class="user-export-btn excel"
+                  onclick="exportCustomerList('excel')"
+                  title="Export Customers to Excel"
+                >
+                  <i
+                    class="bi bi-file-earmark-excel-fill"
+                    style="color: #059669"
+                  ></i>
+                  <span>Excel</span>
+                </button>
+                <button
+                  type="button"
+                  class="user-export-btn csv"
+                  onclick="exportCustomerList('csv')"
+                  title="Export Customers to CSV"
+                >
+                  <i
+                    class="bi bi-file-earmark-text-fill"
+                    style="color: #475569"
+                  ></i>
+                  <span>CSV</span>
+                </button>
+                <button
+                  type="button"
+                  class="user-export-btn print"
+                  onclick="window.print()"
+                  title="Print Customer List"
+                >
+                  <i class="bi bi-printer-fill" style="color: #334155"></i>
+                  <span>Print</span>
+                </button>
+
+                <div class="search-container user-search-box">
+                  <i class="bi bi-search user-search-icon"></i>
+                  <input
+                    type="text"
+                    id="search-input"
+                    class="user-search-input"
+                    placeholder="Search by Name, Mobile, Referral..."
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="user-table-responsive">
+              <table class="table k_table user-modern-table" id="result">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Customer Info</th>
+                    <th>Mobile Number</th>
+                    <th>Email Address</th>
+                    <th>Registration Date</th>
+                    <th>Referral Code</th>
+                    <th>Wallet Balance</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="userTableBody"></tbody>
+              </table>
+            </div>
+
+            <div id="userPagination" class="user-pagination"></div>
+          </div>
+        </div>
+
+        <!-- View 2: Add Fund Form View -->
+        <div id="userFundView" class="user-tab-view hidden-view">
+          <div class="user-fund-card">
+            <div class="user-fund-header">
+              <h3 class="user-fund-title">
+                <i class="bi bi-plus-circle-fill"></i> Add Customer Wallet Fund
+              </h3>
+              <p class="user-fund-sub">
+                Credit promotional cashback, order refund, or store credits
+                directly to customer wallet.
+              </p>
+            </div>
+
+            <form onsubmit="submitAddFund(event)" class="user-fund-form">
+              <div class="user-form-group">
+                <label for="fundUserSelect"
+                  ><i class="bi bi-person-fill"></i> Select Customer
+                  <span style="color: #ef4444">*</span></label
+                >
+                <select id="fundUserSelect" class="user-form-control" required>
+                  <option value="">-- Choose Customer --</option>
+                </select>
+              </div>
+
+              <div class="user-form-group">
+                <label for="fundAmountInput"
+                  ><i class="bi bi-currency-rupee"></i> Amount (₹)
+                  <span style="color: #ef4444">*</span></label
+                >
+                <input
+                  type="number"
+                  id="fundAmountInput"
+                  class="user-form-control"
+                  placeholder="Enter amount, e.g. 200"
+                  step="0.01"
+                  min="1"
+                  required
+                />
+                <div class="user-preset-amounts">
+                  <span
+                    style="font-size: 12px; font-weight: 700; color: #64748b"
+                    >Quick Select:</span
+                  >
+                  <button
+                    type="button"
+                    class="user-chip-btn"
+                    onclick="setFundAmount(50)"
+                  >
+                    + ₹50
+                  </button>
+                  <button
+                    type="button"
+                    class="user-chip-btn"
+                    onclick="setFundAmount(100)"
+                  >
+                    + ₹100
+                  </button>
+                  <button
+                    type="button"
+                    class="user-chip-btn"
+                    onclick="setFundAmount(200)"
+                  >
+                    + ₹200
+                  </button>
+                  <button
+                    type="button"
+                    class="user-chip-btn"
+                    onclick="setFundAmount(500)"
+                  >
+                    + ₹500
+                  </button>
+                  <button
+                    type="button"
+                    class="user-chip-btn"
+                    onclick="setFundAmount(1000)"
+                  >
+                    + ₹1,000
+                  </button>
+                </div>
+              </div>
+
+              <div class="user-form-group">
+                <label for="fundRemarksInput"
+                  ><i class="bi bi-chat-left-text-fill"></i> Remarks / Reason
+                  (Optional)</label
+                >
+                <input
+                  type="text"
+                  id="fundRemarksInput"
+                  class="user-form-control"
+                  placeholder="e.g. Compensation, Welcome bonus, Refund for Order #..."
+                />
+              </div>
+
+              <button
+                type="submit"
+                id="btnSubmitFund"
+                class="user-btn-fund-submit"
+              >
+                <i class="bi bi-wallet2"></i> Credit Customer Wallet
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- View 3: Fruit Mandi Referral Reward Config -->
+        <div id="userReferralView" class="user-tab-view hidden-view">
+          <div class="user-fund-card">
+            <div class="user-fund-header">
+              <h3 class="user-fund-title">
+                <i class="bi bi-gift-fill"></i> Refer &amp; Earn Reward Configuration
+              </h3>
+              <p class="user-fund-sub">
+                Configure dynamic referral bonus credited to Fruit Mandi customer wallets.
+              </p>
+            </div>
+            <form id="referralSettingsForm" onsubmit="saveFruitMandiReferralSettings(event)" class="user-fund-form">
+              <div class="user-form-group">
+                <label for="referrerRewardInput"><i class="bi bi-coin"></i> Referrer Wallet Reward (₹)</label>
+                <input type="number" id="referrerRewardInput" class="user-form-control" min="0" step="1" value="150" required />
+              </div>
+              <div class="user-form-group">
+                <label for="refereeDiscountInput"><i class="bi bi-ticket-perforated-fill"></i> Friend Signup Welcome Bonus (₹)</label>
+                <input type="number" id="refereeDiscountInput" class="user-form-control" min="0" step="1" value="100" required />
+              </div>
+              <div class="user-form-group">
+                <label for="inviteTitleInput"><i class="bi bi-megaphone-fill"></i> Invite Banner Headline (Optional)</label>
+                <input type="text" id="inviteTitleInput" class="user-form-control" placeholder="Leave blank for auto: Invite Friends &amp; Earn ₹150" />
+              </div>
+              <div class="user-form-group">
+                <label for="inviteSubtitleInput"><i class="bi bi-chat-square-text-fill"></i> Invite Banner Text (Optional)</label>
+                <input type="text" id="inviteSubtitleInput" class="user-form-control" placeholder="Leave blank for auto text with dynamic ₹ amounts" />
+              </div>
+              <button type="submit" id="btnSaveReferralSettings" class="user-btn-fund-submit">
+                <i class="bi bi-check2-circle"></i> Save Referral Rewards
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email Update Modal -->
+      <div class="modal" id="emailModal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h3>
+            <i class="bi bi-envelope-at" style="color: #005555"></i> Update
+            Email Address
+          </h3>
+          <input type="text" id="user_id" hidden />
+          <label style="font-size: 12px; font-weight: 700; color: #475569"
+            >Current Registered Email</label
+          >
+          <input
+            type="email"
+            id="oldEmail"
+            placeholder="Current email"
+            readonly
+          />
+          <label style="font-size: 12px; font-weight: 700; color: #475569"
+            >New Email Address</label
+          >
+          <input
+            type="email"
+            id="newEmail"
+            placeholder="Enter new email address"
+          />
+          <div class="error" id="errorMsg"></div>
+          <button type="button" onclick="updateEmail()">Save Changes</button>
+        </div>
+      </div>
+      <!-- End of Modal -->
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/user.js?v=2.2"></script>
+    <script>
+      loadAllUser();
+    </script>
+  </body>
+</html>

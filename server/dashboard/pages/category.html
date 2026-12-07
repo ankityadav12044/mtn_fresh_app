@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.9" />
+    <link rel="stylesheet" href="../assets/css/form-table.css" />
+    <link rel="stylesheet" href="../assets/css/edit-modal.css" />
+    <link rel="stylesheet" href="../assets/css/category.css?v=3.4" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"
+    />
+    <style>
+      .shift-modal {
+        display: none;
+        position: fixed;
+        width: 480px;
+        max-width: 92vw;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: -999;
+        opacity: 0;
+        transition:
+          opacity 0.25s ease-in-out,
+          transform 0.25s ease-in-out;
+        pointer-events: none;
+      }
+      .shift-modal.active {
+        display: block !important;
+        opacity: 1 !important;
+        z-index: 10000 !important;
+        pointer-events: auto !important;
+      }
+      .wrapper-overlay.active {
+        z-index: 9998 !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+      <!-- ===== navbar========= -->
+      <div class="navbar">
+        <i class="bi bi-chevron-bar-right"></i>
+
+        <button>Logout</button>
+      </div>
+
+      <!-- ========= side bar ======== -->
+      <div class="sidebar">
+        <div class="sidebar-header flex space-between gap-10">
+          <img src="../assets/images/logo.png" alt="" />
+          <i class="bi bi-chevron-bar-left"></i>
+        </div>
+
+        <div class="sidebar-content">
+          <div class="sidebar-box flex flex-start gap-10 dashBox">
+            <i class="bi bi-house-door"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10 posBox">
+                <i class="bi bi-bag"></i>
+                <p>POS</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="posBoxNewList">New Sale</li>
+              <li class="posBoxOrders">Orders</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-cart2"></i>
+                <p>Orders</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="orderBoxAll">All</li>
+              <li class="orderBoxPending">Pending</li>
+              <li class="orderBoxConfirmed">Confirmed</li>
+              <li class="orderBoxPackaging">Packaging</li>
+              <li class="orderBoxDelivered">Delivered</li>
+              <li class="orderBoxReturened">Returened</li>
+              <li class="orderBoxCanceled">Canceled</li>
+            </div>
+          </div>
+
+          <div class="sidebar-box gap-10 active">
+            <div class="flex space-between">
+              <div class="flex flex-start gap-10">
+                <i class="bi bi-boxes"></i>
+                <p>Category Setup</p>
+              </div>
+              <i class="bi bi-chevron-down down"></i>
+            </div>
+            <div class="sub-box">
+              <li class="categoryBox">Category</li>
+              <li class="subCategoryBox">Sub Category</li>
+            </div>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 productBox">
+            <i class="bi bi-gem"></i>
+            <p>Product</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+            <i class="bi bi-megaphone"></i>
+            <p>Promotional Title</p>
+          </div>
+          <div class="sidebar-box flex flex-start gap-10 basketBox">
+            <i class="bi bi-basket"></i>
+            <p>My Basket</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 bannerBox">
+            <i class="bi bi-image-alt"></i>
+            <p>Banner</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 couponsBox">
+            <i class="bi bi-gift"></i>
+            <p>Coupons</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+            <i class="bi bi-alarm"></i>
+            <p>Flash Sale</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+            <i class="bi bi-layers"></i>
+            <p>Category Discount</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+            <i class="bi bi-bar-chart"></i>
+            <p>Sales Report</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+            <i class="bi bi-people"></i>
+            <p>User Management</p>
+          </div>
+
+          <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+            <i class="bi bi-card-checklist"></i>
+            <p>Product Review</p>
+          </div> -->
+
+          <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+            <i class="bi bi-person-rolodex"></i>
+            <p>Delevery Man</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 employesBox">
+            <i class="bi bi-person-vcard"></i>
+            <p>Employes</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+            <i class="bi bi-sliders2"></i>
+            <p>Other Setup</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+            <i class="bi bi-bell"></i>
+            <p>Push Notification</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+            <i class="bi bi-whatsapp"></i>
+            <p>WhatsApp Support</p>
+          </div>
+
+          <div class="sidebar-box flex flex-start gap-10 faqsBox">
+            <i class="bi bi-question-circle"></i>
+            <p>FAQs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= main container ========= -->
+
+      <div class="main-container k_main_container pb-5">
+        <!-- Page Header -->
+        <div class="cat-page-header">
+          <div class="cat-page-title-wrap">
+            <div class="cat-page-icon">
+              <i class="bi bi-grid-fill"></i>
+            </div>
+            <div>
+              <h2 class="cat-page-title">Category Management</h2>
+              <p class="cat-page-subtitle">
+                Add, edit and organize store categories & visual banners
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="cat-main-add-btn"
+            id="btn-toggle-add-category"
+            onclick="toggleCategoryForm()"
+            title="Add New Category"
+          >
+            <i class="bi bi-plus-circle-fill" id="btn-cat-toggle-icon"></i>
+            <span id="btn-cat-toggle-text">Add New Category</span>
+          </button>
+        </div>
+
+        <!-- Add Category Form Card (Collapsible) -->
+        <div
+          class="form-container cat-form-card"
+          id="cat-form-card"
+          style="display: none"
+        >
+          <form id="category-form" class="form">
+            <div class="cat-card-header">
+              <div class="cat-card-title">
+                <i class="bi bi-plus-circle-fill"></i>
+                <span>Add New Category</span>
+              </div>
+              <div class="cat-card-header-right">
+                <span class="cat-card-sub"
+                  >Ratio 1:1 • Auto-compressed 20-50 KB</span
+                >
+              </div>
+            </div>
+
+            <div class="cat-form-grid">
+              <!-- Left: Inputs & Actions -->
+              <div class="cat-form-fields">
+                <div class="cat-inputs-row">
+                  <div class="form-group cat-input-group">
+                    <label for="category-name"
+                      >Category Name <span class="req">*</span></label
+                    >
+                    <input
+                      type="text"
+                      id="category-name"
+                      name="categoryName"
+                      placeholder="e.g. Fresh Vegetables, Dairy, Bakery"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group cat-input-group">
+                    <label for="category-image"
+                      >Category Image <span class="req">*</span>
+                      <span class="hint">(Ratio 1:1)</span></label
+                    >
+                    <input
+                      type="file"
+                      id="category-image"
+                      accept="image/*"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="cat-form-actions">
+                  <button type="button" id="reset-button" class="cat-btn-reset">
+                    <i class="bi bi-arrow-counterclockwise"></i> Reset
+                  </button>
+                  <button
+                    type="submit"
+                    id="submit-button"
+                    class="cat-btn-submit"
+                  >
+                    <i class="bi bi-check2-circle"></i> Submit
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right: Dedicated 1:1 Preview Box -->
+              <div class="cat-preview-column">
+                <label class="cat-preview-label">Image Preview (1:1)</label>
+                <div class="cat-preview-box">
+                  <img
+                    id="preview-img"
+                    src="https://placehold.co/500x500"
+                    alt="Preview"
+                  />
+                </div>
+                <div id="category-crop-badge" style="display: none"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Category Table Card -->
+        <div class="result k_result cat-table-card">
+          <div class="cat-table-header">
+            <div class="cat-table-title-wrap">
+              <h3 class="cat-table-title">Category Table</h3>
+              <span id="totalData" class="cat-count-badge">0</span>
+            </div>
+
+            <div class="cat-search-box">
+              <i class="bi bi-search cat-search-icon"></i>
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search by Name..."
+              />
+              <button id="search-button" type="button">Search</button>
+            </div>
+          </div>
+
+          <div class="cat-table-responsive">
+            <table class="table k_table cat-modern-table" id="result">
+              <thead>
+                <tr>
+                  <th>SL</th>
+                  <th>Category Image</th>
+                  <th>Name</th>
+                  <th>Products</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- edit modal -->
+
+      <div class="edit-modal">
+        <div class="edit-modal-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <div class="edit-modal-left">
+            <h2>Edit Category</h2>
+            <input type="text" id="cat_id" hidden />
+            <input type="text" id="categoryName" placeholder="Category Name" />
+            <input
+              type="file"
+              id="imageUpload"
+              accept="image/*"
+              onchange="previewImage(event)"
+            />
+            <div
+              id="category-edit-crop-badge"
+              style="
+                font-size: 12px;
+                color: #16a34a;
+                font-weight: 700;
+                margin-top: 4px;
+                display: none;
+              "
+            ></div>
+            <p
+              id="imageError"
+              style="display: none; color: #ef4444; font-size: 12px"
+            >
+              Image error
+            </p>
+            <button onclick="saveChanges()">Save</button>
+          </div>
+          <div class="edit-modal-right">
+            <img id="imagePreview" src="" alt="Image Preview" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Shift Products Modal -->
+      <div class="shift-modal">
+        <div
+          class="edit-modal-content"
+          style="
+            flex-direction: column;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+          "
+        >
+          <span
+            class="close"
+            onclick="closeShiftModal()"
+            style="top: 8px; right: 14px"
+            >&times;</span
+          >
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              margin-bottom: 8px;
+            "
+          >
+            <div
+              style="
+                width: 36px;
+                height: 36px;
+                border-radius: 50%;
+                background: #ecfdf5;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #059669;
+                font-size: 18px;
+              "
+            >
+              <i class="bi bi-arrow-left-right"></i>
+            </div>
+            <h3
+              style="
+                font-size: 18px;
+                margin: 0;
+                color: #0f172a;
+                font-weight: 700;
+              "
+            >
+              Shift Products
+            </h3>
+          </div>
+          <p
+            style="
+              font-size: 13px;
+              color: #64748b;
+              margin: 0 0 16px 0;
+              line-height: 1.5;
+            "
+          >
+            Move all products from
+            <strong id="shift-from-cat-name" style="color: #047857"></strong>
+            (<span id="shift-from-cat-count" style="font-weight: 700">0</span>
+            items) to another category.
+          </p>
+          <input type="hidden" id="shift-from-cat-id" />
+          <div style="width: 100%; margin-bottom: 14px">
+            <label
+              style="
+                font-size: 12.5px;
+                font-weight: 600;
+                color: #334155;
+                margin-bottom: 6px;
+                display: block;
+              "
+              >Destination Category</label
+            >
+            <select
+              id="shift-to-cat-select"
+              onchange="handleShiftSelectChange(this.value)"
+              style="
+                width: 100%;
+                padding: 10px 12px;
+                border: 1px solid #cbd5e1;
+                border-radius: 8px;
+                font-size: 14px;
+                background: #fff;
+                outline: none;
+              "
+            ></select>
+          </div>
+          <div
+            id="shift-new-cat-group"
+            style="width: 100%; display: none; margin-bottom: 14px"
+          >
+            <label
+              style="
+                font-size: 12.5px;
+                font-weight: 600;
+                color: #334155;
+                margin-bottom: 6px;
+                display: block;
+              "
+              >New Category Name</label
+            >
+            <input
+              type="text"
+              id="shift-new-cat-name"
+              placeholder="Enter new category name..."
+              style="
+                width: 100%;
+                padding: 10px 12px;
+                border: 1px solid #cbd5e1;
+                border-radius: 8px;
+                font-size: 14px;
+                outline: none;
+              "
+            />
+          </div>
+          <div
+            style="
+              width: 100%;
+              display: flex;
+              justify-content: flex-end;
+              gap: 10px;
+              margin-top: 10px;
+            "
+          >
+            <button
+              type="button"
+              onclick="closeShiftModal()"
+              style="
+                padding: 9px 16px;
+                border: 1px solid #e2e8f0;
+                background: #f8fafc;
+                border-radius: 7px;
+                cursor: pointer;
+                font-weight: 600;
+                color: #64748b;
+              "
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              id="btn-submit-shift"
+              onclick="submitShiftProducts()"
+              style="
+                padding: 9px 20px;
+                border: none;
+                background: #059669;
+                color: #fff;
+                border-radius: 7px;
+                cursor: pointer;
+                font-weight: 600;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+              "
+            >
+              <i class="bi bi-arrow-right-circle"></i> Shift Products
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+    <script src="../assets/js/image-cropper-modal.js?v=2.0"></script>
+    <script src="../assets/js/script.js?v=3.0"></script>
+    <script src="../assets/js/category.js?v=2.6"></script>
+    <script>
+      let categoryAddCompressedData = null;
+
+      $(document).ready(function () {
+        // Interactive 1:1 Image Cropper & 20-50KB Compressor
+        $("#category-image").change(function () {
+          const file = this.files[0];
+          if (file) {
+            ImageCropperModal.open({
+              file: file,
+              targetRatio: 1,
+              minKB: 20,
+              maxKB: 50,
+              title: "Crop Category Image (1:1 Ratio)",
+              onSave: function (result) {
+                categoryAddCompressedData = result;
+                $("#preview-img").attr("src", result.base64);
+                $("#category-crop-badge")
+                  .html(`✨ <b>1:1 Cropped:</b> ${result.sizeKB} KB`)
+                  .show();
+              },
+              onCancel: function () {
+                if (!categoryAddCompressedData) {
+                  $("#category-image").val("");
+                  $("#preview-img").attr("src", "https://placehold.co/500x500");
+                  $("#category-crop-badge").hide().text("");
+                }
+              },
+            });
+          }
+        });
+
+        // Reset form
+        const resetCategoryForm = () => {
+          if ($("#category-form").length > 0) {
+            $("#category-form")[0].reset();
+          }
+          $("#category-name").val("");
+          $("#category-image").val("");
+          $("#preview-img").attr("src", "https://placehold.co/500x500");
+          categoryAddCompressedData = null;
+          $("#category-crop-badge").hide().text("");
+        };
+
+        $("#reset-button").click(function () {
+          resetCategoryForm();
+        });
+
+        // Submit form
+        $("#category-form").submit(function (e) {
+          e.preventDefault();
+          const categoryName = $("#category-name").val();
+
+          if (!categoryAddCompressedData) {
+            alert(
+              "Please select and crop an image for the category (1:1 ratio).",
+            );
+            return;
+          }
+
+          const base64Image = categoryAddCompressedData.base64;
+          const fileExtension = categoryAddCompressedData.extension || "jpg";
+          $("#submit-button").prop("disabled", true);
+
+          $.ajax({
+            url: apiurl,
+            type: "POST",
+            data: {
+              type: "addCategory",
+              categoryName: categoryName,
+              categoryImage: base64Image,
+              imageExtension: fileExtension,
+            },
+            success: function (response) {
+              $("#submit-button").prop("disabled", false);
+              successAlert("Successfully added");
+              resetCategoryForm();
+              loadCategory();
+              toggleCategoryForm(false);
+            },
+            error: function () {
+              $("#submit-button").prop("disabled", false);
+              alert("Error submitting data.");
+            },
+          });
+        });
+      });
+
+      loadCategory();
+    </script>
+  </body>
+</html>

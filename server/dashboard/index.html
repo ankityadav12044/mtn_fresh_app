@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MTN Fresh | Admin Sign In</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261107_v4" />
+    <link rel="stylesheet" href="assets/css/index.css?v=20261107_v4" />
+  </head>
+
+  <body>
+    <div class="login-card">
+      <div class="brand-wrapper">
+        <div class="brand-logo-container">
+          <img src="assets/images/logo.png" alt="Brand Logo" />
+        </div>
+        <h1>Portal Sign In</h1>
+        <p>Enter Admin or Staff credentials to continue</p>
+      </div>
+
+      <form id="loginForm" onsubmit="handlePortalLogin(event)">
+        <div class="form-group">
+          <label for="username">Username / Phone Number</label>
+          <div class="input-wrapper">
+            <i class="bi bi-person input-icon"></i>
+            <input
+              type="text"
+              id="username"
+              placeholder="Admin username or Staff Phone"
+              required
+              autocomplete="username"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password / PIN</label>
+          <div class="input-wrapper">
+            <i class="bi bi-lock input-icon"></i>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter password or 4-digit PIN"
+              required
+              autocomplete="current-password"
+            />
+            <span
+              class="password-toggle"
+              id="togglePassword"
+              title="Show/Hide Password"
+            >
+              <i class="bi bi-eye-slash"></i>
+            </span>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn" id="loginBtn">
+          <span>Sign In</span>
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      </form>
+
+      <div class="card-footer">
+        Protected MTN Fresh Portal &bull; <span>Admin & Staff Access</span>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assets/js/script.js?v=20261107_v4"></script>
+    <script>
+      $("#togglePassword").click(function () {
+        const pwdInput = $("#password");
+        const icon = $(this).find("i");
+        if (pwdInput.attr("type") === "password") {
+          pwdInput.attr("type", "text");
+          icon.removeClass("bi-eye-slash").addClass("bi-eye");
+        } else {
+          pwdInput.attr("type", "password");
+          icon.removeClass("bi-eye").addClass("bi-eye-slash");
+        }
+      });
+
+      // Unified Login: Works for both Admin and Staff (with instant LocalStorage fallback)
+      function handlePortalLogin(event) {
+        if (event && event.preventDefault) event.preventDefault();
+
+        const username = $("#username").val().trim();
+        const password = $("#password").val().trim();
+
+        if (!username || !password) {
+          if (typeof errorAlert === "function") {
+            errorAlert("Please enter both username/phone and password.");
+          }
+          return;
+        }
+
+        // 1. Instant check against LocalStorage employee list (always works on 127.0.0.1:5500)
+        try {
+          const rawLocalEmps = localStorage.getItem("mtn_employees_list");
+          if (rawLocalEmps) {
+            const emps = JSON.parse(rawLocalEmps);
+            // Flexible matching for phone (handles spaces, +91) and email
+            const cleanUser = username.replace(/\D/g, "");
+            const last10User = cleanUser.length >= 10 ? cleanUser.slice(-10) : cleanUser;
+
+            const matchedEmp = emps.find((e) => {
+              const p = String(e.phone || "").replace(/\D/g, "");
+              const p10 = p.length >= 10 ? p.slice(-10) : p;
+              const em = String(e.email || "").trim().toLowerCase();
+              return (
+                String(e.phone || "").trim() === username ||
+                (last10User && p10 === last10User) ||
+                (username.includes("@") && em === username.toLowerCase())
+              );
+            });
+
+            if (matchedEmp) {
+              if (
+                matchedEmp.status === "false" ||
+                matchedEmp.status === "inactive"
+              ) {
+                if (typeof warningAlert === "function") {
+                  warningAlert(
+                    "This staff account is currently inactive. Contact Admin.",
+                  );
+                } else {
+                  Swal.fire({
+                    icon: "warning",
+                    title: "Account Inactive",
+                    text: "Contact store admin.",
+                  });
+                }
+                return;
+              }
+
+              if (String(matchedEmp.password || "").trim() !== password) {
+                if (typeof errorAlert === "function") {
+                  errorAlert("Incorrect password / PIN. Please try again.");
+                } else {
+                  Swal.fire({
+                    icon: "error",
+                    title: "Invalid Credentials",
+                    text: "Incorrect password or PIN.",
+                  });
+                }
+                return;
+              }
+
+              // Staff Authentication Successful!
+              localStorage.setItem("admin_login_status", "true");
+              localStorage.setItem("user_role", matchedEmp.role || "Staff");
+              localStorage.setItem(
+                "staff_name",
+                `${matchedEmp.f_name || ""} ${matchedEmp.l_name || ""}`.trim() ||
+                  "Staff",
+              );
+
+              const role = (matchedEmp.role || "").toLowerCase();
+              if (role.includes("cashier") || role.includes("pos")) {
+                location.href = "pages/pos.html";
+              } else if (role.includes("inventory") || role.includes("stock")) {
+                location.href = "pages/product.html";
+              } else {
+                location.href = "pages/dashboard.html";
+              }
+              return;
+            }
+          }
+        } catch (e) {
+          console.warn("Local staff check error:", e);
+        }
+
+        // 2. Call adminLogin() for Admin / Server Database Authentication
+        if (typeof adminLogin === "function") {
+          adminLogin();
+        }
+      }
+
+      let status = localStorage.getItem("admin_login_status");
+      if (status == "true") {
+        location.href = "pages/dashboard.html";
+      }
+    </script>
+  </body>
+</html>

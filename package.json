@@ -1,0 +1,18 @@
+{
+  "name": "mtn-fresh-platform",
+  "version": "1.0.0",
+  "description": "Enterprise Quick-Commerce & Multi-Client SaaS Platform (Mobile, Web, Admin, API)",
+  "private": true,
+  "scripts": {
+    "client:use": "node scripts/set-client.js",
+    "client:vegmarket": "node scripts/set-client.js vegmarket",
+    "client:mtnfresh": "node scripts/set-client.js mtnfresh",
+    "client:fruitmandi": "node scripts/set-client.js fruitmandi",
+    "client:dev": "node scripts/set-client.js dev",
+    "mobile:start": "cd apps/mobile-app && npx expo start",
+    "web:dev": "cd apps/web-store && npm run dev",
+    "dashboard:dev": "python3 -m http.server 8000 -d server/dashboard",
+    "server:start": "cd server && php -S localhost:8000",
+    "deploy:vps": "python3 scripts/deploy-vps.py"
+  }
+}

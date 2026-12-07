@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form-table.css">
+    <link rel="stylesheet" href="../assets/css/edit-modal.css">
+</head>
+
+<body>
+
+    <div class="wrapper-overlay"></div>
+    <div class="wrapper">
+
+        <!-- ===== navbar========= -->
+        <div class="navbar">
+            <i class="bi bi-chevron-bar-right"></i>
+
+            <button>Logout</button>
+        </div>
+
+
+        <!-- ========= side bar ======== -->
+        <div class="sidebar">
+            <div class="sidebar-header flex space-between gap-10">
+                <img src="../assets/images/logo.png" alt="">
+                <i class="bi bi-chevron-bar-left"></i>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-box flex flex-start gap-10  dashBox">
+                    <i class="bi bi-house-door"></i>
+                    <p>Dashboard</p>
+                </div>
+
+                <div class="sidebar-box  gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10 posBox">
+                            <i class="bi bi-bag"></i>
+                            <p>POS</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="posBoxNewList">New Sale</li>
+                        <li class="posBoxOrders">Orders</li>
+                    </div>
+
+                </div>
+
+                <div class="sidebar-box  gap-10">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10 ">
+                            <i class="bi bi-cart2"></i>
+                            <p>Orders</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="orderBoxAll">All</li>
+                        <li class="orderBoxPending">Pending</li>
+                        <li class="orderBoxConfirmed">Confirmed</li>
+                        <li class="orderBoxPackaging">Packaging</li>
+                        <li class="orderBoxDelivered">Delivered</li>
+                        <li class="orderBoxReturened">Returened</li>
+                        <li class="orderBoxCanceled">Canceled</li>
+                    </div>
+
+                </div>
+
+                <div class="sidebar-box  gap-10 ">
+                    <div class="flex space-between">
+                        <div class="flex flex-start gap-10">
+                            <i class="bi bi-boxes"></i>
+                            <p>Category Setup</p>
+                        </div>
+                        <i class="bi bi-chevron-down down"></i>
+                    </div>
+                    <div class="sub-box">
+                        <li class="categoryBox">Category</li>
+                        <li class="subCategoryBox">Sub Category</li>
+                    </div>
+
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 productBox">
+                    <i class="bi bi-gem"></i>
+                    <p>Product</p>
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 promotionalTitleBox">
+                    <i class="bi bi-megaphone"></i>
+                    <p>Promotional Title</p>
+                </div>
+                <div class="sidebar-box flex flex-start gap-10 basketBox">
+                    <i class="bi bi-basket"></i>
+                    <p>My Basket</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 bannerBox">
+                    <i class="bi bi-image-alt"></i>
+                    <p>Banner</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 couponsBox">
+                    <i class="bi bi-gift"></i>
+                    <p>Coupons</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 flashSaleBox">
+                    <i class="bi bi-alarm"></i>
+                    <p>Flash Sale</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 categoryDiscountBox">
+                    <i class="bi bi-layers"></i>
+                    <p>Category Discount</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 salesReportBox">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>Sales Report</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 userManagementBox">
+                  <i class="bi bi-people"></i>
+                  <p>User Management</p>
+                </div>
+
+                <!-- <div class="sidebar-box flex flex-start gap-10 productReviewBox">
+                    <i class="bi bi-card-checklist"></i>
+                    <p>Product Review</p>
+                </div> -->
+
+                <div class="sidebar-box flex flex-start gap-10 deliveryManBox">
+                    <i class="bi bi-person-rolodex"></i>
+                    <p>Delevery Man</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 employesBox">
+                    <i class="bi bi-person-vcard"></i>
+                    <p>Employes</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 otherSetupBox">
+                    <i class="bi bi-sliders2"></i>
+                    <p>Other Setup</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 pushNotificationBox">
+                    <i class="bi bi-bell"></i>
+                    <p>Push Notification</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 whatsappBox">
+                    <i class="bi bi-whatsapp"></i>
+                    <p>WhatsApp Support</p>
+                </div>
+
+                <div class="sidebar-box flex flex-start gap-10 faqsBox">
+                    <i class="bi bi-question-circle"></i>
+                    <p>FAQs</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======= main container ========= -->
+
+        <div class="main-container k_main_container">
+            <h3>Brands</h3>
+
+            <div class="form-container">
+
+                <form id="brand-form" class="form">
+                    <div class="flex space-between items-start flex-wrap ">
+                        <h3>Brands Form</h3>
+                        <div class="image-preview flex gap-30">
+                            <img id="preview-img" src="https://placehold.co/500x500" alt="Preview">
+                            <img id="preview-img2" src="https://placehold.co/500x500" alt="Preview">
+                        </div>
+                    </div>
+
+                    <div class="flex space-between k_category_header gap-30">
+                        <div class="form-group">
+                            <label for="sub-category-name">Brand Name </label>
+                            <input type="text" id="brand_name" name="categoryName" placeholder="Brand Name" required>
+
+                        </div>
+                        <div class="form-group">
+                            <label for="sub-category-name">Brand Description </label>
+                            <input type="text" id="description" name="categoryName" placeholder="Brand Description"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="brand-image">Brand Logo <span>(Ratio 1:1)</span></label>
+                            <input type="file" id="brand-image" accept="image/*" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="brand-product-image">Product Image <span>(Ratio 1:1)</span></label>
+                            <input type="file" id="brand-product-image" accept="image/*" required>
+                        </div>
+                    </div>
+
+                    <div class="buttons flex flex-end gap-20">
+                        <button type="button" id="reset-button">Reset</button>
+                        <button type="submit" id="submit-button">Submit</button>
+                    </div>
+                </form>
+            </div>
+
+
+
+            <div class="result k_result">
+
+                <div class="result-header flex space-between k_result_header">
+                    <h3>Brand Table <span id="totalData">0</span></h3>
+
+                    <div class="search-container">
+                        <input type="text" id="search-input" placeholder="Search by Name" />
+                        <button id="search-button">Search</button>
+                    </div>
+                </div>
+                <table class="table k_table" id="result">
+
+
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+
+
+
+        <!-- edit modal -->
+
+        <div class="edit-modal">
+            <div class="edit-modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <div class="edit-modal-left">
+                    <h2>Edit Brands</h2>
+                    <input type="text" id="brand_id" hidden>
+                    <input type="text" id="brandName" placeholder="Brand Name">
+                    <input type="text" id="brandDesc" placeholder="Brand Desc">
+                    <div class="brandforminput">
+                        <label for="imageUpload">Brands Photo</label>
+                        <input type="file" id="imageUpload" accept="image/*" onchange="previewImage(event)">
+                        <p id="imageError">Image must be less than 100KB</p>
+                    </div>
+
+                </div>
+                <div class="edit-modal-right brandImg">
+                    <img id="imagePreview" src="" alt="Image Preview">
+                    <img id="imagePreview2" src="" alt="Image Preview">
+                    <div class="brandforminput">
+                        <label for="imageUpload2">Product Photo</label>
+                        <input type="file" id="imageUpload2" accept="image/*" onchange="previewImage2(event)">
+                        <p id="imageError2">Image must be less than 100KB</p>
+                    </div>
+                    <button onclick="saveChanges()">Save</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/brands.js"></script>
+    <script>
+
+
+        // loadCategoryList();
+        loadBrands();
+    </script>
+</body>
+
+</html>
