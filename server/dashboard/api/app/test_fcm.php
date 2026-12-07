@@ -34,7 +34,8 @@ require_once __DIR__ . '/fcm_service.php';
 $checks = [];
 
 // ─── Step 1: Credentials Source Check (DB first, then file) ──────────────────
-$cred = loadFirebaseCredentials();
+$credPath = __DIR__ . '/firebase_credentials.json';
+$cred = loadFirebaseCredentials($credPath);
 $credSource = 'none';
 
 if ($cred) {
