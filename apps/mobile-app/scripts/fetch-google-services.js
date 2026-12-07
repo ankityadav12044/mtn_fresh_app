@@ -3,7 +3,9 @@
  * Fetches google-services.json from the admin API (DB-stored)
  * and writes it to android/app/google-services.json before the native build.
  *
- * Required env var: EXPO_PUBLIC_API_URL
+ * Required env vars:
+ *   EXPO_PUBLIC_API_URL       — e.g. https://fruitmandi.fresh.mtechnova.in/dashboard/api/
+ *   GOOGLE_SERVICES_SECRET    — secret key set in GitHub Secrets (default: mtnfresh_build_2026)
  */
 
 const https = require('https');
@@ -13,30 +15,29 @@ const path  = require('path');
 const url   = require('url');
 
 const API_URL = process.env.EXPO_PUBLIC_API_URL;
+const SECRET  = process.env.GOOGLE_SERVICES_SECRET || 'mtnfresh_build_2026';
 
 if (!API_URL) {
     console.error('[fetch-google-services] ERROR: EXPO_PUBLIC_API_URL env var is not set.');
     process.exit(1);
 }
 
+// Use standalone endpoint — does not require admin login
 const baseUrl  = API_URL.replace(/\/+$/, '');
-const fetchUrl = baseUrl + '/?type=getGoogleServicesJson';
+const fetchUrl = baseUrl + '/app/get-google-services.php?secret=' + encodeURIComponent(SECRET);
 
 // EAS prebuildCommand runs from apps/mobile-app/ directory
 const OUTPUT_PATH = path.resolve(__dirname, '..', 'android', 'app', 'google-services.json');
 
-console.log('[fetch-google-services] Fetching from:', fetchUrl);
+console.log('[fetch-google-services] Fetching google-services.json...');
 
 function fetchWithRedirects(fetchUrl, maxRedirects, callback) {
-    if (maxRedirects < 0) {
-        return callback(new Error('Too many redirects'));
-    }
+    if (maxRedirects < 0) return callback(new Error('Too many redirects'));
 
     const parsedUrl = url.parse(fetchUrl);
     const client = parsedUrl.protocol === 'https:' ? https : http;
 
     client.get(fetchUrl, (res) => {
-        // Follow 301/302/307/308 redirects
         if ([301, 302, 307, 308].includes(res.statusCode) && res.headers.location) {
             const redirectUrl = res.headers.location.startsWith('http')
                 ? res.headers.location
@@ -45,11 +46,9 @@ function fetchWithRedirects(fetchUrl, maxRedirects, callback) {
             res.resume();
             return fetchWithRedirects(redirectUrl, maxRedirects - 1, callback);
         }
-
         if (res.statusCode !== 200) {
             return callback(new Error('HTTP ' + res.statusCode));
         }
-
         let raw = '';
         res.on('data', chunk => { raw += chunk; });
         res.on('end', () => callback(null, raw));
