@@ -161,7 +161,7 @@ function sendFcmNotification($deviceTokens, $title, $body, $data = [], $imageUrl
         return ['success' => false, 'message' => 'project_id missing in Firebase credentials.'];
     }
 
-    $accessToken = getFirebaseAccessToken($credentialsPath);
+    $accessToken = getFirebaseAccessToken(null);
     if (!$accessToken) {
         return ['success' => false, 'message' => 'Failed to obtain Google OAuth2 access token'];
     }
@@ -231,20 +231,30 @@ function sendFcmNotification($deviceTokens, $title, $body, $data = [], $imageUrl
             $sentCount++;
         } else {
             $failCount++;
+            $errBody = $curlErr ?: $response;
             $errors[] = [
                 'token' => substr($token, 0, 15) . '...',
                 'code'  => $httpCode,
-                'error' => $curlErr ?: $response
+                'error' => $errBody
             ];
+            // Track unregistered tokens for cleanup
+            if ($httpCode === 404) {
+                $decoded = json_decode($errBody, true);
+                $errCode = $decoded['error']['details'][0]['errorCode'] ?? '';
+                if ($errCode === 'UNREGISTERED') {
+                    $invalidTokens[] = $token;
+                }
+            }
             error_log("[FCM Send Error] HTTP $httpCode: $response");
         }
     }
 
     return [
-        'success'    => ($sentCount > 0),
-        'sent_count' => $sentCount,
-        'fail_count' => $failCount,
-        'errors'     => $errors
+        'success'        => ($sentCount > 0),
+        'sent_count'     => $sentCount,
+        'fail_count'     => $failCount,
+        'errors'         => $errors,
+        'invalid_tokens' => $invalidTokens ?? []
     ];
 }
 
@@ -423,6 +433,15 @@ function sendMarketingBroadcastPush($title, $body, $imageUrl = null, $con = null
     }
 
     $result = sendFcmNotification($tokens, $title, $body, ['type' => 'marketing_broadcast'], $imageUrl);
+
+    // Auto-remove UNREGISTERED tokens from DB to keep token list clean
+    if (!empty($result['invalid_tokens']) && $con) {
+        foreach ($result['invalid_tokens'] as $badToken) {
+            $safeToken = mysqli_real_escape_string($con, $badToken);
+            mysqli_query($con, "UPDATE `user` SET `device_id` = NULL WHERE `device_id` = '$safeToken'");
+        }
+        error_log('[FCM Cleanup] Removed ' . count($result['invalid_tokens']) . ' unregistered device tokens from DB.');
+    }
 
     $sent = isset($result['sent_count']) ? (int)$result['sent_count'] : 0;
     $failed = isset($result['fail_count']) ? (int)$result['fail_count'] : 0;
