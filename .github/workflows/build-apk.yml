@@ -51,10 +51,20 @@ jobs:
         working-directory: .
         run: node scripts/set-client.js ${{ github.event.inputs.client || 'mtnfresh' }}
 
-      - name: 📲 Fetch google-services.json from Admin DB
+      - name: 📲 Setup google-services.json
         env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
           EXPO_PUBLIC_API_URL: ${{ secrets.EXPO_PUBLIC_API_URL }}
-        run: node scripts/fetch-google-services.js
+          GOOGLE_SERVICES_SECRET: ${{ secrets.GOOGLE_SERVICES_SECRET }}
+        run: |
+          mkdir -p android/app
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            echo "Using google-services.json from GitHub Secret"
+            echo "$GOOGLE_SERVICES_JSON" > android/app/google-services.json
+          else
+            echo "Fetching google-services.json from Admin DB..."
+            node scripts/fetch-google-services.js
+          fi
 
       - name: 🛠️ Prebuild Native Android Project
         run: npx expo prebuild --platform android --clean
